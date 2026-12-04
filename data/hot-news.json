@@ -1,22 +1,46 @@
 {
-  "updatedAt": "2026-12-03T16:41:35.483Z",
+  "updatedAt": "2026-12-04T09:01:43.514Z",
   "source": "live",
   "dev": [
     {
-      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
-      "hot": "❤️ 22 💬 14",
-      "desc": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, ",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "hot": "❤️ 31 💬 5",
+      "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
     },
     {
-      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
-      "hot": "❤️ 19 💬 3",
-      "desc": "React state and browser-managed form values do not always have the same owner. That becomes...",
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "hot": "❤️ 20 💬 17",
+      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
       "source": "dev",
-      "tag": "mcp,  react",
-      "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn"
+      "tag": "mcp,  ai",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
+    },
+    {
+      "title": "Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter",
+      "hot": "❤️ 18 💬 0",
+      "desc": "The GPU in an ordinary laptop can run a current language model. The integrated Vega-generation Radeon of a Ryzen 5 7530U",
+      "source": "dev",
+      "tag": "gemma,  vulkan",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-a-laptops-integrated-radeon-gpu-with-llamacpp-vulkan-and-a-speculative-drafter-nif"
+    },
+    {
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?",
+      "hot": "❤️ 19 💬 0",
+      "desc": "llama.cpp has three ways onto an Intel integrated GPU: Vulkan, SYCL and OpenVINO. On a Core i5-1335U laptop with 8 GiB o",
+      "source": "dev",
+      "tag": "gemma,  intel",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-vulkan-sycl-openvino-or-the-cpu-437f"
+    },
+    {
+      "title": "Building AI Better and Building Better AI, One Cyberdeck at a Time",
+      "hot": "❤️ 18 💬 1",
+      "desc": "Hello, all! Been a while. There's a reason for that...I've been busy standing up a nonprofit! And...",
+      "source": "dev",
+      "tag": "ai,  womenintech",
+      "url": "https://dev.to/heraistudio/building-ai-better-and-building-better-ai-one-cyberdeck-at-a-time-1pnc"
     },
     {
       "title": "What Breaks After You Ship With AI?",
@@ -27,56 +51,56 @@
       "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6"
     },
     {
-      "title": "The mental toll of working in tech",
-      "hot": "❤️ 167 💬 95",
-      "desc": "Hi folks! 👋 It's been a while since I last wrote here. As some of you may remember, some time ago I...",
-      "source": "dev",
-      "tag": "mentalhealth,  discuss",
-      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k"
-    },
-    {
       "title": "Welcome Thread - v404",
-      "hot": "❤️ 31 💬 109",
+      "hot": "❤️ 34 💬 172",
       "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
       "source": "dev",
       "tag": "welcome",
       "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
     },
     {
-      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
-      "hot": "❤️ 20 💬 2",
-      "desc": "The TorchTPU Book is a free online book for PyTorch engineers who move real models from CUDA to Cloud...",
+      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
+      "hot": "❤️ 24 💬 6",
+      "desc": "React state and browser-managed form values do not always have the same owner. That becomes...",
       "source": "dev",
-      "tag": "pytorch,  tpu",
-      "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj"
+      "tag": "mcp,  react",
+      "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn"
+    },
+    {
+      "title": "The mental toll of working in tech",
+      "hot": "❤️ 168 💬 95",
+      "desc": "Hi folks! 👋 It's been a while since I last wrote here. As some of you may remember, some time ago I...",
+      "source": "dev",
+      "tag": "mentalhealth,  discuss",
+      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k"
+    },
+    {
+      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+      "hot": "❤️ 24 💬 15",
+      "desc": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, ",
+      "source": "dev",
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"
     },
     {
       "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us",
-      "hot": "❤️ 19 💬 4",
+      "hot": "❤️ 20 💬 4",
       "desc": "A designated DR replica, the write endpoint and a Cloud Workflow in the recovery region. An alert starts it, a person ap",
       "source": "dev",
       "tag": "googlecloud,  postgres",
       "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f"
     },
     {
-      "title": "Turn an Event Poster into a Reviewable Draft with Chrome's Prompt API",
-      "hot": "❤️ 17 💬 2",
-      "desc": "An event poster looks like a convenient shortcut: upload the image and let an AI model fill the form....",
+      "title": "The Rise of AI Comprehension Debt",
+      "hot": "❤️ 31 💬 9",
+      "desc": "As we take on more ambitious projects with AI, a new trend is emerging, and some are calling...",
       "source": "dev",
-      "tag": "ai,  typescript",
-      "url": "https://dev.to/gde/turn-an-event-poster-into-a-reviewable-draft-with-chromes-prompt-api-27kk"
-    },
-    {
-      "title": "Prompt Pad: The Brain and the Workshop Behind Your AI Agent",
-      "hot": "❤️ 8 💬 0",
-      "desc": "When you build an AI agent, you're actually using two separate things, not one.  In this episode of...",
-      "source": "dev",
-      "tag": "ai,  agents",
-      "url": "https://blog.mlh.com/prompt-pad-the-brain-and-the-workshop-behind-your-ai-agent-359h"
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/googleai/the-rise-of-ai-comprehension-debt-pn7"
     },
     {
       "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
-      "hot": "❤️ 33 💬 32",
+      "hot": "❤️ 34 💬 33",
       "desc": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
       "source": "dev",
       "tag": "mcp,  typescript",
@@ -91,36 +115,12 @@
       "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857"
     },
     {
-      "title": "I didn't know what a \"git forge\" was until last month",
-      "hot": "❤️ 79 💬 10",
-      "desc": "We recently announced a partnership with Entire, the Git forge for agent-human collaboration.  Do you...",
-      "source": "dev",
-      "tag": "ai,  git",
-      "url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k"
-    },
-    {
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "hot": "❤️ 30 💬 19",
-      "desc": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner",
-      "source": "dev",
-      "tag": "webmcp,  chrome",
-      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e"
-    },
-    {
       "title": "Google Workspace MCP Is Generally Available: What Changed for Claude Code",
-      "hot": "❤️ 27 💬 1",
+      "hot": "❤️ 28 💬 1",
       "desc": "Google made the Workspace MCP servers generally available on November 24, 2026. What was added (Tasks, 21 tools, new sco",
       "source": "dev",
       "tag": "claudecode,  mcp",
       "url": "https://dev.to/gde/google-workspace-mcp-is-generally-available-what-changed-for-claude-code-59km"
-    },
-    {
-      "title": "Pre-Inference Guardrails & Prompt DLP: Stopping PII, Secrets & Prompt Injection Before Your LLM",
-      "hot": "❤️ 30 💬 5",
-      "desc": "How we built a sub-millisecond, zero-bypass Guardrails & Prompt DLP engine in Sarrera with 23 checksum-verified detector",
-      "source": "dev",
-      "tag": "ai,  security",
-      "url": "https://dev.to/gde/pre-inference-guardrails-prompt-dlp-stopping-pii-secrets-prompt-injection-before-your-llm-8g9"
     },
     {
       "title": "NYC: Escape the IVR at Twilio Assemble (Dec 8, Brooklyn)",
@@ -139,16 +139,16 @@
       "url": "https://blog.mlh.com/major-league-hacking-and-spacexsi-come-together-to-support-the-next-generation-of-builders-feh"
     },
     {
-      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
-      "hot": "❤️ 25 💬 17",
-      "desc": "The agent finds the right tool. Chrome shows a registration. The application still returns...",
+      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
+      "hot": "❤️ 22 💬 2",
+      "desc": "The TorchTPU Book is a free online book for PyTorch engineers who move real models from CUDA to Cloud...",
       "source": "dev",
-      "tag": "mcp,  debugging",
-      "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k"
+      "tag": "pytorch,  tpu",
+      "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj"
     },
     {
       "title": "Tell us your story, and we might read it on the CodeNewbie Podcast 🎙️",
-      "hot": "❤️ 79 💬 52",
+      "hot": "❤️ 80 💬 54",
       "desc": "Hi! I’m Lauren 👩🏼‍💻, the new host of the CodeNewbie Podcast, and I’d love to hear your...",
       "source": "dev",
       "tag": "codenewbie,  ai",
@@ -156,7 +156,7 @@
     },
     {
       "title": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels",
-      "hot": "❤️ 17 💬 3",
+      "hot": "❤️ 18 💬 3",
       "desc": "Build the TPU mental model first (tiles, functional graphs, the deferred pipeline, cache tiers, MXU...",
       "source": "dev",
       "tag": "pytorch,  tpu",
@@ -165,289 +165,255 @@
   ],
   "tech": [
     {
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "title": "Intellectual Debt After Generative AI",
       "hot": "3.0m",
-      "desc": "grilled.media",
+      "desc": "noemamag.com",
       "source": "tech",
-      "tag": "⬆️ 245 points",
-      "url": "https://www.grilled.media/feed-a-bee/"
+      "tag": "⬆️ 76 points",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "hot": "3.0m",
+      "desc": "blog.google",
+      "source": "tech",
+      "tag": "⬆️ 191 points",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "hot": "3.0m",
+      "desc": "drawsolve.com",
+      "source": "tech",
+      "tag": "⬆️ 545 points",
+      "url": "https://drawsolve.com/blog/building-with-ai"
+    },
+    {
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "hot": "3.0m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 85 points",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10"
+    },
+    {
+      "title": "Future of Software Is Open Source",
+      "hot": "2.9m",
+      "desc": "bexx.io",
+      "source": "tech",
+      "tag": "⬆️ 41 points",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/"
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "hot": "2.9m",
+      "desc": "sebastianraschka.com",
+      "source": "tech",
+      "tag": "⬆️ 659 points",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "hot": "2.9m",
+      "desc": "axel-labs.com",
+      "source": "tech",
+      "tag": "⬆️ 324 points",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "hot": "2.9m",
+      "desc": "superlogical.com",
+      "source": "tech",
+      "tag": "⬆️ 854 points",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "hot": "2.9m",
+      "desc": "huggingface.co",
+      "source": "tech",
+      "tag": "⬆️ 656 points",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
       "title": "Cloudflare will be fully post-quantum in 2027",
-      "hot": "3.0m",
+      "hot": "2.9m",
       "desc": "blog.cloudflare.com",
       "source": "tech",
-      "tag": "⬆️ 440 points",
+      "tag": "⬆️ 840 points",
       "url": "https://blog.cloudflare.com/project-quantum-leap/"
     },
     {
-      "title": "I wish we’d stop talking about how we’re going to cure cancer",
-      "hot": "3.0m",
-      "desc": "science.org",
-      "source": "tech",
-      "tag": "⬆️ 970 points",
-      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it"
-    },
-    {
-      "title": "Transferring Human Thoughts into Qwen",
-      "hot": "3.0m",
-      "desc": "ruxytrace.com",
-      "source": "tech",
-      "tag": "⬆️ 97 points",
-      "url": "https://ruxytrace.com/research/thought-transfer/"
-    },
-    {
-      "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
       "hot": "2.9m",
-      "desc": "playground.archlang.uk",
+      "desc": "tailscale.com",
       "source": "tech",
-      "tag": "⬆️ 67 points",
-      "url": "https://playground.archlang.uk/"
+      "tag": "⬆️ 414 points",
+      "url": "https://tailscale.com/blog/pqc-key-exchange"
     },
     {
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 21 points",
-      "url": "https://github.com/giovantenne/nixorium"
-    },
-    {
-      "title": "Anatomy of an AI Kill Chain",
-      "hot": "2.9m",
-      "desc": "ai-killchain.airwars.org",
-      "source": "tech",
-      "tag": "⬆️ 427 points",
-      "url": "https://ai-killchain.airwars.org"
-    },
-    {
-      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 173 points",
-      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "hot": "2.9m",
-      "desc": "lists.zx2c4.com",
-      "source": "tech",
-      "tag": "⬆️ 949 points",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
-    },
-    {
-      "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
-      "hot": "2.9m",
-      "desc": "nhm.ac.uk",
-      "source": "tech",
-      "tag": "⬆️ 9 points",
-      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
-    },
-    {
-      "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 74 points",
-      "url": "https://github.com/someben/dungeon-bang"
-    },
-    {
-      "title": "What to Make of the NSA Advisory",
-      "hot": "2.8m",
-      "desc": "words.filippo.io",
-      "source": "tech",
-      "tag": "⬆️ 1075 points",
-      "url": "https://words.filippo.io/nsa-advisory/"
-    },
-    {
-      "title": "Taxing Animal Burps",
-      "hot": "2.8m",
-      "desc": "opinion.inquirer.net",
-      "source": "tech",
-      "tag": "⬆️ 13 points",
-      "url": "https://opinion.inquirer.net/178735/taxing-animal-burps"
-    },
-    {
-      "title": "Sift: The Lisp formatter I kept trying to write (+lint and LSP)",
-      "hot": "2.8m",
-      "desc": "jointhefreeworld.org",
-      "source": "tech",
-      "tag": "⬆️ 10 points",
-      "url": "https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/"
-    },
-    {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "hot": "2.8m",
-      "desc": "nsa.gov",
-      "source": "tech",
-      "tag": "⬆️ 2587 points",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-    },
-    {
-      "title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "hot": "2.8m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 80 points",
-      "url": "https://github.com/hyscaler/HyScribe"
+      "tag": "⬆️ 487 points",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
     },
     {
-      "title": "Workers' share of economic pie has slid to less than 50%",
+      "title": "Laravel for COBOL",
       "hot": "2.8m",
-      "desc": "wsj.com",
+      "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 261 points",
-      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236"
+      "tag": "⬆️ 431 points",
+      "url": "https://github.com/pihedy/laravel-cobol"
     },
     {
-      "title": "All Software Sucks",
+      "title": "Prelude 9B open European model",
+      "hot": "2.8m",
+      "desc": "openeurollm.eu",
+      "source": "tech",
+      "tag": "⬆️ 883 points",
+      "url": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "hot": "2.8m",
+      "desc": "hanselman.com",
+      "source": "tech",
+      "tag": "⬆️ 68 points",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler"
+    },
+    {
+      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 31 points",
+      "url": "https://github.com/adriantips/boltossource"
+    },
+    {
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "hot": "2.8m",
+      "desc": "wojciechkulik.pl",
+      "source": "tech",
+      "tag": "⬆️ 299 points",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
+    },
+    {
+      "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
       "hot": "2.7m",
-      "desc": "harmful.cat-v.org",
+      "desc": "thedrive.com",
       "source": "tech",
-      "tag": "⬆️ 111 points",
-      "url": "https://harmful.cat-v.org/software/"
+      "tag": "⬆️ 217 points",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
     },
     {
-      "title": "Vatican finds 'exploding' caseload of nuns and friars in religious orders abused",
+      "title": "Launching S3 Wormhole",
       "hot": "2.7m",
-      "desc": "apnews.com",
+      "desc": "daemonology.net",
       "source": "tech",
-      "tag": "⬆️ 11 points",
-      "url": "https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460"
+      "tag": "⬆️ 205 points",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html"
     },
     {
-      "title": "The end of freelance web development",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
       "hot": "2.7m",
-      "desc": "marcarea.com",
+      "desc": "ethresear.ch",
       "source": "tech",
-      "tag": "⬆️ 595 points",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
-    }
-  ],
-  "github": [
-    {
-      "title": "QuixiAI/nvdriver: ",
-      "hot": "⭐ 6.1k",
-      "desc": "QuixiAI/nvdriver",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/QuixiAI/nvdriver"
-    },
-    {
-      "title": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python sc",
-      "hot": "⭐ 4.3k",
-      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/gary23w/f-ck_data_brokers"
-    },
-    {
-      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI ",
-      "hot": "⭐ 3.8k",
-      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/wrong-nebula/forma"
-    },
-    {
-      "title": "readmet3xt-lab/foxhound: A compatibility layer that runs Xbox Series (GDK) execu",
-      "hot": "⭐ 3.4k",
-      "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus ",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/readmet3xt-lab/foxhound"
-    },
-    {
-      "title": "Nwflower/Reims-Go: Portable GPU-accelerated macOS VM launcher for Windows. 在X86 ",
-      "hot": "⭐ 2.0k",
-      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "source": "github",
-      "tag": "Go",
-      "url": "https://github.com/Nwflower/Reims-Go"
-    },
-    {
-      "title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background ",
-      "hot": "⭐ 2.0k",
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "source": "github",
-      "tag": "C++",
-      "url": "https://github.com/mxhm11cr/WSM"
-    },
-    {
-      "title": "beautifulrem/tdl-next: A fast, resumable Telegram downloader, uploader and expor",
-      "hot": "⭐ 1.9k",
-      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/beautifulrem/tdl-next"
-    },
-    {
-      "title": "sol1560/Captae: Local media downloader and library for macOS, Windows and Linux,",
-      "hot": "⭐ 1.8k",
-      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/sol1560/Captae"
-    },
-    {
-      "title": "lobomfz/VIctory-xmem: ",
-      "hot": "⭐ 1.8k",
-      "desc": "lobomfz/VIctory-xmem",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/lobomfz/VIctory-xmem"
-    },
-    {
-      "title": "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and fil",
-      "hot": "⭐ 1.2k",
-      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/Wangdev0/ebti"
-    },
-    {
-      "title": "gokayfem/glsl-studies: 454 procedural graphics studies in GLSL ES 3.00 for WebGL",
-      "hot": "⭐ 1.1k",
-      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study incl",
-      "source": "github",
-      "tag": "GLSL",
-      "url": "https://github.com/gokayfem/glsl-studies"
-    },
-    {
-      "title": "ZiZc3/VI-Patch: VI patches for PS5",
-      "hot": "⭐ 1.1k",
-      "desc": "VI patches for PS5",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/ZiZc3/VI-Patch"
-    },
-    {
-      "title": "eikkapine/jaxe: jaxe: Xbox Series compatibility layer, tuned for stable frame pa",
-      "hot": "⭐ 1.1k",
-      "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/eikkapine/jaxe"
-    },
-    {
-      "title": "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型",
-      "hot": "⭐ 1.1k",
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "source": "github",
-      "tag": "HTML",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
-    },
-    {
-      "title": "EchoStretch/kstuff-ng: ",
-      "hot": "⭐ 1.0k",
-      "desc": "EchoStretch/kstuff-ng",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/EchoStretch/kstuff-ng"
+      "tag": "⬆️ 159 points",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
     }
   ],
   "space": [
+    {
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "hot": "12/4",
+      "desc": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
+    },
+    {
+      "title": "Major Storm Soaks Southern California",
+      "hot": "12/4",
+      "desc": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+    },
+    {
+      "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+      "hot": "12/4",
+      "desc": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the ",
+      "source": "space",
+      "tag": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
+    },
+    {
+      "title": "Lori Glaze, NASA’s Head of Human Spaceflight, To Retire",
+      "hot": "12/3",
+      "desc": "NASA announced this afternoon that Lori Glaze will retire at the end of the month. Glaze heads the Human Spaceflight Mission Directorate that oversees",
+      "source": "space",
+      "tag": "SpacePolicyOnline.com",
+      "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/"
+    },
+    {
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "hot": "12/3",
+      "desc": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effectiv",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
+    },
+    {
+      "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+      "hot": "12/3",
+      "desc": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on…\nThe post Europa Clipper completes flyby of Earth o",
+      "source": "space",
+      "tag": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/"
+    },
+    {
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "hot": "12/3",
+      "desc": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/"
+    },
+    {
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "hot": "12/3",
+      "desc": "\nSPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime",
+      "source": "space",
+      "tag": "SpaceNews",
+      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/"
+    },
+    {
+      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+      "hot": "12/3",
+      "desc": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
+    },
+    {
+      "title": "I Am Artemis: Patricia Ortiz",
+      "hot": "12/3",
+      "desc": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her tea",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
+    },
+    {
+      "title": "The threats to space and the space industry in 2027",
+      "hot": "12/3",
+      "desc": "\nIn this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ ann",
+      "source": "space",
+      "tag": "SpaceNews",
+      "url": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/"
+    },
     {
       "title": "Astronaut Installs IROSA",
       "hot": "12/3",
@@ -479,94 +445,128 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+    }
+  ],
+  "github": [
+    {
+      "title": "nvdriver/nvdriver: ",
+      "hot": "⭐ 6.4k",
+      "desc": "nvdriver/nvdriver",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/nvdriver/nvdriver"
     },
     {
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "hot": "12/3",
-      "desc": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Pic",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
+      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI ",
+      "hot": "⭐ 6.2k",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/wrong-nebula/forma"
     },
     {
-      "title": "America’s First Homestead Claim",
-      "hot": "12/3",
-      "desc": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/"
+      "title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background ",
+      "hot": "⭐ 2.5k",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "source": "github",
+      "tag": "C++",
+      "url": "https://github.com/mxhm11cr/WSM"
     },
     {
-      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "hot": "12/3",
-      "desc": "\nIRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-ba",
-      "source": "space",
-      "tag": "SpaceNews",
-      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/"
+      "title": "Nwflower/Reims-Go: Portable GPU-accelerated macOS VM launcher for Windows. 在X86 ",
+      "hot": "⭐ 2.2k",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "source": "github",
+      "tag": "Go",
+      "url": "https://github.com/Nwflower/Reims-Go"
     },
     {
-      "title": "Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals",
-      "hot": "12/2",
-      "desc": "This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between…\nThe post Expedition 75 completes iROSA power upgr",
-      "source": "space",
-      "tag": "NASASpaceflight",
-      "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/"
+      "title": "lobomfz/VIctory-xmem: ",
+      "hot": "⭐ 1.9k",
+      "desc": "lobomfz/VIctory-xmem",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/lobomfz/VIctory-xmem"
     },
     {
-      "title": "Latitude advances Zephyr second stage from factory to test stand",
-      "hot": "12/2",
-      "desc": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the…\nThe post Latitude advances Zephyr second stage from fac",
-      "source": "space",
-      "tag": "NASASpaceflight",
-      "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/"
+      "title": "gokayfem/glsl-studies: 454 procedural graphics studies in GLSL ES 3.00 for WebGL",
+      "hot": "⭐ 1.2k",
+      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study incl",
+      "source": "github",
+      "tag": "GLSL",
+      "url": "https://github.com/gokayfem/glsl-studies"
     },
     {
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "hot": "12/2",
-      "desc": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 ",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/general/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+      "title": "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型",
+      "hot": "⭐ 1.2k",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "source": "github",
+      "tag": "HTML",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
     },
     {
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "hot": "12/2",
-      "desc": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 ",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+      "title": "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and fil",
+      "hot": "⭐ 1.2k",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/Wangdev0/ebti"
     },
     {
-      "title": "Approach Above Africa",
-      "hot": "12/2",
-      "desc": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Spac",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/image-article/approach-above-africa/"
+      "title": "ZiZc3/VI-Patch: VI patches for PS5",
+      "hot": "⭐ 1.2k",
+      "desc": "VI patches for PS5",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/ZiZc3/VI-Patch"
     },
     {
-      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-      "hot": "12/2",
-      "desc": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Ke",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
+      "title": "eikkapine/jaxe: jaxe: Xbox Series compatibility layer, tuned for stable frame pa",
+      "hot": "⭐ 1.1k",
+      "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/eikkapine/jaxe"
     },
     {
-      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
-      "hot": "12/2",
-      "desc": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look Obser",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
+      "title": "EchoStretch/kstuff-ng: ",
+      "hot": "⭐ 1.1k",
+      "desc": "EchoStretch/kstuff-ng",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/EchoStretch/kstuff-ng"
     },
     {
-      "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
-      "hot": "12/2",
-      "desc": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. Th",
-      "source": "space",
-      "tag": "European Spaceflight",
-      "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/"
+      "title": "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on",
+      "hot": "⭐ 952",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and infe",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "title": "dazacode/vilauncher: VILauncher: install, update and play community game project",
+      "hot": "⭐ 944",
+      "desc": "VILauncher: install, update and play community game projects. You bring your own game build.",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/dazacode/vilauncher"
+    },
+    {
+      "title": "Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘���限速下载！",
+      "hot": "⭐ 885",
+      "desc": "去你妈的限速，百度网盘���限速下载！",
+      "source": "github",
+      "tag": "Go",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "title": "wespreadjam/openaeo: ",
+      "hot": "⭐ 872",
+      "desc": "wespreadjam/openaeo",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/wespreadjam/openaeo"
     }
   ]
 }

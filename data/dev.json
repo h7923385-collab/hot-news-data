@@ -1,20 +1,44 @@
 {
   "data": [
     {
-      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
-      "hot": "❤️ 22 💬 14",
-      "desc": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, ",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "hot": "❤️ 31 💬 5",
+      "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
     },
     {
-      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
-      "hot": "❤️ 19 💬 3",
-      "desc": "React state and browser-managed form values do not always have the same owner. That becomes...",
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "hot": "❤️ 20 💬 17",
+      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
       "source": "dev",
-      "tag": "mcp,  react",
-      "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn"
+      "tag": "mcp,  ai",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
+    },
+    {
+      "title": "Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter",
+      "hot": "❤️ 18 💬 0",
+      "desc": "The GPU in an ordinary laptop can run a current language model. The integrated Vega-generation Radeon of a Ryzen 5 7530U",
+      "source": "dev",
+      "tag": "gemma,  vulkan",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-a-laptops-integrated-radeon-gpu-with-llamacpp-vulkan-and-a-speculative-drafter-nif"
+    },
+    {
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?",
+      "hot": "❤️ 19 💬 0",
+      "desc": "llama.cpp has three ways onto an Intel integrated GPU: Vulkan, SYCL and OpenVINO. On a Core i5-1335U laptop with 8 GiB o",
+      "source": "dev",
+      "tag": "gemma,  intel",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-vulkan-sycl-openvino-or-the-cpu-437f"
+    },
+    {
+      "title": "Building AI Better and Building Better AI, One Cyberdeck at a Time",
+      "hot": "❤️ 18 💬 1",
+      "desc": "Hello, all! Been a while. There's a reason for that...I've been busy standing up a nonprofit! And...",
+      "source": "dev",
+      "tag": "ai,  womenintech",
+      "url": "https://dev.to/heraistudio/building-ai-better-and-building-better-ai-one-cyberdeck-at-a-time-1pnc"
     },
     {
       "title": "What Breaks After You Ship With AI?",
@@ -25,56 +49,56 @@
       "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6"
     },
     {
-      "title": "The mental toll of working in tech",
-      "hot": "❤️ 167 💬 95",
-      "desc": "Hi folks! 👋 It's been a while since I last wrote here. As some of you may remember, some time ago I...",
-      "source": "dev",
-      "tag": "mentalhealth,  discuss",
-      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k"
-    },
-    {
       "title": "Welcome Thread - v404",
-      "hot": "❤️ 31 💬 109",
+      "hot": "❤️ 34 💬 172",
       "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
       "source": "dev",
       "tag": "welcome",
       "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
     },
     {
-      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
-      "hot": "❤️ 20 💬 2",
-      "desc": "The TorchTPU Book is a free online book for PyTorch engineers who move real models from CUDA to Cloud...",
+      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
+      "hot": "❤️ 24 💬 6",
+      "desc": "React state and browser-managed form values do not always have the same owner. That becomes...",
       "source": "dev",
-      "tag": "pytorch,  tpu",
-      "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj"
+      "tag": "mcp,  react",
+      "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn"
+    },
+    {
+      "title": "The mental toll of working in tech",
+      "hot": "❤️ 168 💬 95",
+      "desc": "Hi folks! 👋 It's been a while since I last wrote here. As some of you may remember, some time ago I...",
+      "source": "dev",
+      "tag": "mentalhealth,  discuss",
+      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k"
+    },
+    {
+      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+      "hot": "❤️ 24 💬 15",
+      "desc": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, ",
+      "source": "dev",
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"
     },
     {
       "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us",
-      "hot": "❤️ 19 💬 4",
+      "hot": "❤️ 20 💬 4",
       "desc": "A designated DR replica, the write endpoint and a Cloud Workflow in the recovery region. An alert starts it, a person ap",
       "source": "dev",
       "tag": "googlecloud,  postgres",
       "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f"
     },
     {
-      "title": "Turn an Event Poster into a Reviewable Draft with Chrome's Prompt API",
-      "hot": "❤️ 17 💬 2",
-      "desc": "An event poster looks like a convenient shortcut: upload the image and let an AI model fill the form....",
+      "title": "The Rise of AI Comprehension Debt",
+      "hot": "❤️ 31 💬 9",
+      "desc": "As we take on more ambitious projects with AI, a new trend is emerging, and some are calling...",
       "source": "dev",
-      "tag": "ai,  typescript",
-      "url": "https://dev.to/gde/turn-an-event-poster-into-a-reviewable-draft-with-chromes-prompt-api-27kk"
-    },
-    {
-      "title": "Prompt Pad: The Brain and the Workshop Behind Your AI Agent",
-      "hot": "❤️ 8 💬 0",
-      "desc": "When you build an AI agent, you're actually using two separate things, not one.  In this episode of...",
-      "source": "dev",
-      "tag": "ai,  agents",
-      "url": "https://blog.mlh.com/prompt-pad-the-brain-and-the-workshop-behind-your-ai-agent-359h"
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/googleai/the-rise-of-ai-comprehension-debt-pn7"
     },
     {
       "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
-      "hot": "❤️ 33 💬 32",
+      "hot": "❤️ 34 💬 33",
       "desc": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
       "source": "dev",
       "tag": "mcp,  typescript",
@@ -89,36 +113,12 @@
       "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857"
     },
     {
-      "title": "I didn't know what a \"git forge\" was until last month",
-      "hot": "❤️ 79 💬 10",
-      "desc": "We recently announced a partnership with Entire, the Git forge for agent-human collaboration.  Do you...",
-      "source": "dev",
-      "tag": "ai,  git",
-      "url": "https://dev.to/jess/i-didnt-know-what-a-git-forge-was-until-last-month-2g0k"
-    },
-    {
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "hot": "❤️ 30 💬 19",
-      "desc": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner",
-      "source": "dev",
-      "tag": "webmcp,  chrome",
-      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e"
-    },
-    {
       "title": "Google Workspace MCP Is Generally Available: What Changed for Claude Code",
-      "hot": "❤️ 27 💬 1",
+      "hot": "❤️ 28 💬 1",
       "desc": "Google made the Workspace MCP servers generally available on November 24, 2026. What was added (Tasks, 21 tools, new sco",
       "source": "dev",
       "tag": "claudecode,  mcp",
       "url": "https://dev.to/gde/google-workspace-mcp-is-generally-available-what-changed-for-claude-code-59km"
-    },
-    {
-      "title": "Pre-Inference Guardrails & Prompt DLP: Stopping PII, Secrets & Prompt Injection Before Your LLM",
-      "hot": "❤️ 30 💬 5",
-      "desc": "How we built a sub-millisecond, zero-bypass Guardrails & Prompt DLP engine in Sarrera with 23 checksum-verified detector",
-      "source": "dev",
-      "tag": "ai,  security",
-      "url": "https://dev.to/gde/pre-inference-guardrails-prompt-dlp-stopping-pii-secrets-prompt-injection-before-your-llm-8g9"
     },
     {
       "title": "NYC: Escape the IVR at Twilio Assemble (Dec 8, Brooklyn)",
@@ -137,16 +137,16 @@
       "url": "https://blog.mlh.com/major-league-hacking-and-spacexsi-come-together-to-support-the-next-generation-of-builders-feh"
     },
     {
-      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
-      "hot": "❤️ 25 💬 17",
-      "desc": "The agent finds the right tool. Chrome shows a registration. The application still returns...",
+      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
+      "hot": "❤️ 22 💬 2",
+      "desc": "The TorchTPU Book is a free online book for PyTorch engineers who move real models from CUDA to Cloud...",
       "source": "dev",
-      "tag": "mcp,  debugging",
-      "url": "https://dev.to/gde/a-webmcp-tool-is-registered-but-failing-debug-the-contract-in-chrome-187k"
+      "tag": "pytorch,  tpu",
+      "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj"
     },
     {
       "title": "Tell us your story, and we might read it on the CodeNewbie Podcast 🎙️",
-      "hot": "❤️ 79 💬 52",
+      "hot": "❤️ 80 💬 54",
       "desc": "Hi! I’m Lauren 👩🏼‍💻, the new host of the CodeNewbie Podcast, and I’d love to hear your...",
       "source": "dev",
       "tag": "codenewbie,  ai",
@@ -154,12 +154,12 @@
     },
     {
       "title": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels",
-      "hot": "❤️ 17 💬 3",
+      "hot": "❤️ 18 💬 3",
       "desc": "Build the TPU mental model first (tiles, functional graphs, the deferred pipeline, cache tiers, MXU...",
       "source": "dev",
       "tag": "pytorch,  tpu",
       "url": "https://dev.to/gde/torchtpu-performance-execution-modes-xprof-and-pallas-kernels-5995"
     }
   ],
-  "updatedAt": "2026-12-03T16:41:35.483Z"
+  "updatedAt": "2026-12-04T09:01:43.514Z"
 }
