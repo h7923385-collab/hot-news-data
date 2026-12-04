@@ -1,28 +1,68 @@
 {
   "data": [
     {
-      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "hot": "❤️ 31 💬 5",
-      "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
+      "title": "What was your win this week?",
+      "hot": "❤️ 58 💬 39",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
-      "tag": "ai,  googlecloud",
-      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
     },
     {
-      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
-      "hot": "❤️ 20 💬 17",
-      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "hot": "❤️ 12 💬 0",
+      "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
       "source": "dev",
-      "tag": "mcp,  ai",
-      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
+      "tag": "codenewbie,  ai",
+      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a"
     },
     {
-      "title": "Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter",
-      "hot": "❤️ 18 💬 0",
-      "desc": "The GPU in an ordinary laptop can run a current language model. The integrated Vega-generation Radeon of a Ryzen 5 7530U",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "hot": "❤️ 24 💬 2",
+      "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
-      "tag": "gemma,  vulkan",
-      "url": "https://dev.to/gde/gemma-4-e2b-on-a-laptops-integrated-radeon-gpu-with-llamacpp-vulkan-and-a-speculative-drafter-nif"
+      "tag": "ai,  womenintech",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
+    },
+    {
+      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
+      "hot": "❤️ 9 💬 0",
+      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
+    },
+    {
+      "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+      "hot": "❤️ 9 💬 0",
+      "desc": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero J",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
+    },
+    {
+      "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
+      "hot": "❤️ 8 💬 0",
+      "desc": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO)",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27"
+    },
+    {
+      "title": "Scaling PyTorch Across Cloud TPU Slices & Pods: SimpleFSDP, DTensor TP, Pallas RDMA & vLLM (Part 5)",
+      "hot": "❤️ 11 💬 1",
+      "desc": "Scale native PyTorch across Cloud TPU slices (ICI) and multi-slice pods (DCN) with tpu_dist, topology_aware_mesh, @spmd_",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/scaling-pytorch-across-cloud-tpu-slices-pods-simplefsdp-dtensor-tp-pallas-rdma-vllm-part-5-38gc"
+    },
+    {
+      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
+      "hot": "❤️ 9 💬 0",
+      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
     },
     {
       "title": "Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?",
@@ -34,27 +74,35 @@
     },
     {
       "title": "Building AI Better and Building Better AI, One Cyberdeck at a Time",
-      "hot": "❤️ 18 💬 1",
+      "hot": "❤️ 19 💬 1",
       "desc": "Hello, all! Been a while. There's a reason for that...I've been busy standing up a nonprofit! And...",
       "source": "dev",
       "tag": "ai,  womenintech",
       "url": "https://dev.to/heraistudio/building-ai-better-and-building-better-ai-one-cyberdeck-at-a-time-1pnc"
     },
     {
-      "title": "What Breaks After You Ship With AI?",
-      "hot": "❤️ 21 💬 0",
-      "desc": "Hi friends! 👋 I'm so excited! I've been counting down the days, and the first episode of the new...",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "hot": "❤️ 35 💬 7",
+      "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
-      "tag": "codenewbie,  podcast",
-      "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6"
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
     },
     {
-      "title": "Welcome Thread - v404",
-      "hot": "❤️ 34 💬 172",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
+      "title": "Take the DEV and MLH Developer Census for a chance to win a laptop 💻 🎊",
+      "hot": "❤️ 17 💬 1",
+      "desc": "We're bringing DEV and Major League Hacking (MLH) together for the Developer Census, and we're...",
       "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
+      "tag": "discuss,  data",
+      "url": "https://blog.mlh.com/take-the-dev-and-mlh-developer-census-for-a-chance-to-win-a-laptop-53k0"
+    },
+    {
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "hot": "❤️ 23 💬 27",
+      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
+      "source": "dev",
+      "tag": "mcp,  ai",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
     },
     {
       "title": "Declarative WebMCP in React: Read the Form Before Updating State",
@@ -81,6 +129,14 @@
       "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"
     },
     {
+      "title": "Gemma 4 E2B on a Laptop's Integrated Radeon GPU with llama.cpp Vulkan and a Speculative Drafter",
+      "hot": "❤️ 19 💬 2",
+      "desc": "The GPU in an ordinary laptop can run a current language model. The integrated Vega-generation Radeon of a Ryzen 5 7530U",
+      "source": "dev",
+      "tag": "gemma,  vulkan",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-a-laptops-integrated-radeon-gpu-with-llamacpp-vulkan-and-a-speculative-drafter-nif"
+    },
+    {
       "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us",
       "hot": "❤️ 20 💬 4",
       "desc": "A designated DR replica, the write endpoint and a Cloud Workflow in the recovery region. An alert starts it, a person ap",
@@ -97,69 +153,13 @@
       "url": "https://dev.to/googleai/the-rise-of-ai-comprehension-debt-pn7"
     },
     {
-      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
-      "hot": "❤️ 34 💬 33",
-      "desc": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
+      "title": "What Breaks After You Ship With AI?",
+      "hot": "❤️ 22 💬 1",
+      "desc": "Hi friends! 👋 I'm so excited! I've been counting down the days, and the first episode of the new...",
       "source": "dev",
-      "tag": "mcp,  typescript",
-      "url": "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa"
-    },
-    {
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-      "hot": "❤️ 48 💬 65",
-      "desc": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $",
-      "source": "dev",
-      "tag": "ai,  programming",
-      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857"
-    },
-    {
-      "title": "Google Workspace MCP Is Generally Available: What Changed for Claude Code",
-      "hot": "❤️ 28 💬 1",
-      "desc": "Google made the Workspace MCP servers generally available on November 24, 2026. What was added (Tasks, 21 tools, new sco",
-      "source": "dev",
-      "tag": "claudecode,  mcp",
-      "url": "https://dev.to/gde/google-workspace-mcp-is-generally-available-what-changed-for-claude-code-59km"
-    },
-    {
-      "title": "NYC: Escape the IVR at Twilio Assemble (Dec 8, Brooklyn)",
-      "hot": "❤️ 16 💬 0",
-      "desc": "If you're building AI agents in New York, this one's worth a weeknight.  Twilio Assemble, Twilio's...",
-      "source": "dev",
-      "tag": "ai,  events",
-      "url": "https://dev.to/twilio/nyc-escape-the-ivr-at-twilio-assemble-dec-8-brooklyn-2dmb"
-    },
-    {
-      "title": "Major League Hacking and SpaceXSI Come Together to Support the Next Generation of Builders",
-      "hot": "❤️ 34 💬 1",
-      "desc": "This initiative  will give thousands of students in the Major League Hacking (MLH) community access...",
-      "source": "dev",
-      "tag": "ai,  hackathon",
-      "url": "https://blog.mlh.com/major-league-hacking-and-spacexsi-come-together-to-support-the-next-generation-of-builders-feh"
-    },
-    {
-      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
-      "hot": "❤️ 22 💬 2",
-      "desc": "The TorchTPU Book is a free online book for PyTorch engineers who move real models from CUDA to Cloud...",
-      "source": "dev",
-      "tag": "pytorch,  tpu",
-      "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj"
-    },
-    {
-      "title": "Tell us your story, and we might read it on the CodeNewbie Podcast 🎙️",
-      "hot": "❤️ 80 💬 54",
-      "desc": "Hi! I’m Lauren 👩🏼‍💻, the new host of the CodeNewbie Podcast, and I’d love to hear your...",
-      "source": "dev",
-      "tag": "codenewbie,  ai",
-      "url": "https://dev.to/codenewbie/tell-us-your-story-and-we-might-read-it-on-the-codenewbie-podcast-2840"
-    },
-    {
-      "title": "TorchTPU Performance: Execution Modes, XProf and Pallas Kernels",
-      "hot": "❤️ 18 💬 3",
-      "desc": "Build the TPU mental model first (tiles, functional graphs, the deferred pipeline, cache tiers, MXU...",
-      "source": "dev",
-      "tag": "pytorch,  tpu",
-      "url": "https://dev.to/gde/torchtpu-performance-execution-modes-xprof-and-pallas-kernels-5995"
+      "tag": "codenewbie,  podcast",
+      "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6"
     }
   ],
-  "updatedAt": "2026-12-04T09:01:43.514Z"
+  "updatedAt": "2026-12-04T18:09:52.734Z"
 }
