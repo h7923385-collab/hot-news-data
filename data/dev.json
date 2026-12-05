@@ -2,7 +2,7 @@
   "data": [
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 75 💬 42",
+      "hot": "❤️ 89 💬 46",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -10,7 +10,7 @@
     },
     {
       "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "hot": "❤️ 61 💬 3",
+      "hot": "❤️ 72 💬 3",
       "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
       "tag": "ai,  womenintech",
@@ -18,7 +18,7 @@
     },
     {
       "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 52 💬 4",
+      "hot": "❤️ 64 💬 7",
       "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
       "tag": "devchallenge,  mlhacks",
@@ -26,7 +26,7 @@
     },
     {
       "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "hot": "❤️ 14 💬 1",
+      "hot": "❤️ 20 💬 3",
       "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
       "source": "dev",
       "tag": "codenewbie,  ai",
@@ -34,51 +34,11 @@
     },
     {
       "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "hot": "❤️ 11 💬 1",
+      "hot": "❤️ 14 💬 3",
       "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
       "source": "dev",
       "tag": "gemma,  llm",
       "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
-    },
-    {
-      "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
-      "hot": "❤️ 8 💬 0",
-      "desc": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO)",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27"
-    },
-    {
-      "title": "Scaling PyTorch Across Cloud TPU Slices & Pods: SimpleFSDP, DTensor TP, Pallas RDMA & vLLM (Part 5)",
-      "hot": "❤️ 11 💬 1",
-      "desc": "Scale native PyTorch across Cloud TPU slices (ICI) and multi-slice pods (DCN) with tpu_dist, topology_aware_mesh, @spmd_",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/scaling-pytorch-across-cloud-tpu-slices-pods-simplefsdp-dtensor-tp-pallas-rdma-vllm-part-5-38gc"
-    },
-    {
-      "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
-      "hot": "❤️ 9 💬 0",
-      "desc": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero J",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
-    },
-    {
-      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
-      "hot": "❤️ 9 💬 0",
-      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
-    },
-    {
-      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
-      "hot": "❤️ 9 💬 0",
-      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
     },
     {
       "title": "Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?",
@@ -98,7 +58,7 @@
     },
     {
       "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "hot": "❤️ 37 💬 7",
+      "hot": "❤️ 37 💬 8",
       "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -113,8 +73,48 @@
       "url": "https://blog.mlh.com/take-the-dev-and-mlh-developer-census-for-a-chance-to-win-a-laptop-53k0"
     },
     {
+      "title": "Scaling PyTorch Across Cloud TPU Slices & Pods: SimpleFSDP, DTensor TP, Pallas RDMA & vLLM (Part 5)",
+      "hot": "❤️ 12 💬 1",
+      "desc": "Scale native PyTorch across Cloud TPU slices (ICI) and multi-slice pods (DCN) with tpu_dist, topology_aware_mesh, @spmd_",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/scaling-pytorch-across-cloud-tpu-slices-pods-simplefsdp-dtensor-tp-pallas-rdma-vllm-part-5-38gc"
+    },
+    {
+      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
+      "hot": "❤️ 10 💬 0",
+      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
+    },
+    {
+      "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
+      "hot": "❤️ 9 💬 0",
+      "desc": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO)",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27"
+    },
+    {
+      "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+      "hot": "❤️ 10 💬 0",
+      "desc": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero J",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
+    },
+    {
+      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
+      "hot": "❤️ 10 💬 0",
+      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
+    },
+    {
       "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
-      "hot": "❤️ 23 💬 30",
+      "hot": "❤️ 24 💬 31",
       "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
       "source": "dev",
       "tag": "mcp,  ai",
@@ -161,5 +161,5 @@
       "url": "https://dev.to/googleai/the-rise-of-ai-comprehension-debt-pn7"
     }
   ],
-  "updatedAt": "2026-12-05T01:05:23.162Z"
+  "updatedAt": "2026-12-05T09:16:16.001Z"
 }
