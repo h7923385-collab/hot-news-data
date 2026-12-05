@@ -2,43 +2,43 @@
   "data": [
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 58 💬 39",
+      "hot": "❤️ 75 💬 42",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
     },
     {
-      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "hot": "❤️ 12 💬 0",
-      "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
-      "source": "dev",
-      "tag": "codenewbie,  ai",
-      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a"
-    },
-    {
       "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "hot": "❤️ 24 💬 2",
+      "hot": "❤️ 61 💬 3",
       "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
       "tag": "ai,  womenintech",
       "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
     },
     {
-      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
-      "hot": "❤️ 9 💬 0",
-      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
+      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+      "hot": "❤️ 52 💬 4",
+      "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
+      "tag": "devchallenge,  mlhacks",
+      "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
     },
     {
-      "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
-      "hot": "❤️ 9 💬 0",
-      "desc": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero J",
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "hot": "❤️ 14 💬 1",
+      "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
       "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
+      "tag": "codenewbie,  ai",
+      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a"
+    },
+    {
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "hot": "❤️ 11 💬 1",
+      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
+      "source": "dev",
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
     },
     {
       "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
@@ -57,12 +57,28 @@
       "url": "https://dev.to/gde/scaling-pytorch-across-cloud-tpu-slices-pods-simplefsdp-dtensor-tp-pallas-rdma-vllm-part-5-38gc"
     },
     {
+      "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
+      "hot": "❤️ 9 💬 0",
+      "desc": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero J",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
+    },
+    {
       "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
       "hot": "❤️ 9 💬 0",
       "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
       "source": "dev",
       "tag": "machinelearning,  pytorch",
       "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
+    },
+    {
+      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
+      "hot": "❤️ 9 💬 0",
+      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
     },
     {
       "title": "Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?",
@@ -82,7 +98,7 @@
     },
     {
       "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "hot": "❤️ 35 💬 7",
+      "hot": "❤️ 37 💬 7",
       "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -98,23 +114,15 @@
     },
     {
       "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
-      "hot": "❤️ 23 💬 27",
+      "hot": "❤️ 23 💬 30",
       "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
       "source": "dev",
       "tag": "mcp,  ai",
       "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
     },
     {
-      "title": "Declarative WebMCP in React: Read the Form Before Updating State",
-      "hot": "❤️ 24 💬 6",
-      "desc": "React state and browser-managed form values do not always have the same owner. That becomes...",
-      "source": "dev",
-      "tag": "mcp,  react",
-      "url": "https://dev.to/gde/declarative-webmcp-in-react-read-the-form-before-updating-state-ogn"
-    },
-    {
       "title": "The mental toll of working in tech",
-      "hot": "❤️ 168 💬 95",
+      "hot": "❤️ 168 💬 96",
       "desc": "Hi folks! 👋 It's been a while since I last wrote here. As some of you may remember, some time ago I...",
       "source": "dev",
       "tag": "mentalhealth,  discuss",
@@ -151,15 +159,7 @@
       "source": "dev",
       "tag": "ai,  googlecloud",
       "url": "https://dev.to/googleai/the-rise-of-ai-comprehension-debt-pn7"
-    },
-    {
-      "title": "What Breaks After You Ship With AI?",
-      "hot": "❤️ 22 💬 1",
-      "desc": "Hi friends! 👋 I'm so excited! I've been counting down the days, and the first episode of the new...",
-      "source": "dev",
-      "tag": "codenewbie,  podcast",
-      "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6"
     }
   ],
-  "updatedAt": "2026-12-04T18:09:52.734Z"
+  "updatedAt": "2026-12-05T01:05:23.162Z"
 }
