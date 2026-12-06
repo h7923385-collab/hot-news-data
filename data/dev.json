@@ -2,39 +2,31 @@
   "data": [
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 97 💬 57",
+      "hot": "❤️ 99 💬 60",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
     },
     {
-      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 66 💬 7",
-      "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
-      "source": "dev",
-      "tag": "devchallenge,  mlhacks",
-      "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
-    },
-    {
       "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "hot": "❤️ 73 💬 4",
+      "hot": "❤️ 72 💬 4",
       "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
       "tag": "ai,  womenintech",
       "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
     },
     {
-      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "hot": "❤️ 19 💬 3",
-      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
+      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+      "hot": "❤️ 67 💬 7",
+      "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
+      "tag": "devchallenge,  mlhacks",
+      "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
     },
     {
       "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "hot": "❤️ 23 💬 6",
+      "hot": "❤️ 23 💬 9",
       "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
       "source": "dev",
       "tag": "codenewbie,  ai",
@@ -73,6 +65,14 @@
       "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
     },
     {
+      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
+      "hot": "❤️ 10 💬 0",
+      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
+    },
+    {
       "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
       "hot": "❤️ 9 💬 0",
       "desc": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO)",
@@ -81,12 +81,12 @@
       "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27"
     },
     {
-      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
-      "hot": "❤️ 10 💬 0",
-      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "hot": "❤️ 20 💬 5",
+      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
       "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
     },
     {
       "title": "The mental toll of working in tech",
@@ -113,20 +113,20 @@
       "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f"
     },
     {
+      "title": "Welcome Thread - v404",
+      "hot": "❤️ 52 💬 308",
+      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
+      "source": "dev",
+      "tag": "welcome",
+      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
+    },
+    {
       "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
       "hot": "❤️ 38 💬 9",
       "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
       "tag": "ai,  googlecloud",
       "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
-    },
-    {
-      "title": "Welcome Thread - v404",
-      "hot": "❤️ 47 💬 290",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
     },
     {
       "title": "What Breaks After You Ship With AI?",
@@ -161,5 +161,5 @@
       "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
     }
   ],
-  "updatedAt": "2026-12-06T00:18:09.528Z"
+  "updatedAt": "2026-12-06T07:52:33.422Z"
 }

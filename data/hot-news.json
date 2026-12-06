@@ -1,42 +1,34 @@
 {
-  "updatedAt": "2026-12-06T00:18:09.528Z",
+  "updatedAt": "2026-12-06T07:52:33.422Z",
   "source": "live",
   "dev": [
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 97 💬 57",
+      "hot": "❤️ 99 💬 60",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
     },
     {
-      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 66 💬 7",
-      "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
-      "source": "dev",
-      "tag": "devchallenge,  mlhacks",
-      "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
-    },
-    {
       "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "hot": "❤️ 73 💬 4",
+      "hot": "❤️ 72 💬 4",
       "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
       "tag": "ai,  womenintech",
       "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
     },
     {
-      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "hot": "❤️ 19 💬 3",
-      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
+      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+      "hot": "❤️ 67 💬 7",
+      "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
+      "tag": "devchallenge,  mlhacks",
+      "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
     },
     {
       "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "hot": "❤️ 23 💬 6",
+      "hot": "❤️ 23 💬 9",
       "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
       "source": "dev",
       "tag": "codenewbie,  ai",
@@ -75,6 +67,14 @@
       "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
     },
     {
+      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
+      "hot": "❤️ 10 💬 0",
+      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
+    },
+    {
       "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
       "hot": "❤️ 9 💬 0",
       "desc": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO)",
@@ -83,12 +83,12 @@
       "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27"
     },
     {
-      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
-      "hot": "❤️ 10 💬 0",
-      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "hot": "❤️ 20 💬 5",
+      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
       "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
     },
     {
       "title": "The mental toll of working in tech",
@@ -115,20 +115,20 @@
       "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f"
     },
     {
+      "title": "Welcome Thread - v404",
+      "hot": "❤️ 52 💬 308",
+      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
+      "source": "dev",
+      "tag": "welcome",
+      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
+    },
+    {
       "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
       "hot": "❤️ 38 💬 9",
       "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
       "tag": "ai,  googlecloud",
       "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
-    },
-    {
-      "title": "Welcome Thread - v404",
-      "hot": "❤️ 47 💬 290",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
     },
     {
       "title": "What Breaks After You Ship With AI?",
@@ -165,167 +165,305 @@
   ],
   "tech": [
     {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "hot": "3.0m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 66 points",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "hot": "3.0m",
+      "desc": "microsoft.ai",
+      "source": "tech",
+      "tag": "⬆️ 171 points",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    },
+    {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "hot": "3.0m",
       "desc": "anthropic.com",
       "source": "tech",
-      "tag": "⬆️ 837 points",
+      "tag": "⬆️ 1071 points",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "title": "OpenBridge, a modern standard for industrial UIs",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "hot": "3.0m",
-      "desc": "openbridge.no",
+      "desc": "esa.int",
       "source": "tech",
-      "tag": "⬆️ 132 points",
-      "url": "https://www.openbridge.no"
-    },
-    {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "hot": "3.0m",
-      "desc": "dreamstation.systems",
-      "source": "tech",
-      "tag": "⬆️ 151 points",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html"
-    },
-    {
-      "title": "Your Attention Costs $100k",
-      "hot": "3.0m",
-      "desc": "tornikeo.com",
-      "source": "tech",
-      "tag": "⬆️ 979 points",
-      "url": "https://tornikeo.com/your-attention-costs-100k/"
-    },
-    {
-      "title": "Cryptography rumors are getting more specific",
-      "hot": "2.9m",
-      "desc": "johndcook.com",
-      "source": "tech",
-      "tag": "⬆️ 83 points",
-      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/"
-    },
-    {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 524 points",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
-    },
-    {
-      "title": "I'm Archiving the GTK Bindings",
-      "hot": "2.9m",
-      "desc": "forum.crystal-lang.org",
-      "source": "tech",
-      "tag": "⬆️ 53 points",
-      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601"
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "hot": "2.9m",
-      "desc": "mistral.ai",
-      "source": "tech",
-      "tag": "⬆️ 304 points",
-      "url": "https://mistral.ai/products/vibe/"
-    },
-    {
-      "title": "RSS Still Works",
-      "hot": "2.9m",
-      "desc": "toolbox.rss.here.now",
-      "source": "tech",
-      "tag": "⬆️ 194 points",
-      "url": "https://toolbox.rss.here.now/"
-    },
-    {
-      "title": "The need for at least a third mobile OS option",
-      "hot": "2.9m",
-      "desc": "blog.ovalerio.net",
-      "source": "tech",
-      "tag": "⬆️ 84 points",
-      "url": "https://blog.ovalerio.net/archives/3359"
-    },
-    {
-      "title": "Royal Society Publishing Photography Competition Finalists 2026",
-      "hot": "2.9m",
-      "desc": "royalsociety.org",
-      "source": "tech",
-      "tag": "⬆️ 34 points",
-      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/"
-    },
-    {
-      "title": "Yes, P-256 is probably cooked",
-      "hot": "2.8m",
-      "desc": "int08h.com",
-      "source": "tech",
-      "tag": "⬆️ 191 points",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
-    },
-    {
-      "title": "Science Fiction for People Who Hate Science Fiction",
-      "hot": "2.8m",
-      "desc": "classicsofsciencefiction.com",
-      "source": "tech",
-      "tag": "⬆️ 49 points",
-      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/"
-    },
-    {
-      "title": "Proof-oriented programming in Verus vs. Lean",
-      "hot": "2.8m",
-      "desc": "willcrichton.net",
-      "source": "tech",
-      "tag": "⬆️ 30 points",
-      "url": "https://willcrichton.net/notes/verus-lean-bitset/"
+      "tag": "⬆️ 113 points",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
     },
     {
       "title": "The bitter lesson for agent memory",
-      "hot": "2.8m",
+      "hot": "2.9m",
       "desc": "hatchery.build",
       "source": "tech",
-      "tag": "⬆️ 3 points",
+      "tag": "⬆️ 271 points",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
     },
     {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "hot": "2.8m",
-      "desc": "latinamericanpost.com",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "hot": "2.9m",
+      "desc": "oleksgorpynich.com",
       "source": "tech",
-      "tag": "⬆️ 129 points",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+      "tag": "⬆️ 158 points",
+      "url": "https://oleksgorpynich.com/blog/claude-drone"
     },
     {
-      "title": "Celestial Navigation",
-      "hot": "2.8m",
-      "desc": "calebkruse.com",
+      "title": "Open Music Theory",
+      "hot": "2.9m",
+      "desc": "viva.pressbooks.pub",
       "source": "tech",
-      "tag": "⬆️ 17 points",
-      "url": "https://calebkruse.com/10-projects/sextant/"
+      "tag": "⬆️ 126 points",
+      "url": "https://viva.pressbooks.pub/openmusictheory/"
     },
     {
-      "title": "Anthropic is not living up to its ideals",
-      "hot": "2.7m",
-      "desc": "lesswrong.com",
+      "title": "Minisign 2 Is Here",
+      "hot": "2.9m",
+      "desc": "00f.net",
+      "source": "tech",
+      "tag": "⬆️ 10 points",
+      "url": "https://00f.net/2026/12/04/minisign2/"
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "hot": "2.9m",
+      "desc": "openbridge.no",
+      "source": "tech",
+      "tag": "⬆️ 277 points",
+      "url": "https://www.openbridge.no"
+    },
+    {
+      "title": "Two-Photon Mesoscope",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 41 points",
+      "url": "https://github.com/benkrasnow/Two_photon_mesoscope"
+    },
+    {
+      "title": "Pioneer Head Unit Animations",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 16 points",
+      "url": "https://github.com/youxufkhan/carozerra"
+    },
+    {
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 61 points",
+      "url": "https://github.com/baidu/Unlimited-SVG/"
+    },
+    {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 112 points",
+      "url": "https://github.com/ActionRetro/nugget-linux"
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "hot": "2.8m",
+      "desc": "hazyresearch.stanford.edu",
+      "source": "tech",
+      "tag": "⬆️ 58 points",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "hot": "2.8m",
+      "desc": "blog.ovalerio.net",
       "source": "tech",
       "tag": "⬆️ 229 points",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+      "url": "https://blog.ovalerio.net/archives/3359"
     },
     {
-      "title": "All-Attention Transformer",
-      "hot": "2.7m",
-      "desc": "arxiv.org",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "hot": "2.8m",
+      "desc": "sciencefocus.com",
       "source": "tech",
-      "tag": "⬆️ 25 points",
-      "url": "https://arxiv.org/abs/1907.01470"
+      "tag": "⬆️ 35 points",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage"
     },
     {
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
-      "hot": "2.7m",
-      "desc": "roboticscenter.ai",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "hot": "2.8m",
+      "desc": "mistral.ai",
       "source": "tech",
-      "tag": "⬆️ 7 points",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
+      "tag": "⬆️ 385 points",
+      "url": "https://mistral.ai/products/vibe/"
+    },
+    {
+      "title": "Time to Replace the Managers with AI?",
+      "hot": "2.7m",
+      "desc": "openexecutive.ai",
+      "source": "tech",
+      "tag": "⬆️ 22 points",
+      "url": "https://openexecutive.ai"
+    },
+    {
+      "title": "Practical Quantum Safe Bitcoin",
+      "hot": "2.7m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 34 points",
+      "url": "https://github.com/EspressoSystems/PQSB"
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "hot": "2.7m",
+      "desc": "dreamstation.systems",
+      "source": "tech",
+      "tag": "⬆️ 204 points",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html"
+    }
+  ],
+  "github": [
+    {
+      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI ",
+      "hot": "⭐ 10.3k",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background ",
+      "hot": "⭐ 3.9k",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "source": "github",
+      "tag": "C++",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "title": "gamingwithhomie/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows",
+      "hot": "⭐ 3.2k",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "source": "github",
+      "tag": "HLSL",
+      "url": "https://github.com/gamingwithhomie/larp"
+    },
+    {
+      "title": "openai/mcpfs: MCP Filesystem Tools",
+      "hot": "⭐ 2.0k",
+      "desc": "MCP Filesystem Tools",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "title": "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on",
+      "hot": "⭐ 1.7k",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and infe",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "title": "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型",
+      "hot": "⭐ 1.3k",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "source": "github",
+      "tag": "HTML",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "title": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology",
+      "hot": "⭐ 1.2k",
+      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forev",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+    },
+    {
+      "title": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visu",
+      "hot": "⭐ 1.2k",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "title": "Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！",
+      "hot": "⭐ 1.2k",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "source": "github",
+      "tag": "Go",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "title": "EchoStretch/kstuff-ng: ",
+      "hot": "⭐ 1.2k",
+      "desc": "EchoStretch/kstuff-ng",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "title": "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and fil",
+      "hot": "⭐ 1.2k",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/Wangdev0/ebti"
+    },
+    {
+      "title": "seeARMS/keystone: A free, open-source virtual AI Key and AI Port for UniFi Prote",
+      "hot": "⭐ 1.1k",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with loca",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/seeARMS/keystone"
+    },
+    {
+      "title": "MiniMax-AI/MiniMax-M4: ",
+      "hot": "⭐ 1.1k",
+      "desc": "MiniMax-AI/MiniMax-M4",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "title": "wespreadjam/openaeo: ",
+      "hot": "⭐ 954",
+      "desc": "wespreadjam/openaeo",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/wespreadjam/openaeo"
+    },
+    {
+      "title": "NebuSec/ArtexPot: Honeypots that hack the hacking agent back",
+      "hot": "⭐ 925",
+      "desc": "Honeypots that hack the hacking agent back",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/NebuSec/ArtexPot"
     }
   ],
   "space": [
+    {
+      "title": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
+      "hot": "12/6",
+      "desc": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeti",
+      "source": "space",
+      "tag": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/"
+    },
+    {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "hot": "12/6",
+      "desc": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy ",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
+    },
     {
       "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
       "hot": "12/5",
@@ -429,144 +567,6 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
-    },
-    {
-      "title": "Major Storm Soaks Southern California",
-      "hot": "12/4",
-      "desc": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
-    },
-    {
-      "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-      "hot": "12/4",
-      "desc": "Liftoff of the Falcon 9 on the MDA Chorus mission from pad 40 at Cape Canaveral Space Force Station is scheduled for 7:55 a.m. EST (1255 UTC), at the ",
-      "source": "space",
-      "tag": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
-    }
-  ],
-  "github": [
-    {
-      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI ",
-      "hot": "⭐ 9.7k",
-      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/wrong-nebula/forma"
-    },
-    {
-      "title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background ",
-      "hot": "⭐ 3.7k",
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "source": "github",
-      "tag": "C++",
-      "url": "https://github.com/mxhm11cr/WSM"
-    },
-    {
-      "title": "gamingwithhomie/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows",
-      "hot": "⭐ 1.9k",
-      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "source": "github",
-      "tag": "HLSL",
-      "url": "https://github.com/gamingwithhomie/larp"
-    },
-    {
-      "title": "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on",
-      "hot": "⭐ 1.6k",
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and infe",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/luka0x12/Lyra"
-    },
-    {
-      "title": "openai/mcpfs: MCP Filesystem Tools",
-      "hot": "⭐ 1.6k",
-      "desc": "MCP Filesystem Tools",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/openai/mcpfs"
-    },
-    {
-      "title": "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型",
-      "hot": "⭐ 1.3k",
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "source": "github",
-      "tag": "HTML",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
-    },
-    {
-      "title": "EchoStretch/kstuff-ng: ",
-      "hot": "⭐ 1.2k",
-      "desc": "EchoStretch/kstuff-ng",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/EchoStretch/kstuff-ng"
-    },
-    {
-      "title": "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and fil",
-      "hot": "⭐ 1.2k",
-      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/Wangdev0/ebti"
-    },
-    {
-      "title": "Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！",
-      "hot": "⭐ 1.1k",
-      "desc": "去你妈的限速，百度网盘不限速下载！",
-      "source": "github",
-      "tag": "Go",
-      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
-    },
-    {
-      "title": "seeARMS/keystone: A free, open-source virtual AI Key and AI Port for UniFi Prote",
-      "hot": "⭐ 1.1k",
-      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with loca",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/seeARMS/keystone"
-    },
-    {
-      "title": "MiniMax-AI/MiniMax-M4: ",
-      "hot": "⭐ 1.0k",
-      "desc": "MiniMax-AI/MiniMax-M4",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-    },
-    {
-      "title": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology",
-      "hot": "⭐ 980",
-      "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forev",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
-    },
-    {
-      "title": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visu",
-      "hot": "⭐ 960",
-      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
-    },
-    {
-      "title": "wespreadjam/openaeo: ",
-      "hot": "⭐ 947",
-      "desc": "wespreadjam/openaeo",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/wespreadjam/openaeo"
-    },
-    {
-      "title": "antfu/img-auto-parallax: An <img> drop-in WebComponent that brings any photo to ",
-      "hot": "⭐ 913",
-      "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/antfu/img-auto-parallax"
     }
   ]
 }
