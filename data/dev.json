@@ -2,43 +2,43 @@
   "data": [
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 92 💬 53",
+      "hot": "❤️ 97 💬 57",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
     },
     {
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "hot": "❤️ 72 💬 4",
-      "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
-      "source": "dev",
-      "tag": "ai,  womenintech",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
-    },
-    {
       "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 64 💬 7",
+      "hot": "❤️ 66 💬 7",
       "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
       "tag": "devchallenge,  mlhacks",
       "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
     },
     {
-      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "hot": "❤️ 23 💬 5",
-      "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "hot": "❤️ 73 💬 4",
+      "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
-      "tag": "codenewbie,  ai",
-      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a"
+      "tag": "ai,  womenintech",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
     },
     {
       "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "hot": "❤️ 17 💬 3",
+      "hot": "❤️ 19 💬 3",
       "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
       "source": "dev",
       "tag": "gemma,  llm",
       "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
+    },
+    {
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "hot": "❤️ 23 💬 6",
+      "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
+      "source": "dev",
+      "tag": "codenewbie,  ai",
+      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a"
     },
     {
       "title": "Gemma 4 E2B on an Intel Iris Xe Laptop: Vulkan, SYCL, OpenVINO or the CPU?",
@@ -57,14 +57,6 @@
       "url": "https://dev.to/heraistudio/building-ai-better-and-building-better-ai-one-cyberdeck-at-a-time-1pnc"
     },
     {
-      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "hot": "❤️ 38 💬 8",
-      "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
-      "source": "dev",
-      "tag": "ai,  googlecloud",
-      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
-    },
-    {
       "title": "Take the DEV and MLH Developer Census for a chance to win a laptop 💻 🎊",
       "hot": "❤️ 17 💬 1",
       "desc": "We're bringing DEV and Major League Hacking (MLH) together for the Developer Census, and we're...",
@@ -73,28 +65,12 @@
       "url": "https://blog.mlh.com/take-the-dev-and-mlh-developer-census-for-a-chance-to-win-a-laptop-53k0"
     },
     {
-      "title": "Scaling PyTorch Across Cloud TPU Slices & Pods: SimpleFSDP, DTensor TP, Pallas RDMA & vLLM (Part 5)",
-      "hot": "❤️ 12 💬 1",
-      "desc": "Scale native PyTorch across Cloud TPU slices (ICI) and multi-slice pods (DCN) with tpu_dist, topology_aware_mesh, @spmd_",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/scaling-pytorch-across-cloud-tpu-slices-pods-simplefsdp-dtensor-tp-pallas-rdma-vllm-part-5-38gc"
-    },
-    {
       "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
       "hot": "❤️ 10 💬 0",
       "desc": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero J",
       "source": "dev",
       "tag": "machinelearning,  pytorch",
       "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
-    },
-    {
-      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
-      "hot": "❤️ 10 💬 0",
-      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
     },
     {
       "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
@@ -111,14 +87,6 @@
       "source": "dev",
       "tag": "machinelearning,  pytorch",
       "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
-    },
-    {
-      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
-      "hot": "❤️ 24 💬 32",
-      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
-      "source": "dev",
-      "tag": "mcp,  ai",
-      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
     },
     {
       "title": "The mental toll of working in tech",
@@ -145,12 +113,20 @@
       "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f"
     },
     {
-      "title": "The Rise of AI Comprehension Debt",
-      "hot": "❤️ 31 💬 9",
-      "desc": "As we take on more ambitious projects with AI, a new trend is emerging, and some are calling...",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "hot": "❤️ 38 💬 9",
+      "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
       "tag": "ai,  googlecloud",
-      "url": "https://dev.to/googleai/the-rise-of-ai-comprehension-debt-pn7"
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
+    },
+    {
+      "title": "Welcome Thread - v404",
+      "hot": "❤️ 47 💬 290",
+      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
+      "source": "dev",
+      "tag": "welcome",
+      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
     },
     {
       "title": "What Breaks After You Ship With AI?",
@@ -159,7 +135,31 @@
       "source": "dev",
       "tag": "codenewbie,  podcast",
       "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6"
+    },
+    {
+      "title": "Scaling PyTorch Across Cloud TPU Slices & Pods: SimpleFSDP, DTensor TP, Pallas RDMA & vLLM (Part 5)",
+      "hot": "❤️ 13 💬 1",
+      "desc": "Scale native PyTorch across Cloud TPU slices (ICI) and multi-slice pods (DCN) with tpu_dist, topology_aware_mesh, @spmd_",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/scaling-pytorch-across-cloud-tpu-slices-pods-simplefsdp-dtensor-tp-pallas-rdma-vllm-part-5-38gc"
+    },
+    {
+      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
+      "hot": "❤️ 11 💬 0",
+      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
+      "source": "dev",
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
+    },
+    {
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "hot": "❤️ 24 💬 34",
+      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
+      "source": "dev",
+      "tag": "mcp,  ai",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
     }
   ],
-  "updatedAt": "2026-12-05T18:13:01.157Z"
+  "updatedAt": "2026-12-06T00:18:09.528Z"
 }
