@@ -2,7 +2,7 @@
   "data": [
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 99 💬 60",
+      "hot": "❤️ 108 💬 70",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -18,7 +18,7 @@
     },
     {
       "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 67 💬 7",
+      "hot": "❤️ 69 💬 9",
       "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
       "tag": "devchallenge,  mlhacks",
@@ -49,12 +49,12 @@
       "url": "https://dev.to/heraistudio/building-ai-better-and-building-better-ai-one-cyberdeck-at-a-time-1pnc"
     },
     {
-      "title": "Take the DEV and MLH Developer Census for a chance to win a laptop 💻 🎊",
-      "hot": "❤️ 17 💬 1",
-      "desc": "We're bringing DEV and Major League Hacking (MLH) together for the Developer Census, and we're...",
+      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
+      "hot": "❤️ 10 💬 0",
+      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
       "source": "dev",
-      "tag": "discuss,  data",
-      "url": "https://blog.mlh.com/take-the-dev-and-mlh-developer-census-for-a-chance-to-win-a-laptop-53k0"
+      "tag": "machinelearning,  pytorch",
+      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
     },
     {
       "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
@@ -63,14 +63,6 @@
       "source": "dev",
       "tag": "machinelearning,  pytorch",
       "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
-    },
-    {
-      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
-      "hot": "❤️ 10 💬 0",
-      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
     },
     {
       "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
@@ -82,7 +74,7 @@
     },
     {
       "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "hot": "❤️ 20 💬 5",
+      "hot": "❤️ 21 💬 6",
       "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
       "source": "dev",
       "tag": "gemma,  llm",
@@ -111,14 +103,6 @@
       "source": "dev",
       "tag": "googlecloud,  postgres",
       "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f"
-    },
-    {
-      "title": "Welcome Thread - v404",
-      "hot": "❤️ 52 💬 308",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
     },
     {
       "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
@@ -154,12 +138,28 @@
     },
     {
       "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
-      "hot": "❤️ 24 💬 34",
+      "hot": "❤️ 25 💬 39",
       "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
       "source": "dev",
       "tag": "mcp,  ai",
       "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
+    },
+    {
+      "title": "NYC: Escape the IVR at Twilio Assemble (Dec 8, Brooklyn)",
+      "hot": "❤️ 16 💬 0",
+      "desc": "If you're building AI agents in New York, this one's worth a weeknight.  Twilio Assemble, Twilio's...",
+      "source": "dev",
+      "tag": "ai,  events",
+      "url": "https://dev.to/twilio/nyc-escape-the-ivr-at-twilio-assemble-dec-8-brooklyn-2dmb"
+    },
+    {
+      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+      "hot": "❤️ 48 💬 69",
+      "desc": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $",
+      "source": "dev",
+      "tag": "ai,  programming",
+      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857"
     }
   ],
-  "updatedAt": "2026-12-06T07:52:33.422Z"
+  "updatedAt": "2026-12-06T16:38:05.902Z"
 }
