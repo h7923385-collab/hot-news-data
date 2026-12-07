@@ -2,7 +2,7 @@
   "data": [
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 110 💬 75",
+      "hot": "❤️ 115 💬 78",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -17,40 +17,8 @@
       "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-vulkan-sycl-openvino-or-the-cpu-437f"
     },
     {
-      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
-      "hot": "❤️ 10 💬 0",
-      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
-    },
-    {
-      "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
-      "hot": "❤️ 10 💬 0",
-      "desc": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero J",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
-    },
-    {
-      "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
-      "hot": "❤️ 9 💬 0",
-      "desc": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO)",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27"
-    },
-    {
-      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "hot": "❤️ 22 💬 6",
-      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
-      "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
-    },
-    {
       "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "hot": "❤️ 73 💬 5",
+      "hot": "❤️ 81 💬 6",
       "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
       "tag": "ai,  womenintech",
@@ -58,7 +26,7 @@
     },
     {
       "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 71 💬 10",
+      "hot": "❤️ 76 💬 11",
       "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
       "tag": "devchallenge,  mlhacks",
@@ -66,7 +34,7 @@
     },
     {
       "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "hot": "❤️ 23 💬 11",
+      "hot": "❤️ 24 💬 11",
       "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
       "source": "dev",
       "tag": "codenewbie,  ai",
@@ -90,11 +58,19 @@
     },
     {
       "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "hot": "❤️ 39 💬 11",
+      "hot": "❤️ 41 💬 12",
       "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
       "tag": "ai,  googlecloud",
       "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
+    },
+    {
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "hot": "❤️ 26 💬 50",
+      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
+      "source": "dev",
+      "tag": "mcp,  ai",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
     },
     {
       "title": "What Breaks After You Ship With AI?",
@@ -105,28 +81,12 @@
       "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6"
     },
     {
-      "title": "Scaling PyTorch Across Cloud TPU Slices & Pods: SimpleFSDP, DTensor TP, Pallas RDMA & vLLM (Part 5)",
-      "hot": "❤️ 13 💬 1",
-      "desc": "Scale native PyTorch across Cloud TPU slices (ICI) and multi-slice pods (DCN) with tpu_dist, topology_aware_mesh, @spmd_",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "hot": "❤️ 25 💬 6",
+      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
       "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/scaling-pytorch-across-cloud-tpu-slices-pods-simplefsdp-dtensor-tp-pallas-rdma-vllm-part-5-38gc"
-    },
-    {
-      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
-      "hot": "❤️ 11 💬 0",
-      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
-    },
-    {
-      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
-      "hot": "❤️ 26 💬 48",
-      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
-      "source": "dev",
-      "tag": "mcp,  ai",
-      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
     },
     {
       "title": "NYC: Escape the IVR at Twilio Assemble (Dec 8, Brooklyn)",
@@ -145,21 +105,61 @@
       "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857"
     },
     {
-      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
-      "hot": "❤️ 25 💬 16",
-      "desc": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, ",
-      "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"
-    },
-    {
       "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
       "hot": "❤️ 23 💬 2",
       "desc": "The TorchTPU Book is a free online book for PyTorch engineers who move real models from CUDA to Cloud...",
       "source": "dev",
       "tag": "pytorch,  tpu",
       "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj"
+    },
+    {
+      "title": "Tell us your story, and we might read it on the CodeNewbie Podcast 🎙️",
+      "hot": "❤️ 97 💬 58",
+      "desc": "Hi! I’m Lauren 👩🏼‍💻, the new host of the CodeNewbie Podcast, and I’d love to hear your...",
+      "source": "dev",
+      "tag": "codenewbie,  ai",
+      "url": "https://dev.to/codenewbie/tell-us-your-story-and-we-might-read-it-on-the-codenewbie-podcast-2840"
+    },
+    {
+      "title": "Welcome Thread - v404",
+      "hot": "❤️ 63 💬 388",
+      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
+      "source": "dev",
+      "tag": "welcome",
+      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
+    },
+    {
+      "title": "Building AI Better and Building Better AI, One Cyberdeck at a Time",
+      "hot": "❤️ 21 💬 1",
+      "desc": "Hello, all! Been a while. There's a reason for that...I've been busy standing up a nonprofit! And...",
+      "source": "dev",
+      "tag": "ai,  womenintech",
+      "url": "https://dev.to/heraistudio/building-ai-better-and-building-better-ai-one-cyberdeck-at-a-time-1pnc"
+    },
+    {
+      "title": "Take the DEV and MLH Developer Census for a chance to win a laptop 💻 🎊",
+      "hot": "❤️ 17 💬 2",
+      "desc": "We're bringing DEV and Major League Hacking (MLH) together for the Developer Census, and we're...",
+      "source": "dev",
+      "tag": "discuss,  data",
+      "url": "https://blog.mlh.com/take-the-dev-and-mlh-developer-census-for-a-chance-to-win-a-laptop-53k0"
+    },
+    {
+      "title": "What was your win this week!?",
+      "hot": "❤️ 115 💬 59",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d"
+    },
+    {
+      "title": "Home Office Nightmare",
+      "hot": "❤️ 62 💬 15",
+      "desc": "I Constantly Try to Survive Reality  Maybe that's why I built an entire universe, including a...",
+      "source": "dev",
+      "tag": "discuss,  mentalhealth",
+      "url": "https://dev.to/thethirdcup/home-office-nightmare-2ja0"
     }
   ],
-  "updatedAt": "2026-12-07T03:58:15.029Z"
+  "updatedAt": "2026-12-07T14:34:29.741Z"
 }

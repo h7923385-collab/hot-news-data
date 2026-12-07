@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T03:58:15.029Z",
+  "updatedAt": "2026-12-07T14:34:29.741Z",
   "source": "live",
   "dev": [
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 110 💬 75",
+      "hot": "❤️ 115 💬 78",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -19,40 +19,8 @@
       "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-vulkan-sycl-openvino-or-the-cpu-437f"
     },
     {
-      "title": "Pre-Train Transformers & Fine-Tune HuggingFace LLMs with LoRA on Native PyTorch TPUs (Part 2)",
-      "hot": "❤️ 10 💬 0",
-      "desc": "Pre-train a modern Causal Transformer from scratch with activation checkpointing, 10.2x lower HBM chunked cross-entropy,",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/pre-train-transformers-fine-tune-huggingface-llms-with-lora-on-native-pytorch-tpus-part-2-16fj"
-    },
-    {
-      "title": "Run Any PyTorch LLM Natively on Google TPUs: A Zero-to-Hero Guide to TorchTPU (Part 1)",
-      "hot": "❤️ 10 💬 0",
-      "desc": "Run standard PyTorch and HuggingFace LLMs directly on Google Cloud TPUs using TorchTPU (torch.device('tpu')) with zero J",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/run-any-pytorch-llm-natively-on-google-tpus-a-zero-to-hero-guide-to-torchtpu-part-1-3hj7"
-    },
-    {
-      "title": "Post-Training Alignment (DPO) & Live Online GRPO Reinforcement Learning on TPUs with TorchTPU (Part 3)",
-      "hot": "❤️ 9 💬 0",
-      "desc": "Run static-shape compiled Direct Preference Optimization (DPO) and live online Group Relative Policy Optimization (GRPO)",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/post-training-alignment-dpo-live-online-grpo-reinforcement-learning-on-tpus-with-torchtpu-part-p27"
-    },
-    {
-      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "hot": "❤️ 22 💬 6",
-      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
-      "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
-    },
-    {
       "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "hot": "❤️ 73 💬 5",
+      "hot": "❤️ 81 💬 6",
       "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
       "tag": "ai,  womenintech",
@@ -60,7 +28,7 @@
     },
     {
       "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 71 💬 10",
+      "hot": "❤️ 76 💬 11",
       "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
       "tag": "devchallenge,  mlhacks",
@@ -68,7 +36,7 @@
     },
     {
       "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
-      "hot": "❤️ 23 💬 11",
+      "hot": "❤️ 24 💬 11",
       "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
       "source": "dev",
       "tag": "codenewbie,  ai",
@@ -92,11 +60,19 @@
     },
     {
       "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "hot": "❤️ 39 💬 11",
+      "hot": "❤️ 41 💬 12",
       "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
       "source": "dev",
       "tag": "ai,  googlecloud",
       "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85"
+    },
+    {
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "hot": "❤️ 26 💬 50",
+      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
+      "source": "dev",
+      "tag": "mcp,  ai",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
     },
     {
       "title": "What Breaks After You Ship With AI?",
@@ -107,28 +83,12 @@
       "url": "https://dev.to/codenewbie/what-breaks-after-you-ship-with-ai-1bb6"
     },
     {
-      "title": "Scaling PyTorch Across Cloud TPU Slices & Pods: SimpleFSDP, DTensor TP, Pallas RDMA & vLLM (Part 5)",
-      "hot": "❤️ 13 💬 1",
-      "desc": "Scale native PyTorch across Cloud TPU slices (ICI) and multi-slice pods (DCN) with tpu_dist, topology_aware_mesh, @spmd_",
+      "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "hot": "❤️ 25 💬 6",
+      "desc": "A 4 GB GTX 1650 Ti runs Gemma 4 E2B as accurately as an 8 GB RTX 3050, and on both cards E2B finds about one hidden code",
       "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/scaling-pytorch-across-cloud-tpu-slices-pods-simplefsdp-dtensor-tp-pallas-rdma-vllm-part-5-38gc"
-    },
-    {
-      "title": "FlashAttention on TPUs (splash_sdpa), Custom Verified Pallas Kernels & XProf in TorchTPU (Part 4)",
-      "hot": "❤️ 11 💬 0",
-      "desc": "Eliminate O(S^2) attention HBM bottlenecks on Google TPUs with torch.tpu.ops.splash_sdpa (6.39x faster at 4K, 1.2 GiB vs",
-      "source": "dev",
-      "tag": "machinelearning,  pytorch",
-      "url": "https://dev.to/gde/flashattention-on-tpus-splashsdpa-custom-verified-pallas-kernels-xprof-in-torchtpu-part-4-44ki"
-    },
-    {
-      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
-      "hot": "❤️ 26 💬 48",
-      "desc": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
-      "source": "dev",
-      "tag": "mcp,  ai",
-      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai"
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
     },
     {
       "title": "NYC: Escape the IVR at Twilio Assemble (Dec 8, Brooklyn)",
@@ -147,23 +107,371 @@
       "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857"
     },
     {
-      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
-      "hot": "❤️ 25 💬 16",
-      "desc": "Gemma 4 12B, as served on an 8 GB RTX 3050, answered 485 of 500 tool-calling tasks. E4B needs thinking on to reach 435, ",
-      "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8"
-    },
-    {
       "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
       "hot": "❤️ 23 💬 2",
       "desc": "The TorchTPU Book is a free online book for PyTorch engineers who move real models from CUDA to Cloud...",
       "source": "dev",
       "tag": "pytorch,  tpu",
       "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj"
+    },
+    {
+      "title": "Tell us your story, and we might read it on the CodeNewbie Podcast 🎙️",
+      "hot": "❤️ 97 💬 58",
+      "desc": "Hi! I’m Lauren 👩🏼‍💻, the new host of the CodeNewbie Podcast, and I’d love to hear your...",
+      "source": "dev",
+      "tag": "codenewbie,  ai",
+      "url": "https://dev.to/codenewbie/tell-us-your-story-and-we-might-read-it-on-the-codenewbie-podcast-2840"
+    },
+    {
+      "title": "Welcome Thread - v404",
+      "hot": "❤️ 63 💬 388",
+      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
+      "source": "dev",
+      "tag": "welcome",
+      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
+    },
+    {
+      "title": "Building AI Better and Building Better AI, One Cyberdeck at a Time",
+      "hot": "❤️ 21 💬 1",
+      "desc": "Hello, all! Been a while. There's a reason for that...I've been busy standing up a nonprofit! And...",
+      "source": "dev",
+      "tag": "ai,  womenintech",
+      "url": "https://dev.to/heraistudio/building-ai-better-and-building-better-ai-one-cyberdeck-at-a-time-1pnc"
+    },
+    {
+      "title": "Take the DEV and MLH Developer Census for a chance to win a laptop 💻 🎊",
+      "hot": "❤️ 17 💬 2",
+      "desc": "We're bringing DEV and Major League Hacking (MLH) together for the Developer Census, and we're...",
+      "source": "dev",
+      "tag": "discuss,  data",
+      "url": "https://blog.mlh.com/take-the-dev-and-mlh-developer-census-for-a-chance-to-win-a-laptop-53k0"
+    },
+    {
+      "title": "What was your win this week!?",
+      "hot": "❤️ 115 💬 59",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d"
+    },
+    {
+      "title": "Home Office Nightmare",
+      "hot": "❤️ 62 💬 15",
+      "desc": "I Constantly Try to Survive Reality  Maybe that's why I built an entire universe, including a...",
+      "source": "dev",
+      "tag": "discuss,  mentalhealth",
+      "url": "https://dev.to/thethirdcup/home-office-nightmare-2ja0"
+    }
+  ],
+  "tech": [
+    {
+      "title": "RCE Exploit in TeamViewer",
+      "hot": "3.0m",
+      "desc": "teamviewer.com",
+      "source": "tech",
+      "tag": "⬆️ 254 points",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "hot": "3.0m",
+      "desc": "jakobmaier.at",
+      "source": "tech",
+      "tag": "⬆️ 212 points",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
+    },
+    {
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "hot": "3.0m",
+      "desc": "kim-em.github.io",
+      "source": "tech",
+      "tag": "⬆️ 75 points",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"
+    },
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "hot": "3.0m",
+      "desc": "wasmdroid.dev",
+      "source": "tech",
+      "tag": "⬆️ 127 points",
+      "url": "https://wasmdroid.dev/"
+    },
+    {
+      "title": "Hardware design rules you should never break",
+      "hot": "2.9m",
+      "desc": "predictabledesigns.com",
+      "source": "tech",
+      "tag": "⬆️ 417 points",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 26 points",
+      "url": "https://news.ycombinator.com/item?id=50795410"
+    },
+    {
+      "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 36 points",
+      "url": "https://github.com/nand2mario/z86_pc"
+    },
+    {
+      "title": "When your kids cut snowflakes this December, teach them prime factorization",
+      "hot": "2.9m",
+      "desc": "moultano.wordpress.com",
+      "source": "tech",
+      "tag": "⬆️ 66 points",
+      "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/"
+    },
+    {
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "hot": "2.9m",
+      "desc": "dashbit.co",
+      "source": "tech",
+      "tag": "⬆️ 100 points",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "hot": "2.9m",
+      "desc": "vitalik.eth.limo",
+      "source": "tech",
+      "tag": "⬆️ 131 points",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    },
+    {
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "hot": "2.9m",
+      "desc": "wsj.com",
+      "source": "tech",
+      "tag": "⬆️ 98 points",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV"
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "hot": "2.8m",
+      "desc": "matduggan.com",
+      "source": "tech",
+      "tag": "⬆️ 180 points",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 242 points",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+    },
+    {
+      "title": "Optimizing beyond the compiler with kernel‑checked equivalence proofs",
+      "hot": "2.8m",
+      "desc": "tacitresearch.com",
+      "source": "tech",
+      "tag": "⬆️ 9 points",
+      "url": "https://tacitresearch.com/blog/proved-faster-machine-code/"
+    },
+    {
+      "title": "Show HN: Low-Poly Version of Helsinki",
+      "hot": "2.8m",
+      "desc": "helsinki.catjam.fi",
+      "source": "tech",
+      "tag": "⬆️ 53 points",
+      "url": "https://helsinki.catjam.fi/"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "hot": "2.8m",
+      "desc": "reuters.com",
+      "source": "tech",
+      "tag": "⬆️ 400 points",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "hot": "2.8m",
+      "desc": "newyorker.com",
+      "source": "tech",
+      "tag": "⬆️ 13 points",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era"
+    },
+    {
+      "title": "Visited Links Are Purple",
+      "hot": "2.7m",
+      "desc": "dbushell.com",
+      "source": "tech",
+      "tag": "⬆️ 163 points",
+      "url": "https://dbushell.com/2026/11/16/visited-links/"
+    },
+    {
+      "title": "I Found an RCE on www.google.com",
+      "hot": "2.7m",
+      "desc": "simonkoeck.com",
+      "source": "tech",
+      "tag": "⬆️ 53 points",
+      "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce"
+    },
+    {
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "hot": "2.7m",
+      "desc": "lesswrong.com",
+      "source": "tech",
+      "tag": "⬆️ 195 points",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+    }
+  ],
+  "github": [
+    {
+      "title": "wrong-nebula/sculta: A 1.2 MB pure-Rust rewrite of headless Blender built for AI",
+      "hot": "⭐ 12.3k",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "title": "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 ",
+      "hot": "⭐ 8.1k",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "source": "github",
+      "tag": "HLSL",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background ",
+      "hot": "⭐ 4.8k",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "source": "github",
+      "tag": "C++",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "title": "openai/mcpfs: MCP Filesystem Tools",
+      "hot": "⭐ 2.8k",
+      "desc": "MCP Filesystem Tools",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "title": "ibelick/skills: Making things with agents.",
+      "hot": "⭐ 2.3k",
+      "desc": "Making things with agents.",
+      "source": "github",
+      "tag": "Markdown",
+      "url": "https://github.com/ibelick/skills"
+    },
+    {
+      "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
+      "hot": "⭐ 1.8k",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "title": "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on",
+      "hot": "⭐ 1.8k",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and infe",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "title": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visu",
+      "hot": "⭐ 1.6k",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "title": "Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！",
+      "hot": "⭐ 1.4k",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "source": "github",
+      "tag": "Go",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "title": "paipiange/uncensored-nsfw-ai-zh: 无审��� NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选",
+      "hot": "⭐ 1.3k",
+      "desc": "无审��� NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "source": "github",
+      "tag": "HTML",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "title": "xikhar/pixelcore: An Agent Skill for making pixel art games and animations",
+      "hot": "⭐ 1.3k",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "title": "LumineResearch/Lumine2: ",
+      "hot": "⭐ 1.3k",
+      "desc": "LumineResearch/Lumine2",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/LumineResearch/Lumine2"
+    },
+    {
+      "title": "seeARMS/keystone: A free, open-source virtual AI Key and AI Port for UniFi Prote",
+      "hot": "⭐ 1.3k",
+      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with loca",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/seeARMS/keystone"
+    },
+    {
+      "title": "EchoStretch/kstuff-ng: ",
+      "hot": "⭐ 1.2k",
+      "desc": "EchoStretch/kstuff-ng",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/EchoStretch/kstuff-ng"
+    },
+    {
+      "title": "google-deepmind/formal-papers: Open collection of machine-checked mathematical a",
+      "hot": "⭐ 1.2k",
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "source": "github",
+      "tag": "Lean",
+      "url": "https://github.com/google-deepmind/formal-papers"
     }
   ],
   "space": [
+    {
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "hot": "12/7",
+      "desc": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+      "source": "space",
+      "tag": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+    },
+    {
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "hot": "12/7",
+      "desc": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture o",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
+    },
+    {
+      "title": "A Greener Anatahan",
+      "hot": "12/7",
+      "desc": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/"
+    },
     {
       "title": "What’s Happening in Space Policy December 6-12, 2026",
       "hot": "12/6",
@@ -259,314 +567,6 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
-    },
-    {
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "hot": "12/4",
-      "desc": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained pres",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
-    },
-    {
-      "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
-      "hot": "12/4",
-      "desc": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29",
-      "source": "space",
-      "tag": "European Spaceflight",
-      "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/"
-    },
-    {
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "hot": "12/4",
-      "desc": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities ",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
-    }
-  ],
-  "tech": [
-    {
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "hot": "3.0m",
-      "desc": "math.ias.edu",
-      "source": "tech",
-      "tag": "⬆️ 152 points",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
-    },
-    {
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "hot": "3.0m",
-      "desc": "cnas.org",
-      "source": "tech",
-      "tag": "⬆️ 26 points",
-      "url": "https://www.cnas.org/publications/reports/sovereign-agents"
-    },
-    {
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "hot": "3.0m",
-      "desc": "hy.tencent.ai",
-      "source": "tech",
-      "tag": "⬆️ 822 points",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
-    },
-    {
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "hot": "3.0m",
-      "desc": "lesswrong.com",
-      "source": "tech",
-      "tag": "⬆️ 12 points",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
-    },
-    {
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 133 points",
-      "url": "https://github.com/matu6968/open-mt7601u-fw"
-    },
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "hot": "2.9m",
-      "desc": "reuters.com",
-      "source": "tech",
-      "tag": "⬆️ 203 points",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-    },
-    {
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "hot": "2.9m",
-      "desc": "dogatekin.com",
-      "source": "tech",
-      "tag": "⬆️ 455 points",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
-    },
-    {
-      "title": "Hardware design rules you should never break",
-      "hot": "2.9m",
-      "desc": "predictabledesigns.com",
-      "source": "tech",
-      "tag": "⬆️ 9 points",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
-    },
-    {
-      "title": "The Arraylist That Never Moves",
-      "hot": "2.9m",
-      "desc": "shkhuz.github.io",
-      "source": "tech",
-      "tag": "⬆️ 16 points",
-      "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html"
-    },
-    {
-      "title": "I randomly started caring about coconut water",
-      "hot": "2.9m",
-      "desc": "natewooding.com",
-      "source": "tech",
-      "tag": "⬆️ 371 points",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
-    },
-    {
-      "title": "LLM UI smells and how to avoid them",
-      "hot": "2.9m",
-      "desc": "gist.github.com",
-      "source": "tech",
-      "tag": "⬆️ 820 points",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
-    },
-    {
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "hot": "2.8m",
-      "desc": "raemond.com",
-      "source": "tech",
-      "tag": "⬆️ 92 points",
-      "url": "https://raemond.com/enigma/"
-    },
-    {
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "hot": "2.8m",
-      "desc": "unseen-japan.com",
-      "source": "tech",
-      "tag": "⬆️ 49 points",
-      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/"
-    },
-    {
-      "title": "Style in body is now valid HTML",
-      "hot": "2.8m",
-      "desc": "olliewilliams.xyz",
-      "source": "tech",
-      "tag": "⬆️ 46 points",
-      "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/"
-    },
-    {
-      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "hot": "2.8m",
-      "desc": "blog.everstrike.io",
-      "source": "tech",
-      "tag": "⬆️ 284 points",
-      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/"
-    },
-    {
-      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-      "hot": "2.8m",
-      "desc": "newrepublic.com",
-      "source": "tech",
-      "tag": "⬆️ 525 points",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
-    },
-    {
-      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-      "hot": "2.8m",
-      "desc": "ashutoshai.com",
-      "source": "tech",
-      "tag": "⬆️ 96 points",
-      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion"
-    },
-    {
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "hot": "2.7m",
-      "desc": "twitter.com",
-      "source": "tech",
-      "tag": "⬆️ 215 points",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495"
-    },
-    {
-      "title": "How fast can you break an elliptic curve?",
-      "hot": "2.7m",
-      "desc": "ecdlp.live",
-      "source": "tech",
-      "tag": "⬆️ 239 points",
-      "url": "https://ecdlp.live/"
-    },
-    {
-      "title": "How Hot Are Mitochondria?",
-      "hot": "2.7m",
-      "desc": "matthewleighton.substack.com",
-      "source": "tech",
-      "tag": "⬆️ 313 points",
-      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria"
-    }
-  ],
-  "github": [
-    {
-      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI ",
-      "hot": "⭐ 11.5k",
-      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents �� 3D B-rep modeling engine, CLI, and MCP server",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/wrong-nebula/forma"
-    },
-    {
-      "title": "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 ",
-      "hot": "⭐ 6.3k",
-      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "source": "github",
-      "tag": "HLSL",
-      "url": "https://github.com/larpcity/larp"
-    },
-    {
-      "title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background ",
-      "hot": "⭐ 4.5k",
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "source": "github",
-      "tag": "C++",
-      "url": "https://github.com/mxhm11cr/WSM"
-    },
-    {
-      "title": "openai/mcpfs: MCP Filesystem Tools",
-      "hot": "⭐ 2.6k",
-      "desc": "MCP Filesystem Tools",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/openai/mcpfs"
-    },
-    {
-      "title": "ibelick/skills: Making things with agents.",
-      "hot": "⭐ 1.9k",
-      "desc": "Making things with agents.",
-      "source": "github",
-      "tag": "Markdown",
-      "url": "https://github.com/ibelick/skills"
-    },
-    {
-      "title": "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on",
-      "hot": "⭐ 1.7k",
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and infe",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/luka0x12/Lyra"
-    },
-    {
-      "title": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visu",
-      "hot": "⭐ 1.6k",
-      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
-    },
-    {
-      "title": "Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！",
-      "hot": "⭐ 1.3k",
-      "desc": "去你妈的限速，百度网盘不限速下载！",
-      "source": "github",
-      "tag": "Go",
-      "url": "https://github.com/Futureppo/fuck_baidunetdisk"
-    },
-    {
-      "title": "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型",
-      "hot": "⭐ 1.3k",
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "source": "github",
-      "tag": "HTML",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
-    },
-    {
-      "title": "EchoStretch/kstuff-ng: ",
-      "hot": "⭐ 1.2k",
-      "desc": "EchoStretch/kstuff-ng",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/EchoStretch/kstuff-ng"
-    },
-    {
-      "title": "seeARMS/keystone: A free, open-source virtual AI Key and AI Port for UniFi Prote",
-      "hot": "⭐ 1.2k",
-      "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with loca",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/seeARMS/keystone"
-    },
-    {
-      "title": "Wangdev0/ebti: Open-source market event engine. Solana, Robinhood Chain, and fil",
-      "hot": "⭐ 1.1k",
-      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/Wangdev0/ebti"
-    },
-    {
-      "title": "MiniMax-AI/MiniMax-M4: ",
-      "hot": "⭐ 1.1k",
-      "desc": "MiniMax-AI/MiniMax-M4",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-    },
-    {
-      "title": "NebuSec/ArtexPot: Honeypots that hack the hacking agent back",
-      "hot": "⭐ 1.1k",
-      "desc": "Honeypots that hack the hacking agent back",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/NebuSec/ArtexPot"
-    },
-    {
-      "title": "LumineResearch/Lumine2: ",
-      "hot": "⭐ 1.0k",
-      "desc": "LumineResearch/Lumine2",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/LumineResearch/Lumine2"
     }
   ]
 }
