@@ -1,6 +1,30 @@
 {
   "data": [
     {
+      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+      "hot": "❤️ 245 💬 115",
+      "desc": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...",
+      "source": "dev",
+      "tag": "discuss,  community",
+      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
+    },
+    {
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+      "hot": "❤️ 16 💬 5",
+      "desc": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to...",
+      "source": "dev",
+      "tag": "mlflow,  typescript",
+      "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696"
+    },
+    {
+      "title": "Gemma 4 E4B and EmbeddingGemma 2 on One 8 GB GPU",
+      "hot": "❤️ 16 💬 4",
+      "desc": "Gemma 4 E4B and EmbeddingGemma 2 share one 8 GB RTX 3050 in 7,261 MiB, and E4B holds up on long documents: 68 of 80 plan",
+      "source": "dev",
+      "tag": "gemma,  rag",
+      "url": "https://dev.to/gde/gemma-4-e4b-and-embeddinggemma-2-on-one-8-gb-gpu-cn9"
+    },
+    {
       "title": "The latent heat of developer tools",
       "hot": "❤️ 32 💬 6",
       "desc": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
@@ -9,16 +33,64 @@
       "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b"
     },
     {
-      "title": "Nano Banana is back, with everything you asked for and even more!",
-      "hot": "❤️ 39 💬 0",
-      "desc": "Every time I talk about Nano Banana on stage or scroll through your comments, I hear the same...",
+      "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
+      "hot": "❤️ 78 💬 5",
+      "desc": "We're thrilled to team up with Sentry again for our newest challenge!  The Sentry Agent Tracing...",
       "source": "dev",
-      "tag": "gemini,  nanobanana",
-      "url": "https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l"
+      "tag": "devchallenge,  sentrychallenge",
+      "url": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4"
+    },
+    {
+      "title": "Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners",
+      "hot": "❤️ 64 💬 11",
+      "desc": "We're excited to team up with Presage again for round two of the SmartSpectra SDK Challenge!  The...",
+      "source": "dev",
+      "tag": "devchallenge,  presagechallenge",
+      "url": "https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j"
+    },
+    {
+      "title": "Nano Banana 3: What Changed? What's New?",
+      "hot": "❤️ 26 💬 2",
+      "desc": "Nano Banana 3 bills $0.0336 per 1K image, the same as 2.1, and printed only the requested poster text in 8 of 10 runs ag",
+      "source": "dev",
+      "tag": "gemini,  ai",
+      "url": "https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8"
+    },
+    {
+      "title": "Porting a PostgreSQL AI Agent to AlloyDB Express with Zero Code Changes",
+      "hot": "❤️ 18 💬 1",
+      "desc": "Testing Row-Level Security, SKIP LOCKED queues, pgvector, and SQL-only ScaNN &amp; Columnar Engine...",
+      "source": "dev",
+      "tag": "ai,  cloud",
+      "url": "https://dev.to/gde/porting-a-postgresql-ai-agent-to-alloydb-express-with-zero-code-changes-1men"
+    },
+    {
+      "title": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?",
+      "hot": "❤️ 23 💬 17",
+      "desc": "The HTML report had two green steps. I had written exactly one test. Both numbers were correct. The...",
+      "source": "dev",
+      "tag": "webdev,  testing",
+      "url": "https://dev.to/gde/one-webmcp-test-made-two-tool-calls-what-should-the-report-count-4mga"
+    },
+    {
+      "title": "What was your win this week?",
+      "hot": "❤️ 131 💬 86",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
+    },
+    {
+      "title": "EmbeddingGemma 2 on the Intel Xe GPU You Already Have",
+      "hot": "❤️ 25 💬 1",
+      "desc": "EmbeddingGemma 2 runs on the Iris Xe GPU of a Core i5-1340P laptop through llama.cpp's Vulkan backend. With flash attent",
+      "source": "dev",
+      "tag": "gemma,  embeddings",
+      "url": "https://dev.to/gde/embeddinggemma-2-on-the-intel-xe-gpu-you-already-have-5e9c"
     },
     {
       "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
-      "hot": "❤️ 28 💬 33",
+      "hot": "❤️ 30 💬 36",
       "desc": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
       "source": "dev",
       "tag": "ai,  webdev",
@@ -26,47 +98,15 @@
     },
     {
       "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 68 💬 13",
+      "hot": "❤️ 72 💬 18",
       "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
       "source": "dev",
       "tag": "top7,  discuss",
       "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-540d"
     },
     {
-      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D  N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
-      "hot": "❤️ 42 💬 81",
-      "desc": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C cr",
-      "source": "dev",
-      "tag": "ai,  programming",
-      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4"
-    },
-    {
-      "title": "Agents on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
-      "hot": "❤️ 21 💬 0",
-      "desc": "Gemma 4 E2B on a 4 GB laptop GTX 1650 Ti answered the same tool-calling tasks as on an 8 GB RTX 3050, level in five of s",
-      "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/agents-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-3h7k"
-    },
-    {
-      "title": "What was your win this week?",
-      "hot": "❤️ 130 💬 85",
-      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-      "source": "dev",
-      "tag": "weeklyretro",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
-    },
-    {
-      "title": "Rebuilding Amplify for a World Where Everybody Builds",
-      "hot": "❤️ 23 💬 3",
-      "desc": "The new Amplify makes it simpler to go from code to live on AWS.  I have worked on Amplify for the...",
-      "source": "dev",
-      "tag": "frontend,  ai",
-      "url": "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806"
-    },
-    {
       "title": "The mental toll of working in tech",
-      "hot": "❤️ 169 💬 97",
+      "hot": "❤️ 169 💬 99",
       "desc": "Hi folks! 👋 It's been a while since I last wrote here. As some of you may remember, some time ago I...",
       "source": "dev",
       "tag": "mentalhealth,  discuss",
@@ -74,11 +114,27 @@
     },
     {
       "title": "Meme Monday",
-      "hot": "❤️ 60 💬 18",
+      "hot": "❤️ 63 💬 18",
       "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
       "source": "dev",
       "tag": "discuss,  watercooler",
       "url": "https://dev.to/ben/meme-monday-29ng"
+    },
+    {
+      "title": "Agents on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
+      "hot": "❤️ 22 💬 0",
+      "desc": "Gemma 4 E2B on a 4 GB laptop GTX 1650 Ti answered the same tool-calling tasks as on an 8 GB RTX 3050, level in five of s",
+      "source": "dev",
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/agents-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-3h7k"
+    },
+    {
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D  N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+      "hot": "❤️ 49 💬 88",
+      "desc": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C cr",
+      "source": "dev",
+      "tag": "ai,  programming",
+      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4"
     },
     {
       "title": "Long Contexts on Constrained Deployments: Gemma 4 E2B on a 4 GB GTX 1650 Ti",
@@ -89,22 +145,6 @@
       "url": "https://dev.to/gde/long-contexts-on-constrained-deployments-gemma-4-e2b-on-a-4-gb-gtx-1650-ti-34mj"
     },
     {
-      "title": "Keep Concurrent AI Requests Separate in NestJS with AsyncLocalStorage",
-      "hot": "❤️ 23 💬 12",
-      "desc": "Two users start agent work at the same time. One closes the connection. The other request continues....",
-      "source": "dev",
-      "tag": "nestjs,  node",
-      "url": "https://dev.to/gde/keep-concurrent-ai-requests-separate-in-nestjs-with-asynclocalstorage-39lj"
-    },
-    {
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "hot": "❤️ 91 💬 7",
-      "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
-      "source": "dev",
-      "tag": "ai,  womenintech",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
-    },
-    {
       "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
       "hot": "❤️ 83 💬 13",
       "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
@@ -113,53 +153,13 @@
       "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
     },
     {
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-      "hot": "❤️ 48 💬 74",
-      "desc": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $",
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "hot": "❤️ 91 💬 7",
+      "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
       "source": "dev",
-      "tag": "ai,  programming",
-      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857"
-    },
-    {
-      "title": "GKE across two regions: two failover layers, each with its own job",
-      "hot": "❤️ 17 💬 1",
-      "desc": "A multi-cluster Gateway for traffic from clients, Istio ambient multi-cluster for traffic between services. Each layer m",
-      "source": "dev",
-      "tag": "googlecloud,  kubernetes",
-      "url": "https://dev.to/gde/gke-across-two-regions-two-failover-layers-each-with-its-own-job-21km"
-    },
-    {
-      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
-      "hot": "❤️ 23 💬 2",
-      "desc": "The TorchTPU Book is a free online book for PyTorch engineers who move real models from CUDA to Cloud...",
-      "source": "dev",
-      "tag": "pytorch,  tpu",
-      "url": "https://dev.to/gde/the-torchtpu-book-a-free-guide-to-pytorch-on-cloud-tpu-with-numbers-you-can-check-28cj"
-    },
-    {
-      "title": "Does Stop Reach the Model? Test Cancellation Through a Real Next.js Route",
-      "hot": "❤️ 24 💬 7",
-      "desc": "A Stop button can freeze the text on screen while the server continues generating. From the user's...",
-      "source": "dev",
-      "tag": "nextjs,  ai",
-      "url": "https://dev.to/gde/does-stop-reach-the-model-test-cancellation-through-a-real-nextjs-route-30bg"
-    },
-    {
-      "title": "EmbeddingGemma 2 on the Free GPU Inside a Ryzen Laptop",
-      "hot": "❤️ 24 💬 0",
-      "desc": "The Radeon GPU inside a Ryzen 5 7530U comes with the laptop, and EmbeddingGemma 2 fits it: the weights sit in the 2 GiB ",
-      "source": "dev",
-      "tag": "gemma,  embeddings",
-      "url": "https://dev.to/gde/embeddinggemma-2-on-the-free-gpu-inside-a-ryzen-laptop-och"
-    },
-    {
-      "title": "Welcome Thread - v404",
-      "hot": "❤️ 71 💬 491",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/sloan/welcome-thread-v404-4kdh"
+      "tag": "ai,  womenintech",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha"
     }
   ],
-  "updatedAt": "2026-12-09T12:58:28.154Z"
+  "updatedAt": "2026-12-10T03:53:05.266Z"
 }
