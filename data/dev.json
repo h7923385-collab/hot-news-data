@@ -1,52 +1,100 @@
 {
   "data": [
     {
+      "title": "What was your win this week??",
+      "hot": "❤️ 58 💬 52",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-l95"
+    },
+    {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "hot": "❤️ 43 💬 6",
+      "hot": "❤️ 46 💬 9",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
       "source": "dev",
       "tag": "vibecoding,  ai",
       "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac"
     },
     {
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+      "hot": "❤️ 10 💬 2",
+      "desc": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced a",
+      "source": "dev",
+      "tag": "gemma,  intel",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2"
+    },
+    {
+      "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
+      "hot": "❤️ 13 💬 6",
+      "desc": "My WebMCP tool declared that a route could be a string or a number. In the object prepared for one...",
+      "source": "dev",
+      "tag": "webdev,  ai",
+      "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i"
+    },
+    {
       "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "hot": "❤️ 49 💬 8",
+      "hot": "❤️ 58 💬 10",
       "desc": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...",
       "source": "dev",
       "tag": "presagechallenge,  devchallenge",
       "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b"
     },
     {
-      "title": "Which Three Cypress Tests Would You Keep for Checkout?",
-      "hot": "❤️ 20 💬 5",
-      "desc": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to...",
+      "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics",
+      "hot": "❤️ 10 💬 5",
+      "desc": "Subtitle: Why keeping your cloud AI assistant thin—and offloading execution to isolated workstation...",
       "source": "dev",
-      "tag": "cypress,  testing",
-      "url": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m"
+      "tag": "ai,  agents",
+      "url": "https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e"
+    },
+    {
+      "title": "Prompt Pad: Build an AI Tricorder with Gemma on the Arduino UNO Q",
+      "hot": "❤️ 5 💬 0",
+      "desc": "In our first long-form episode of Prompt Pad, @rosendo_pili turns the UNO Q into a tricorder. It runs...",
+      "source": "dev",
+      "tag": "arduino,  ai",
+      "url": "https://blog.mlh.com/prompt-pad-build-an-ai-tricorder-with-gemma-on-the-arduino-uno-q-20md"
     },
     {
       "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
-      "hot": "❤️ 249 💬 119",
+      "hot": "❤️ 250 💬 119",
       "desc": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...",
       "source": "dev",
       "tag": "discuss,  community",
       "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
     },
     {
+      "title": "Developer tool discovery is happening inside the agent",
+      "hot": "❤️ 36 💬 2",
+      "desc": "How is agentic coding changing how developers discover tools?",
+      "source": "dev",
+      "tag": "devrel,  ai",
+      "url": "https://blog.mlh.com/developer-tool-discovery-is-happening-inside-the-agent-1p73"
+    },
+    {
+      "title": "On an 8 GB GPU, Gemma 4 E2B Keeps Up With the 12B on Charts",
+      "hot": "❤️ 15 💬 5",
+      "desc": "Gemma 4 E2B answered as many ChartQA questions as the 12B on an 8 GB RTX 3050, 290 of 500 against 285 at 280 image token",
+      "source": "dev",
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/on-an-8-gb-gpu-gemma-4-e2b-keeps-up-with-the-12b-on-charts-3gh4"
+    },
+    {
       "title": "DuckDB, Meet Amazon Athena",
-      "hot": "❤️ 11 💬 0",
+      "hot": "❤️ 12 💬 0",
       "desc": "\"The query you run locally today is the one your agent runs at scale tomorrow.\"   TL;DR: Amazon...",
       "source": "dev",
       "tag": "data,  duckdb",
       "url": "https://dev.to/aws/duckdb-meet-amazon-athena-2lj4"
     },
     {
-      "title": "The latent heat of developer tools",
-      "hot": "❤️ 32 💬 6",
-      "desc": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
+      "title": "Which Three Cypress Tests Would You Keep for Checkout?",
+      "hot": "❤️ 23 💬 7",
+      "desc": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to...",
       "source": "dev",
-      "tag": "devtools,  devrel",
-      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b"
+      "tag": "cypress,  testing",
+      "url": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m"
     },
     {
       "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
@@ -65,36 +113,20 @@
       "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k"
     },
     {
+      "title": "The latent heat of developer tools",
+      "hot": "❤️ 33 💬 6",
+      "desc": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
+      "source": "dev",
+      "tag": "devtools,  devrel",
+      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b"
+    },
+    {
       "title": "What was your win this week?",
-      "hot": "❤️ 133 💬 87",
+      "hot": "❤️ 134 💬 88",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
-    },
-    {
-      "title": "Join the Sentry Agent Tracing Challenge: $3,000 in Prizes Across Three Winners",
-      "hot": "❤️ 115 💬 13",
-      "desc": "We're thrilled to team up with Sentry again for our newest challenge!  The Sentry Agent Tracing...",
-      "source": "dev",
-      "tag": "devchallenge,  sentrychallenge",
-      "url": "https://dev.to/devteam/join-the-sentry-agent-tracing-challenge-3000-in-prizes-across-three-winners-45a4"
-    },
-    {
-      "title": "Gemma 4 E4B and EmbeddingGemma 2 on One 8 GB GPU",
-      "hot": "❤️ 21 💬 6",
-      "desc": "Gemma 4 E4B and EmbeddingGemma 2 share one 8 GB RTX 3050 in 7,261 MiB, and E4B holds up on long documents: 68 of 80 plan",
-      "source": "dev",
-      "tag": "gemma,  rag",
-      "url": "https://dev.to/gde/gemma-4-e4b-and-embeddinggemma-2-on-one-8-gb-gpu-cn9"
-    },
-    {
-      "title": "Join the Presage SmartSpectra SDK Challenge: Round Two! $3,000 in Prizes Across 10 Winners",
-      "hot": "❤️ 80 💬 17",
-      "desc": "We're excited to team up with Presage again for round two of the SmartSpectra SDK Challenge!  The...",
-      "source": "dev",
-      "tag": "devchallenge,  presagechallenge",
-      "url": "https://dev.to/devteam/join-the-presage-smartspectra-sdk-challenge-round-two-3000-in-prizes-across-10-winners-196j"
     },
     {
       "title": "Top 7 Featured DEV Posts of the Week",
@@ -127,39 +159,7 @@
       "source": "dev",
       "tag": "mentalhealth,  discuss",
       "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k"
-    },
-    {
-      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D  N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
-      "hot": "❤️ 52 💬 102",
-      "desc": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C cr",
-      "source": "dev",
-      "tag": "ai,  programming",
-      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4"
-    },
-    {
-      "title": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?",
-      "hot": "❤️ 25 💬 20",
-      "desc": "The HTML report had two green steps. I had written exactly one test. Both numbers were correct. The...",
-      "source": "dev",
-      "tag": "webdev,  testing",
-      "url": "https://dev.to/gde/one-webmcp-test-made-two-tool-calls-what-should-the-report-count-4mga"
-    },
-    {
-      "title": "EmbeddingGemma 2 on the Intel Xe GPU You Already Have",
-      "hot": "❤️ 27 💬 1",
-      "desc": "EmbeddingGemma 2 runs on the Iris Xe GPU of a Core i5-1340P laptop through llama.cpp's Vulkan backend. With flash attent",
-      "source": "dev",
-      "tag": "gemma,  embeddings",
-      "url": "https://dev.to/gde/embeddinggemma-2-on-the-intel-xe-gpu-you-already-have-5e9c"
-    },
-    {
-      "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 85 💬 13",
-      "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
-      "source": "dev",
-      "tag": "devchallenge,  mlhacks",
-      "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e"
     }
   ],
-  "updatedAt": "2026-12-11T09:33:23.118Z"
+  "updatedAt": "2026-12-12T02:55:14.436Z"
 }
