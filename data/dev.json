@@ -1,14 +1,6 @@
 {
   "data": [
     {
-      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
-      "hot": "❤️ 20 💬 4",
-      "desc": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced a",
-      "source": "dev",
-      "tag": "gemma,  intel",
-      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2"
-    },
-    {
       "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
       "hot": "❤️ 254 💬 120",
       "desc": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...",
@@ -18,7 +10,7 @@
     },
     {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "hot": "❤️ 49 💬 13",
+      "hot": "❤️ 51 💬 14",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
       "source": "dev",
       "tag": "vibecoding,  ai",
@@ -33,14 +25,6 @@
       "url": "https://blog.mlh.com/prompt-pad-build-an-ai-tricorder-with-gemma-on-the-arduino-uno-q-20md"
     },
     {
-      "title": "DuckDB, Meet Amazon Athena",
-      "hot": "❤️ 12 💬 0",
-      "desc": "\"The query you run locally today is the one your agent runs at scale tomorrow.\"   TL;DR: Amazon...",
-      "source": "dev",
-      "tag": "data,  duckdb",
-      "url": "https://dev.to/aws/duckdb-meet-amazon-athena-2lj4"
-    },
-    {
       "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
       "hot": "❤️ 59 💬 13",
       "desc": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge!  We asked you to...",
@@ -49,16 +33,16 @@
       "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b"
     },
     {
-      "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
-      "hot": "❤️ 22 💬 9",
-      "desc": "My WebMCP tool declared that a route could be a string or a number. In the object prepared for one...",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+      "hot": "❤️ 20 💬 4",
+      "desc": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced a",
       "source": "dev",
-      "tag": "webdev,  ai",
-      "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i"
+      "tag": "gemma,  intel",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2"
     },
     {
       "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics",
-      "hot": "❤️ 16 💬 5",
+      "hot": "❤️ 16 💬 6",
       "desc": "Subtitle: Why keeping your cloud AI assistant thin—and offloading execution to isolated workstation...",
       "source": "dev",
       "tag": "ai,  agents",
@@ -73,22 +57,6 @@
       "url": "https://blog.mlh.com/developer-tool-discovery-is-happening-inside-the-agent-1p73"
     },
     {
-      "title": "What was your win this week?",
-      "hot": "❤️ 134 💬 88",
-      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-      "source": "dev",
-      "tag": "weeklyretro",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
-    },
-    {
-      "title": "What was your win this week??",
-      "hot": "❤️ 68 💬 56",
-      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-      "source": "dev",
-      "tag": "weeklyretro",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-l95"
-    },
-    {
       "title": "On an 8 GB GPU, Gemma 4 E2B Keeps Up With the 12B on Charts",
       "hot": "❤️ 18 💬 5",
       "desc": "Gemma 4 E2B answered as many ChartQA questions as the 12B on an 8 GB RTX 3050, 290 of 500 against 285 at 280 image token",
@@ -97,20 +65,20 @@
       "url": "https://dev.to/gde/on-an-8-gb-gpu-gemma-4-e2b-keeps-up-with-the-12b-on-charts-3gh4"
     },
     {
+      "title": "What was your win this week?",
+      "hot": "❤️ 134 💬 88",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
+    },
+    {
       "title": "Nano Banana 3: What Changed? What's New?",
       "hot": "❤️ 28 💬 2",
       "desc": "Nano Banana 3 bills $0.0336 per 1K image, the same as 2.1, and printed only the requested poster text in 8 of 10 runs ag",
       "source": "dev",
       "tag": "gemini,  ai",
       "url": "https://dev.to/gde/nano-banana-3-what-changed-whats-new-1le8"
-    },
-    {
-      "title": "Porting a PostgreSQL AI Agent to AlloyDB Express with Zero Code Changes",
-      "hot": "❤️ 19 💬 2",
-      "desc": "Testing Row-Level Security, SKIP LOCKED queues, pgvector, and SQL-only ScaNN &amp; Columnar Engine...",
-      "source": "dev",
-      "tag": "ai,  cloud",
-      "url": "https://dev.to/gde/porting-a-postgresql-ai-agent-to-alloydb-express-with-zero-code-changes-1men"
     },
     {
       "title": "The mental toll of working in tech",
@@ -122,11 +90,19 @@
     },
     {
       "title": "Which Three Cypress Tests Would You Keep for Checkout?",
-      "hot": "❤️ 25 💬 10",
+      "hot": "❤️ 25 💬 11",
       "desc": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to...",
       "source": "dev",
       "tag": "cypress,  testing",
       "url": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m"
+    },
+    {
+      "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
+      "hot": "❤️ 22 💬 15",
+      "desc": "My WebMCP tool declared that a route could be a string or a number. In the object prepared for one...",
+      "source": "dev",
+      "tag": "webdev,  ai",
+      "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i"
     },
     {
       "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
@@ -145,6 +121,14 @@
       "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4"
     },
     {
+      "title": "What was your win this week??",
+      "hot": "❤️ 69 💬 60",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-l95"
+    },
+    {
       "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
       "hot": "❤️ 35 💬 38",
       "desc": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
@@ -159,7 +143,23 @@
       "source": "dev",
       "tag": "ai,  programming",
       "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857"
+    },
+    {
+      "title": "DuckDB, Meet Amazon Athena",
+      "hot": "❤️ 13 💬 0",
+      "desc": "\"The query you run locally today is the one your agent runs at scale tomorrow.\"   TL;DR: Amazon...",
+      "source": "dev",
+      "tag": "data,  duckdb",
+      "url": "https://dev.to/aws/duckdb-meet-amazon-athena-2lj4"
+    },
+    {
+      "title": "GKE across two regions: two failover layers, each with its own job",
+      "hot": "❤️ 18 💬 2",
+      "desc": "A multi-cluster Gateway for traffic from clients, Istio ambient multi-cluster for traffic between services. Each layer m",
+      "source": "dev",
+      "tag": "googlecloud,  kubernetes",
+      "url": "https://dev.to/gde/gke-across-two-regions-two-failover-layers-each-with-its-own-job-21km"
     }
   ],
-  "updatedAt": "2026-12-13T06:57:58.750Z"
+  "updatedAt": "2026-12-13T22:29:46.045Z"
 }
