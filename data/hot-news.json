@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:29:46.045Z",
+  "updatedAt": "2026-12-14T10:05:53.346Z",
   "source": "live",
   "dev": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "hot": "❤️ 51 💬 14",
+      "hot": "❤️ 52 💬 16",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
       "source": "dev",
       "tag": "vibecoding,  ai",
@@ -33,30 +33,6 @@
       "source": "dev",
       "tag": "presagechallenge,  devchallenge",
       "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b"
-    },
-    {
-      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
-      "hot": "❤️ 20 💬 4",
-      "desc": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced a",
-      "source": "dev",
-      "tag": "gemma,  intel",
-      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2"
-    },
-    {
-      "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics",
-      "hot": "❤️ 16 💬 6",
-      "desc": "Subtitle: Why keeping your cloud AI assistant thin—and offloading execution to isolated workstation...",
-      "source": "dev",
-      "tag": "ai,  agents",
-      "url": "https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e"
-    },
-    {
-      "title": "Developer tool discovery is happening inside the agent",
-      "hot": "❤️ 38 💬 2",
-      "desc": "How is agentic coding changing how developers discover tools?",
-      "source": "dev",
-      "tag": "devrel,  ai",
-      "url": "https://blog.mlh.com/developer-tool-discovery-is-happening-inside-the-agent-1p73"
     },
     {
       "title": "On an 8 GB GPU, Gemma 4 E2B Keeps Up With the 12B on Charts",
@@ -92,7 +68,7 @@
     },
     {
       "title": "Which Three Cypress Tests Would You Keep for Checkout?",
-      "hot": "❤️ 25 💬 11",
+      "hot": "❤️ 25 💬 12",
       "desc": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to...",
       "source": "dev",
       "tag": "cypress,  testing",
@@ -100,19 +76,27 @@
     },
     {
       "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
-      "hot": "❤️ 22 💬 15",
+      "hot": "❤️ 23 💬 16",
       "desc": "My WebMCP tool declared that a route could be a string or a number. In the object prepared for one...",
       "source": "dev",
       "tag": "webdev,  ai",
       "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i"
     },
     {
-      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
-      "hot": "❤️ 28 💬 10",
-      "desc": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to...",
+      "title": "Gemma 4 E2B on an Intel Iris Xe Laptop at Every Power Profile",
+      "hot": "❤️ 22 💬 4",
+      "desc": "Gemma 4 E2B on the Iris Xe GPU and the CPU of a Core i7-1360P laptop, through llama.cpp, under the low-power, balanced a",
       "source": "dev",
-      "tag": "mlflow,  typescript",
-      "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696"
+      "tag": "gemma,  intel",
+      "url": "https://dev.to/gde/gemma-4-e2b-on-an-intel-iris-xe-laptop-at-every-power-profile-1lo2"
+    },
+    {
+      "title": "Muse as Brain: Thin-Brain + Home-Hands Architecture and Token Economics",
+      "hot": "❤️ 18 💬 6",
+      "desc": "Subtitle: Why keeping your cloud AI assistant thin—and offloading execution to isolated workstation...",
+      "source": "dev",
+      "tag": "ai,  agents",
+      "url": "https://dev.to/gde/muse-as-brain-thin-brain-home-hands-architecture-and-token-economics-l2e"
     },
     {
       "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D  N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
@@ -123,8 +107,16 @@
       "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4"
     },
     {
+      "title": "Developer tool discovery is happening inside the agent",
+      "hot": "❤️ 38 💬 3",
+      "desc": "How is agentic coding changing how developers discover tools?",
+      "source": "dev",
+      "tag": "devrel,  ai",
+      "url": "https://blog.mlh.com/developer-tool-discovery-is-happening-inside-the-agent-1p73"
+    },
+    {
       "title": "What was your win this week??",
-      "hot": "❤️ 69 💬 60",
+      "hot": "❤️ 70 💬 62",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -161,9 +153,341 @@
       "source": "dev",
       "tag": "googlecloud,  kubernetes",
       "url": "https://dev.to/gde/gke-across-two-regions-two-failover-layers-each-with-its-own-job-21km"
+    },
+    {
+      "title": "The latent heat of developer tools",
+      "hot": "❤️ 33 💬 7",
+      "desc": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
+      "source": "dev",
+      "tag": "devtools,  devrel",
+      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b"
+    }
+  ],
+  "tech": [
+    {
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "hot": "3.0m",
+      "desc": "vurt.org",
+      "source": "tech",
+      "tag": "⬆️ 412 points",
+      "url": "https://vurt.org/articles/leaving-canonical/"
+    },
+    {
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "hot": "3.0m",
+      "desc": "gravitylinux.org",
+      "source": "tech",
+      "tag": "⬆️ 548 points",
+      "url": "https://gravitylinux.org/blog/m4-release/"
+    },
+    {
+      "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+      "hot": "3.0m",
+      "desc": "theverge.com",
+      "source": "tech",
+      "tag": "⬆️ 34 points",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+    },
+    {
+      "title": "An Update from Woolworths Group",
+      "hot": "3.0m",
+      "desc": "woolworthsgroup.com.au",
+      "source": "tech",
+      "tag": "⬆️ 20 points",
+      "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 280 points",
+      "url": "https://news.ycombinator.com/item?id=50880426"
+    },
+    {
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "hot": "2.9m",
+      "desc": "lasergrid.app",
+      "source": "tech",
+      "tag": "⬆️ 86 points",
+      "url": "https://lasergrid.app/?from=rd-hn2"
+    },
+    {
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "hot": "2.9m",
+      "desc": "thedrive.com",
+      "source": "tech",
+      "tag": "⬆️ 359 points",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+    },
+    {
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "hot": "2.9m",
+      "desc": "arstechnica.com",
+      "source": "tech",
+      "tag": "⬆️ 175 points",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
+    },
+    {
+      "title": "Slatedb, Etcd in Rust",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 62 points",
+      "url": "https://github.com/slatedb/slatedb"
+    },
+    {
+      "title": "Loading the Dice in SQLite",
+      "hot": "2.9m",
+      "desc": "philipotoole.com",
+      "source": "tech",
+      "tag": "⬆️ 10 points",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/"
+    },
+    {
+      "title": "First steps on a new server",
+      "hot": "2.9m",
+      "desc": "david.alvarezrosa.com",
+      "source": "tech",
+      "tag": "⬆️ 535 points",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+    },
+    {
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "hot": "2.8m",
+      "desc": "colo.to",
+      "source": "tech",
+      "tag": "⬆️ 85 points",
+      "url": "https://colo.to/vtv.html"
+    },
+    {
+      "title": "Ask HN: Best podcasts of 2026?",
+      "hot": "2.8m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 341 points",
+      "url": "https://news.ycombinator.com/item?id=50876124"
+    },
+    {
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "hot": "2.8m",
+      "desc": "blog.google",
+      "source": "tech",
+      "tag": "⬆️ 241 points",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
+    },
+    {
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 191 points",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
+    },
+    {
+      "title": "A guide through civil court for people who show up alone",
+      "hot": "2.8m",
+      "desc": "free.law",
+      "source": "tech",
+      "tag": "⬆️ 171 points",
+      "url": "https://free.law/justice-initiatives/litigant-portal/"
+    },
+    {
+      "title": "An Interactive HDD Simulator",
+      "hot": "2.8m",
+      "desc": "bitrotlab.com",
+      "source": "tech",
+      "tag": "⬆️ 51 points",
+      "url": "https://bitrotlab.com/hdd-simulator/"
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "hot": "2.7m",
+      "desc": "quesma.com",
+      "source": "tech",
+      "tag": "⬆️ 363 points",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
+    },
+    {
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "hot": "2.7m",
+      "desc": "ajaychavda.com",
+      "source": "tech",
+      "tag": "⬆️ 210 points",
+      "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "hot": "2.7m",
+      "desc": "mlq.ai",
+      "source": "tech",
+      "tag": "⬆️ 608 points",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+    }
+  ],
+  "github": [
+    {
+      "title": "tiann/iDroid: Open an app. You're in iOS.",
+      "hot": "⭐ 12.2k",
+      "desc": "Open an app. You're in iOS.",
+      "source": "github",
+      "tag": "C++",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "title": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. On",
+      "hot": "⭐ 6.5k",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, ",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "title": "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resour",
+      "hot": "⭐ 4.5k",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "title": "51bodila/quant-trading-math: The math behind quant trading bots: 10 levels, 50 f",
+      "hot": "⭐ 3.8k",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "title": "anshpay/simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS",
+      "hot": "⭐ 3.2k",
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-w",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "title": "banana-live2d/banana-live2d-studio: Banana Live2D Studio · Open-source WebGL2 av",
+      "hot": "⭐ 3.2k",
+      "desc": "Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/banana-live2d/banana-live2d-studio"
+    },
+    {
+      "title": "QwenLM/Qwen-SVG: ",
+      "hot": "⭐ 3.2k",
+      "desc": "QwenLM/Qwen-SVG",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "title": "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile wh",
+      "hot": "⭐ 2.9k",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
+      "title": "RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verif",
+      "hot": "⭐ 2.8k",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "title": "ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your ow",
+      "hot": "⭐ 2.2k",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder f",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "title": "anomalyco/tear: Deterministic simulation and model-based testing. Verify your co",
+      "hot": "⭐ 1.8k",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "title": "anomalyco/blood: A safe systems programming language with zero unsafe, typed eff",
+      "hot": "⭐ 1.7k",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "title": "shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interacti",
+      "hot": "⭐ 1.7k",
+      "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/shengshu-ai/Vidu-S3"
+    },
+    {
+      "title": "facebookresearch/universal-brain: Universal Brain Model: a single foundation mod",
+      "hot": "⭐ 1.6k",
+      "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "source": "github",
+      "tag": "Jupyter Notebook",
+      "url": "https://github.com/facebookresearch/universal-brain"
+    },
+    {
+      "title": "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a l",
+      "hot": "⭐ 1.5k",
+      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/liebridunin1973/meshmuse"
     }
   ],
   "space": [
+    {
+      "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
+      "hot": "12/14",
+      "desc": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 ",
+      "source": "space",
+      "tag": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/"
+    },
+    {
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "hot": "12/14",
+      "desc": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Pictur",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
+    },
+    {
+      "title": "Record Heat in California’s Coastal Waters",
+      "hot": "12/14",
+      "desc": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+    },
+    {
+      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+      "hot": "12/14",
+      "desc": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy",
+      "source": "space",
+      "tag": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+    },
+    {
+      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets",
+      "hot": "12/14",
+      "desc": "The mission is the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at ",
+      "source": "space",
+      "tag": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/"
+    },
     {
       "title": "What’s Happening in Space Policy December 13-19, 2026",
       "hot": "12/13",
@@ -243,330 +567,6 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"
-    },
-    {
-      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "hot": "12/11",
-      "desc": "Voyager 1 is now more than one light-day from Earth.",
-      "source": "space",
-      "tag": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
-    },
-    {
-      "title": "Historical Wind Tunnel Gallery",
-      "hot": "12/11",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind t",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
-    },
-    {
-      "title": "Factors That Affect Lift",
-      "hot": "12/11",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Factors That Affect Lift Lift All that is necessary to create lift is to turn a flow of air. An aerodynamic, curved ai",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-lift/"
-    },
-    {
-      "title": "Downwash Effects on Lift",
-      "hot": "12/11",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Downwash Effects on Lift Aerodynamic Lift There are many factors which influence the amount of aerodynamic lift which ",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/"
-    },
-    {
-      "title": "Factors that Affect Drag",
-      "hot": "12/11",
-      "desc": "BEGINNER’S GUIDE TO AERONAUTICS Factors that Affect Drag Aerodynamic Force When a solid body is moved through a fluid (gas or liquid), the fluid resis",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-drag/"
-    }
-  ],
-  "tech": [
-    {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "hot": "3.0m",
-      "desc": "gravitylinux.org",
-      "source": "tech",
-      "tag": "⬆️ 208 points",
-      "url": "https://gravitylinux.org/blog/m4-release/"
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "hot": "3.0m",
-      "desc": "sid.ai",
-      "source": "tech",
-      "tag": "⬆️ 246 points",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-    },
-    {
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "hot": "3.0m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 88 points",
-      "url": "https://news.ycombinator.com/item?id=50880426"
-    },
-    {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "hot": "3.0m",
-      "desc": "mlq.ai",
-      "source": "tech",
-      "tag": "⬆️ 255 points",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
-    },
-    {
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 42 points",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md"
-    },
-    {
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "hot": "2.9m",
-      "desc": "thedrive.com",
-      "source": "tech",
-      "tag": "⬆️ 154 points",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
-    },
-    {
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "hot": "2.9m",
-      "desc": "blog.google",
-      "source": "tech",
-      "tag": "⬆️ 108 points",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/"
-    },
-    {
-      "title": "Consider the Lobster (2004) [pdf]",
-      "hot": "2.9m",
-      "desc": "columbia.edu",
-      "source": "tech",
-      "tag": "⬆️ 80 points",
-      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf"
-    },
-    {
-      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-      "hot": "2.9m",
-      "desc": "jobs.ashbyhq.com",
-      "source": "tech",
-      "tag": "⬆️ 1 points",
-      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036"
-    },
-    {
-      "title": "First steps on a new server",
-      "hot": "2.9m",
-      "desc": "david.alvarezrosa.com",
-      "source": "tech",
-      "tag": "⬆️ 328 points",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
-    },
-    {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "hot": "2.9m",
-      "desc": "quesma.com",
-      "source": "tech",
-      "tag": "⬆️ 266 points",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/"
-    },
-    {
-      "title": "A guide through civil court for people who show up alone",
-      "hot": "2.8m",
-      "desc": "free.law",
-      "source": "tech",
-      "tag": "⬆️ 56 points",
-      "url": "https://free.law/justice-initiatives/litigant-portal/"
-    },
-    {
-      "title": "Rust Needs to Decentralize",
-      "hot": "2.8m",
-      "desc": "jyn.dev",
-      "source": "tech",
-      "tag": "⬆️ 129 points",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/"
-    },
-    {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "hot": "2.8m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 211 points",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
-    },
-    {
-      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
-      "hot": "2.8m",
-      "desc": "padoka.org",
-      "source": "tech",
-      "tag": "⬆️ 25 points",
-      "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/"
-    },
-    {
-      "title": "Ask HN: Best Podcasts of 2026?",
-      "hot": "2.8m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 130 points",
-      "url": "https://news.ycombinator.com/item?id=50876124"
-    },
-    {
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "hot": "2.8m",
-      "desc": "arstechnica.com",
-      "source": "tech",
-      "tag": "⬆️ 10 points",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/"
-    },
-    {
-      "title": "Ask HN: What are you optimistic about?",
-      "hot": "2.7m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 574 points",
-      "url": "https://news.ycombinator.com/item?id=50872798"
-    },
-    {
-      "title": "Disappearing White Christmas",
-      "hot": "2.7m",
-      "desc": "adriankrebs.ch",
-      "source": "tech",
-      "tag": "⬆️ 356 points",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/"
-    },
-    {
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "hot": "2.7m",
-      "desc": "kaust.edu.sa",
-      "source": "tech",
-      "tag": "⬆️ 225 points",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
-    }
-  ],
-  "github": [
-    {
-      "title": "tiann/iDroid: Open an app. You're in iOS.",
-      "hot": "⭐ 11.4k",
-      "desc": "Open an app. You're in iOS.",
-      "source": "github",
-      "tag": "C++",
-      "url": "https://github.com/tiann/iDroid"
-    },
-    {
-      "title": "skuza-oss/vodka: VODKA — high-performance Windows D3D12 Xbox Series compatibilit",
-      "hot": "⭐ 8.0k",
-      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "source": "github",
-      "tag": "HLSL",
-      "url": "https://github.com/skuza-oss/vodka"
-    },
-    {
-      "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
-      "hot": "⭐ 7.0k",
-      "desc": "Game-Anything: Play Games. Learn Anything",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/HKUDS/Game-Anything"
-    },
-    {
-      "title": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. On",
-      "hot": "⭐ 6.2k",
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, ",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/51bodila/all-uncensored-ai"
-    },
-    {
-      "title": "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resour",
-      "hot": "⭐ 4.5k",
-      "desc": "Curated list of awesome Claude trading resources.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading"
-    },
-    {
-      "title": "51bodila/quant-trading-math: The math behind quant trading bots: 10 levels, 50 f",
-      "hot": "⭐ 3.8k",
-      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/51bodila/quant-trading-math"
-    },
-    {
-      "title": "anshpay/simbox: Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS",
-      "hot": "⭐ 3.1k",
-      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-w",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/anshpay/simbox"
-    },
-    {
-      "title": "QwenLM/Qwen-SVG: ",
-      "hot": "⭐ 3.1k",
-      "desc": "QwenLM/Qwen-SVG",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/QwenLM/Qwen-SVG"
-    },
-    {
-      "title": "Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-",
-      "hot": "⭐ 3.1k",
-      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI ",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/Misakago/langcore-live2d-studio"
-    },
-    {
-      "title": "sai2fast/zword: The reverse engineering engine built for AI agents. Decompile wh",
-      "hot": "⭐ 2.8k",
-      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/sai2fast/zword"
-    },
-    {
-      "title": "RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verif",
-      "hot": "⭐ 2.7k",
-      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
-    },
-    {
-      "title": "atomsprout/vphone-windows: Run full iOS as a windowed app on x86-64 Windows: an ",
-      "hot": "⭐ 2.1k",
-      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "source": "github",
-      "tag": "Swift",
-      "url": "https://github.com/atomsprout/vphone-windows"
-    },
-    {
-      "title": "QwinkleTee/fastsh: Fast native Windows 10/11 command runner, smart web distiller",
-      "hot": "⭐ 2.1k",
-      "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/QwinkleTee/fastsh"
-    },
-    {
-      "title": "ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your ow",
-      "hot": "⭐ 1.9k",
-      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder f",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
-      "title": "anomalyco/tear: Deterministic simulation and model-based testing. Verify your co",
-      "hot": "⭐ 1.7k",
-      "desc": "Deterministic simulation and model-based testing. Verify your code.",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/anomalyco/tear"
     }
   ]
 }
