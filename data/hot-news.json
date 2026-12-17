@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:57:56.976Z",
+  "updatedAt": "2026-12-17T15:32:24.561Z",
   "source": "live",
   "dev": [
     {
@@ -11,6 +11,30 @@
       "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
     },
     {
+      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "hot": "❤️ 9 💬 1",
+      "desc": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
+      "source": "dev",
+      "tag": "ai,  gemini",
+      "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e"
+    },
+    {
+      "title": "No Flights Found, or Did One Search Source Never Answer?",
+      "hot": "❤️ 27 💬 13",
+      "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
+      "source": "dev",
+      "tag": "testing,  ai",
+      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2"
+    },
+    {
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+      "hot": "❤️ 23 💬 13",
+      "desc": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-",
+      "source": "dev",
+      "tag": "adk,  gemini",
+      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
+    },
+    {
       "title": "Top 7 Featured DEV Posts of the Week",
       "hot": "❤️ 91 💬 17",
       "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
@@ -19,32 +43,16 @@
       "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91"
     },
     {
-      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
-      "hot": "❤️ 21 💬 11",
-      "desc": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-",
+      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+      "hot": "❤️ 29 💬 3",
+      "desc": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 ",
       "source": "dev",
-      "tag": "adk,  gemini",
-      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
-    },
-    {
-      "title": "No Flights Found, or Did One Search Source Never Answer?",
-      "hot": "❤️ 25 💬 9",
-      "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
-      "source": "dev",
-      "tag": "testing,  ai",
-      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2"
-    },
-    {
-      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
-      "hot": "❤️ 16 💬 6",
-      "desc": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
-      "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6"
+      "tag": "gemini,  adk",
+      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
     },
     {
       "title": "Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!",
-      "hot": "❤️ 77 💬 3",
+      "hot": "❤️ 84 💬 6",
       "desc": "We're excited to announce our newest challenge with OpenClaw!  Running through December 23, the...",
       "source": "dev",
       "tag": "devchallenge,  openclawchallenge",
@@ -52,7 +60,7 @@
     },
     {
       "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
-      "hot": "❤️ 23 💬 2",
+      "hot": "❤️ 24 💬 2",
       "desc": "Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1.",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -60,7 +68,7 @@
     },
     {
       "title": "Welcome Thread - v406",
-      "hot": "❤️ 35 💬 57",
+      "hot": "❤️ 46 💬 107",
       "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
       "source": "dev",
       "tag": "welcome",
@@ -73,6 +81,14 @@
       "source": "dev",
       "tag": "googlecloud,  azure",
       "url": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn"
+    },
+    {
+      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+      "hot": "❤️ 16 💬 7",
+      "desc": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
+      "source": "dev",
+      "tag": "ai,  gemini",
+      "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6"
     },
     {
       "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
@@ -99,36 +115,12 @@
       "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
     },
     {
-      "title": "Help us Develop a Resource List API for Developers!",
-      "hot": "❤️ 87 💬 26",
-      "desc": "This is a re-upload since there were issues on dev.to when publishing. To those who are trying to...",
-      "source": "dev",
-      "tag": "discuss,  community",
-      "url": "https://dev.to/devengers/help-us-develop-a-resource-list-api-for-developers-16hm"
-    },
-    {
       "title": "music monday",
       "hot": "❤️ 64 💬 40",
       "desc": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
       "source": "dev",
       "tag": "music,  neocz",
       "url": "https://dev.to/necoz/music-monday-3ifp"
-    },
-    {
-      "title": "State of Software Development 2026: Should We Still Write Code for Humans?",
-      "hot": "❤️ 20 💬 4",
-      "desc": "For most of my career, the most important testing document in a project wasn't a test. It was a...",
-      "source": "dev",
-      "tag": "architecture,  softwaredevelopment",
-      "url": "https://dev.to/gde/state-of-software-development-2026-should-we-still-write-code-for-humans-31n5"
-    },
-    {
-      "title": "DungeonVault: Protecting the D&D Oracle with AlloyDB and MCP Toolbox",
-      "hot": "❤️ 18 💬 5",
-      "desc": "How to protect a Gemini on Vertex AI assistant against cross-player data leaks by combining AlloyDB for PostgreSQL Param",
-      "source": "dev",
-      "tag": "ai,  security",
-      "url": "https://dev.to/gde/dungeonvault-protecting-the-dd-oracle-with-alloydb-and-mcp-toolbox-474j"
     },
     {
       "title": "Trace One Agent Decision Back to Two Independent Events",
@@ -161,290 +153,14 @@
       "source": "dev",
       "tag": "angular,  rxjs",
       "url": "https://dev.to/gde/one-angular-click-two-ai-requests-count-the-subscribers-5eom"
-    }
-  ],
-  "tech": [
-    {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "hot": "3.0m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 1437 points",
-      "url": "https://news.ycombinator.com/item?id=50927980"
     },
     {
-      "title": "The end of Anna's Archive",
-      "hot": "3.0m",
-      "desc": "annas-archive.gl",
-      "source": "tech",
-      "tag": "⬆️ 3081 points",
-      "url": "https://annas-archive.gl/"
-    },
-    {
-      "title": "Our buildings have grown uglier",
-      "hot": "3.0m",
-      "desc": "worksinprogress.news",
-      "source": "tech",
-      "tag": "⬆️ 16 points",
-      "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture"
-    },
-    {
-      "title": "Own Your Phone",
-      "hot": "3.0m",
-      "desc": "ownyourphone.org",
-      "source": "tech",
-      "tag": "⬆️ 1165 points",
-      "url": "https://www.ownyourphone.org/"
-    },
-    {
-      "title": "2027 is prime year",
-      "hot": "2.9m",
-      "desc": "community.wolfram.com",
-      "source": "tech",
-      "tag": "⬆️ 51 points",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811"
-    },
-    {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "hot": "2.9m",
-      "desc": "seclists.org",
-      "source": "tech",
-      "tag": "⬆️ 385 points",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214"
-    },
-    {
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "hot": "2.9m",
-      "desc": "fontsinuse.com",
-      "source": "tech",
-      "tag": "⬆️ 53 points",
-      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion"
-    },
-    {
-      "title": "Windscribe Is Leaving Canada",
-      "hot": "2.9m",
-      "desc": "windscribe.com",
-      "source": "tech",
-      "tag": "⬆️ 403 points",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
-    },
-    {
-      "title": "FreeBSD 15.2",
-      "hot": "2.9m",
-      "desc": "freebsd.org",
-      "source": "tech",
-      "tag": "⬆️ 79 points",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes/"
-    },
-    {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "hot": "2.9m",
-      "desc": "pgbouncer.org",
-      "source": "tech",
-      "tag": "⬆️ 174 points",
-      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
-    },
-    {
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "hot": "2.9m",
-      "desc": "dbg.re",
-      "source": "tech",
-      "tag": "⬆️ 445 points",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
-    },
-    {
-      "title": "Upcoming Critical PHP Security Release",
-      "hot": "2.8m",
-      "desc": "php.net",
-      "source": "tech",
-      "tag": "⬆️ 259 points",
-      "url": "https://www.php.net/archive/2026.php"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "hot": "2.8m",
-      "desc": "wisdomtable.ai",
-      "source": "tech",
-      "tag": "⬆️ 274 points",
-      "url": "https://wisdomtable.ai/"
-    },
-    {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "hot": "2.8m",
-      "desc": "redis.io",
-      "source": "tech",
-      "tag": "⬆️ 354 points",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "hot": "2.8m",
-      "desc": "blog.google",
-      "source": "tech",
-      "tag": "⬆️ 303 points",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-    },
-    {
-      "title": "AI undermines decades of research on effective problem solving",
-      "hot": "2.8m",
-      "desc": "fast.ai",
-      "source": "tech",
-      "tag": "⬆️ 498 points",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
-    },
-    {
-      "title": "Bach and the Musical Möbius Strip",
-      "hot": "2.8m",
-      "desc": "plus.maths.org",
-      "source": "tech",
-      "tag": "⬆️ 6 points",
-      "url": "https://plus.maths.org/topology-music-m-bius-strip"
-    },
-    {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "hot": "2.7m",
-      "desc": "apple.com",
-      "source": "tech",
-      "tag": "⬆️ 473 points",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-    },
-    {
-      "title": "A woman buried in France 23k years ago carried Siberian DNA",
-      "hot": "2.7m",
-      "desc": "theconversation.com",
-      "source": "tech",
-      "tag": "⬆️ 80 points",
-      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"
-    },
-    {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "hot": "2.7m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 514 points",
-      "url": "https://github.com/saadkamal/opensky"
-    }
-  ],
-  "github": [
-    {
-      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 21.9k",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/walidboulanouar/freefall"
-    },
-    {
-      "title": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. On",
-      "hot": "⭐ 7.2k",
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, ",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/51bodila/all-uncensored-ai"
-    },
-    {
-      "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
-      "hot": "⭐ 3.8k",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/saadkamal/opensky"
-    },
-    {
-      "title": "ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your ow",
-      "hot": "⭐ 3.6k",
-      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder f",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
-      "title": "RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verif",
-      "hot": "⭐ 3.1k",
-      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
-    },
-    {
-      "title": "anomalyco/blood: A safe systems programming language with zero unsafe, typed eff",
-      "hot": "⭐ 2.3k",
-      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/anomalyco/blood"
-    },
-    {
-      "title": "lostfnm/hotd0g: ",
-      "hot": "⭐ 2.2k",
-      "desc": "lostfnm/hotd0g",
-      "source": "github",
-      "tag": "Objective-C",
-      "url": "https://github.com/lostfnm/hotd0g"
-    },
-    {
-      "title": "petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a",
-      "hot": "⭐ 2.1k",
-      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "source": "github",
-      "tag": "C++",
-      "url": "https://github.com/petergpt/cpp-3d-styles"
-    },
-    {
-      "title": "anomalyco/tear: Deterministic simulation and model-based testing. Verify your co",
-      "hot": "⭐ 2.0k",
-      "desc": "Deterministic simulation and model-based testing. Verify your code.",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/anomalyco/tear"
-    },
-    {
-      "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Lin",
-      "hot": "⭐ 1.6k",
-      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio M",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/lymvista/DeskDive"
-    },
-    {
-      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-i",
-      "hot": "⭐ 1.6k",
-      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/future-agi/omega"
-    },
-    {
-      "title": "huami1314/Facet: iOS Wallet card face, status bar & system customization utility",
-      "hot": "⭐ 1.2k",
-      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
-      "source": "github",
-      "tag": "Swift",
-      "url": "https://github.com/huami1314/Facet"
-    },
-    {
-      "title": "51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading fro",
-      "hot": "⭐ 1.2k",
-      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) a",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-    },
-    {
-      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 1.1k",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/azakhary/humanoit"
-    },
-    {
-      "title": "zhenbai123/GPT-code-video-skills: GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、Mini",
-      "hot": "⭐ 1.1k",
-      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+      "title": "A Strands Agents Hello World on Gemma 4, From a 4 GB Laptop GPU",
+      "hot": "❤️ 21 💬 3",
+      "desc": "A weather-and-time agent on Strands Agents 1.69.0, against Gemma 4 E2B and E4B served by llama.cpp on a 4 GB GTX 1650 Ti",
+      "source": "dev",
+      "tag": "gemma,  strands",
+      "url": "https://dev.to/gde/a-strands-agents-hello-world-on-gemma-4-from-a-4-gb-laptop-gpu-47a0"
     }
   ],
   "space": [
@@ -567,6 +283,290 @@
       "source": "space",
       "tag": "European Spaceflight",
       "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "hot": "3.0m",
+      "desc": "openmedia.org",
+      "source": "tech",
+      "tag": "⬆️ 285 points",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+    },
+    {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "hot": "3.0m",
+      "desc": "opencode.ai",
+      "source": "tech",
+      "tag": "⬆️ 44 points",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "hot": "3.0m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 83 points",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "hot": "3.0m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 2217 points",
+      "url": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "title": "Gmail is still locking accounts out of the blue",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 97 points",
+      "url": "https://news.ycombinator.com/item?id=50936177"
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "hot": "2.9m",
+      "desc": "annas-archive.gl",
+      "source": "tech",
+      "tag": "⬆️ 3621 points",
+      "url": "https://annas-archive.gl/"
+    },
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 456 points",
+      "url": "https://news.ycombinator.com/item?id=50933107"
+    },
+    {
+      "title": "Own Your Phone",
+      "hot": "2.9m",
+      "desc": "ownyourphone.org",
+      "source": "tech",
+      "tag": "⬆️ 1538 points",
+      "url": "https://www.ownyourphone.org/"
+    },
+    {
+      "title": "2027 is prime year",
+      "hot": "2.9m",
+      "desc": "community.wolfram.com",
+      "source": "tech",
+      "tag": "⬆️ 250 points",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811"
+    },
+    {
+      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 43 points",
+      "url": "https://news.ycombinator.com/item?id=50936068"
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "hot": "2.9m",
+      "desc": "windscribe.com",
+      "source": "tech",
+      "tag": "⬆️ 687 points",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "hot": "2.8m",
+      "desc": "seclists.org",
+      "source": "tech",
+      "tag": "⬆️ 552 points",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214"
+    },
+    {
+      "title": "Bill C-22 Creates the Data Target Ottawa's Own Threat Assessment Warns About",
+      "hot": "2.8m",
+      "desc": "michaelgeist.ca",
+      "source": "tech",
+      "tag": "⬆️ 23 points",
+      "url": "https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/"
+    },
+    {
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "hot": "2.8m",
+      "desc": "fontsinuse.com",
+      "source": "tech",
+      "tag": "⬆️ 163 points",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion"
+    },
+    {
+      "title": "FreeBSD 15.2",
+      "hot": "2.8m",
+      "desc": "freebsd.org",
+      "source": "tech",
+      "tag": "⬆️ 205 points",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "hot": "2.8m",
+      "desc": "dbg.re",
+      "source": "tech",
+      "tag": "⬆️ 540 points",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "hot": "2.8m",
+      "desc": "wisdomtable.ai",
+      "source": "tech",
+      "tag": "⬆️ 408 points",
+      "url": "https://wisdomtable.ai/"
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "hot": "2.7m",
+      "desc": "pgbouncer.org",
+      "source": "tech",
+      "tag": "⬆️ 261 points",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "hot": "2.7m",
+      "desc": "redis.io",
+      "source": "tech",
+      "tag": "⬆️ 405 points",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+      "title": "Bach and the Musical Möbius Strip",
+      "hot": "2.7m",
+      "desc": "plus.maths.org",
+      "source": "tech",
+      "tag": "⬆️ 54 points",
+      "url": "https://plus.maths.org/topology-music-m-bius-strip"
+    }
+  ],
+  "github": [
+    {
+      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
+      "hot": "⭐ 24.0k",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "title": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. On",
+      "hot": "⭐ 7.3k",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, ",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
+      "hot": "⭐ 4.4k",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "title": "ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your ow",
+      "hot": "⭐ 3.7k",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder f",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "title": "RitOnchain/awesome-free-ai-apis: Curated factory of every free AI API : 89 verif",
+      "hot": "⭐ 3.1k",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "title": "anomalyco/blood: A safe systems programming language with zero unsafe, typed eff",
+      "hot": "⭐ 2.3k",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/anomalyco/blood"
+    },
+    {
+      "title": "lostfnm/hotd0g: ",
+      "hot": "⭐ 2.3k",
+      "desc": "lostfnm/hotd0g",
+      "source": "github",
+      "tag": "Objective-C",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "title": "petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a",
+      "hot": "⭐ 2.2k",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "source": "github",
+      "tag": "C++",
+      "url": "https://github.com/petergpt/cpp-3d-styles"
+    },
+    {
+      "title": "anomalyco/tear: Deterministic simulation and model-based testing. Verify your co",
+      "hot": "⭐ 2.0k",
+      "desc": "Deterministic simulation and model-based testing. Verify your code.",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/anomalyco/tear"
+    },
+    {
+      "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Lin",
+      "hot": "⭐ 2.0k",
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio M",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "title": "future-agi/omega: Next-generation open-source framework for long-running, self-i",
+      "hot": "⭐ 1.7k",
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/future-agi/omega"
+    },
+    {
+      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
+      "hot": "⭐ 1.4k",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "hot": "⭐ 1.3k",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "title": "huami1314/Facet: iOS Wallet card face, status bar & system customization utility",
+      "hot": "⭐ 1.2k",
+      "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "source": "github",
+      "tag": "Swift",
+      "url": "https://github.com/huami1314/Facet"
+    },
+    {
+      "title": "51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading fro",
+      "hot": "⭐ 1.2k",
+      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) a",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     }
   ]
 }
