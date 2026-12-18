@@ -2,7 +2,7 @@
   "data": [
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 40 💬 11",
+      "hot": "❤️ 62 💬 23",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -10,7 +10,7 @@
     },
     {
       "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 29 💬 7",
+      "hot": "❤️ 31 💬 8",
       "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
       "source": "dev",
       "tag": "ai,  gemini",
@@ -18,19 +18,35 @@
     },
     {
       "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 10 💬 1",
+      "hot": "❤️ 15 💬 3",
       "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
       "source": "dev",
       "tag": "testing,  docker",
       "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     },
     {
-      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
-      "hot": "❤️ 26 💬 10",
-      "desc": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
+      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
+      "hot": "❤️ 7 💬 0",
+      "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
       "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e"
+      "tag": "gemini,  gemma",
+      "url": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l"
+    },
+    {
+      "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
+      "hot": "❤️ 7 💬 0",
+      "desc": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scor",
+      "source": "dev",
+      "tag": "gemma,  adk",
+      "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
+    },
+    {
+      "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
+      "hot": "❤️ 6 💬 1",
+      "desc": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, ",
+      "source": "dev",
+      "tag": "agents,  ai",
+      "url": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf"
     },
     {
       "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
@@ -50,19 +66,11 @@
     },
     {
       "title": "Benchmarking Gemini Decision 2 vs. Decision 1",
-      "hot": "❤️ 14 💬 2",
+      "hot": "❤️ 15 💬 2",
       "desc": "Speed, confidence calibration, and a surprise latency crossover from 1 to 1,000...",
       "source": "dev",
       "tag": "gemini,  googlecloud",
       "url": "https://dev.to/gde/benchmarking-gemini-decision-2-vs-decision-1-1eni"
-    },
-    {
-      "title": "No Flights Found, or Did One Search Source Never Answer?",
-      "hot": "❤️ 30 💬 35",
-      "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
-      "source": "dev",
-      "tag": "testing,  ai",
-      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2"
     },
     {
       "title": "How to generate a parallax game with Gemini Nano Banana and Antigravity",
@@ -81,20 +89,20 @@
       "url": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn"
     },
     {
+      "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+      "hot": "❤️ 26 💬 10",
+      "desc": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
+      "source": "dev",
+      "tag": "ai,  gemini",
+      "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e"
+    },
+    {
       "title": "What Happens When 1,000 People Show Up?",
       "hot": "❤️ 30 💬 3",
       "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
       "source": "dev",
       "tag": "codenewbie,  webperf",
       "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
-    },
-    {
-      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
-      "hot": "❤️ 24 💬 15",
-      "desc": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-",
-      "source": "dev",
-      "tag": "adk,  gemini",
-      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
     },
     {
       "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
@@ -122,7 +130,7 @@
     },
     {
       "title": "Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!",
-      "hot": "❤️ 91 💬 12",
+      "hot": "❤️ 94 💬 15",
       "desc": "We're excited to announce our newest challenge with OpenClaw!  Running through December 23, the...",
       "source": "dev",
       "tag": "devchallenge,  openclawchallenge",
@@ -137,29 +145,21 @@
       "url": "https://dev.to/googleai/exploring-decision-models-part-2-testing-gemini-decision-2-j47"
     },
     {
+      "title": "No Flights Found, or Did One Search Source Never Answer?",
+      "hot": "❤️ 30 💬 35",
+      "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
+      "source": "dev",
+      "tag": "testing,  ai",
+      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2"
+    },
+    {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
       "hot": "❤️ 65 💬 42",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
       "source": "dev",
       "tag": "vibecoding,  ai",
       "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac"
-    },
-    {
-      "title": "music monday",
-      "hot": "❤️ 64 💬 41",
-      "desc": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
-      "source": "dev",
-      "tag": "music,  necoz",
-      "url": "https://dev.to/necoz/music-monday-3ifp"
-    },
-    {
-      "title": "Trace One Agent Decision Back to Two Independent Events",
-      "hot": "❤️ 28 💬 22",
-      "desc": "A flight changes gates. Separately, a travel policy changes who needs assistance. One decision...",
-      "source": "dev",
-      "tag": "observability,  opentelemetry",
-      "url": "https://dev.to/gde/trace-one-agent-decision-back-to-two-independent-events-2loe"
     }
   ],
-  "updatedAt": "2026-12-18T15:26:59.910Z"
+  "updatedAt": "2026-12-18T19:54:31.371Z"
 }
