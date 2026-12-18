@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T02:49:59.331Z",
+  "updatedAt": "2026-12-18T08:55:13.339Z",
   "source": "live",
   "dev": [
     {
       "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 9 💬 2",
+      "hot": "❤️ 18 💬 4",
       "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
       "source": "dev",
       "tag": "ai,  gemini",
@@ -20,19 +20,11 @@
     },
     {
       "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
-      "hot": "❤️ 21 💬 8",
+      "hot": "❤️ 25 💬 9",
       "desc": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
       "source": "dev",
       "tag": "ai,  gemini",
       "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e"
-    },
-    {
-      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
-      "hot": "❤️ 23 💬 13",
-      "desc": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-",
-      "source": "dev",
-      "tag": "adk,  gemini",
-      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
     },
     {
       "title": "Top 7 Featured DEV Posts of the Week",
@@ -43,22 +35,6 @@
       "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91"
     },
     {
-      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-      "hot": "❤️ 29 💬 4",
-      "desc": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 ",
-      "source": "dev",
-      "tag": "gemini,  adk",
-      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
-    },
-    {
-      "title": "How to generate a parallax game with Gemini Nano Banana and Antigravity",
-      "hot": "❤️ 11 💬 1",
-      "desc": "Building a 16-bit parallax game using Gemini Nano Banana 3 SVG layering and Google Antigravity.",
-      "source": "dev",
-      "tag": "gemini,  antigravity",
-      "url": "https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg"
-    },
-    {
       "title": "No Flights Found, or Did One Search Source Never Answer?",
       "hot": "❤️ 29 💬 35",
       "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
@@ -67,12 +43,36 @@
       "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2"
     },
     {
+      "title": "How to generate a parallax game with Gemini Nano Banana and Antigravity",
+      "hot": "❤️ 13 💬 1",
+      "desc": "Building a 16-bit parallax game using Gemini Nano Banana 3 SVG layering and Google Antigravity.",
+      "source": "dev",
+      "tag": "gemini,  antigravity",
+      "url": "https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg"
+    },
+    {
       "title": "A multicloud control tower for AI agents: Backstage, AGNTCY and auto-discovery",
       "hot": "❤️ 16 💬 1",
       "desc": "AI agents appear in many places at once. We find them from the root of each cloud, publish them to a federated AGNTCY di",
       "source": "dev",
       "tag": "googlecloud,  azure",
       "url": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn"
+    },
+    {
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+      "hot": "❤️ 24 💬 15",
+      "desc": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-",
+      "source": "dev",
+      "tag": "adk,  gemini",
+      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
+    },
+    {
+      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+      "hot": "❤️ 30 💬 4",
+      "desc": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 ",
+      "source": "dev",
+      "tag": "gemini,  adk",
+      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
     },
     {
       "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
@@ -100,7 +100,7 @@
     },
     {
       "title": "Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!",
-      "hot": "❤️ 87 💬 10",
+      "hot": "❤️ 87 💬 11",
       "desc": "We're excited to announce our newest challenge with OpenClaw!  Running through December 23, the...",
       "source": "dev",
       "tag": "devchallenge,  openclawchallenge",
@@ -108,7 +108,7 @@
     },
     {
       "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
-      "hot": "❤️ 26 💬 2",
+      "hot": "❤️ 27 💬 2",
       "desc": "Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1.",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -132,7 +132,7 @@
     },
     {
       "title": "Welcome Thread - v406",
-      "hot": "❤️ 51 💬 132",
+      "hot": "❤️ 53 💬 147",
       "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
       "source": "dev",
       "tag": "welcome",
@@ -163,7 +163,201 @@
       "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
     }
   ],
+  "tech": [
+    {
+      "title": "The Hacker News community in your city",
+      "hot": "3.0m",
+      "desc": "meet.hn",
+      "source": "tech",
+      "tag": "⬆️ 296 points",
+      "url": "https://meet.hn"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "hot": "3.0m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 156 points",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "hot": "3.0m",
+      "desc": "mistral.ai",
+      "source": "tech",
+      "tag": "⬆️ 1325 points",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "hot": "3.0m",
+      "desc": "openmedia.org",
+      "source": "tech",
+      "tag": "⬆️ 1475 points",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 75 points",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "hot": "2.9m",
+      "desc": "support.google.com",
+      "source": "tech",
+      "tag": "⬆️ 279 points",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en"
+    },
+    {
+      "title": "Internet Friends",
+      "hot": "2.9m",
+      "desc": "xkcd.com",
+      "source": "tech",
+      "tag": "⬆️ 2719 points",
+      "url": "https://xkcd.com/3338/"
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "hot": "2.9m",
+      "desc": "opencode.ai",
+      "source": "tech",
+      "tag": "⬆️ 913 points",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "hot": "2.9m",
+      "desc": "nvd.nist.gov",
+      "source": "tech",
+      "tag": "⬆️ 368 points",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
+    },
+    {
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "hot": "2.9m",
+      "desc": "arxiv.org",
+      "source": "tech",
+      "tag": "⬆️ 79 points",
+      "url": "https://arxiv.org/abs/2612.26424"
+    },
+    {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "hot": "2.9m",
+      "desc": "arxiv.org",
+      "source": "tech",
+      "tag": "⬆️ 9 points",
+      "url": "https://arxiv.org/abs/2612.28743"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "hot": "2.8m",
+      "desc": "terra.security",
+      "source": "tech",
+      "tag": "⬆️ 460 points",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "hot": "2.8m",
+      "desc": "blog.magnolia-ca.eu",
+      "source": "tech",
+      "tag": "⬆️ 302 points",
+      "url": "https://blog.magnolia-ca.eu/hello/"
+    },
+    {
+      "title": "Unshredding the Epstein Files",
+      "hot": "2.8m",
+      "desc": "thijs.net",
+      "source": "tech",
+      "tag": "⬆️ 635 points",
+      "url": "https://thijs.net/posts/epstein-files-unshredded"
+    },
+    {
+      "title": "Pangram Bounty Claimed",
+      "hot": "2.8m",
+      "desc": "pangram.com",
+      "source": "tech",
+      "tag": "⬆️ 204 points",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026"
+    },
+    {
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "hot": "2.8m",
+      "desc": "gr.inc",
+      "source": "tech",
+      "tag": "⬆️ 44 points",
+      "url": "https://www.gr.inc/releases/relic"
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "hot": "2.8m",
+      "desc": "livingmechanisms.com",
+      "source": "tech",
+      "tag": "⬆️ 57 points",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
+    },
+    {
+      "title": "Mathocalypse Tracker",
+      "hot": "2.7m",
+      "desc": "defensesindepth.bio",
+      "source": "tech",
+      "tag": "⬆️ 142 points",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/"
+    },
+    {
+      "title": "Claude Conjectures",
+      "hot": "2.7m",
+      "desc": "anthropic.com",
+      "source": "tech",
+      "tag": "⬆️ 581 points",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "hot": "2.7m",
+      "desc": "xahidex.com",
+      "source": "tech",
+      "tag": "⬆️ 9 points",
+      "url": "https://xahidex.com/blog/pgvector-in-production"
+    }
+  ],
   "space": [
+    {
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "hot": "12/18",
+      "desc": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion to",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
+    },
+    {
+      "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
+      "hot": "12/18",
+      "desc": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the pos",
+      "source": "space",
+      "tag": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/"
+    },
+    {
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "hot": "12/18",
+      "desc": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Pictur",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+    },
+    {
+      "title": "A Gold View of the Blue Planet",
+      "hot": "12/18",
+      "desc": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
+    },
     {
       "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
       "hot": "12/18",
@@ -251,206 +445,12 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
-    },
-    {
-      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-      "hot": "12/17",
-      "desc": "\nPHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced ",
-      "source": "space",
-      "tag": "SpaceNews",
-      "url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/"
-    },
-    {
-      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
-      "hot": "12/17",
-      "desc": "\nEast Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control Syste",
-      "source": "space",
-      "tag": "SpaceNews",
-      "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/"
-    },
-    {
-      "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
-      "hot": "12/17",
-      "desc": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire",
-      "source": "space",
-      "tag": "European Spaceflight",
-      "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/"
-    },
-    {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "hot": "12/17",
-      "desc": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Pictur",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
-    }
-  ],
-  "tech": [
-    {
-      "title": "Mistral 5 Nano and Flash",
-      "hot": "3.0m",
-      "desc": "mistral.ai",
-      "source": "tech",
-      "tag": "⬆️ 1020 points",
-      "url": "https://mistral.ai/news/mistral-5/"
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "hot": "3.0m",
-      "desc": "openmedia.org",
-      "source": "tech",
-      "tag": "⬆️ 1301 points",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "hot": "3.0m",
-      "desc": "nvd.nist.gov",
-      "source": "tech",
-      "tag": "⬆️ 290 points",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
-    },
-    {
-      "title": "Mathocalypse Tracker",
-      "hot": "3.0m",
-      "desc": "defensesindepth.bio",
-      "source": "tech",
-      "tag": "⬆️ 65 points",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/"
-    },
-    {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "hot": "2.9m",
-      "desc": "opencode.ai",
-      "source": "tech",
-      "tag": "⬆️ 828 points",
-      "url": "https://opencode.ai/changelog/v2.6.0"
-    },
-    {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "hot": "2.9m",
-      "desc": "support.google.com",
-      "source": "tech",
-      "tag": "⬆️ 56 points",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en"
-    },
-    {
-      "title": "Internet Friends",
-      "hot": "2.9m",
-      "desc": "xkcd.com",
-      "source": "tech",
-      "tag": "⬆️ 1999 points",
-      "url": "https://xkcd.com/3338/"
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "hot": "2.9m",
-      "desc": "terra.security",
-      "source": "tech",
-      "tag": "⬆️ 350 points",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
-    },
-    {
-      "title": "Π1: Expanding the Horizon of Physical Autonomy",
-      "hot": "2.9m",
-      "desc": "pi.website",
-      "source": "tech",
-      "tag": "⬆️ 46 points",
-      "url": "https://www.pi.website/blog/pi1"
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "hot": "2.9m",
-      "desc": "blog.magnolia-ca.eu",
-      "source": "tech",
-      "tag": "⬆️ 181 points",
-      "url": "https://blog.magnolia-ca.eu/hello/"
-    },
-    {
-      "title": "Claude Conjectures",
-      "hot": "2.9m",
-      "desc": "anthropic.com",
-      "source": "tech",
-      "tag": "⬆️ 506 points",
-      "url": "https://www.anthropic.com/conjectures"
-    },
-    {
-      "title": "Unshredding the Epstein Files",
-      "hot": "2.8m",
-      "desc": "thijs.net",
-      "source": "tech",
-      "tag": "⬆️ 456 points",
-      "url": "https://thijs.net/posts/epstein-files-unshredded"
-    },
-    {
-      "title": "Google Search now forcing login after 30 results",
-      "hot": "2.8m",
-      "desc": "seroundtable.com",
-      "source": "tech",
-      "tag": "⬆️ 389 points",
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
-    },
-    {
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "hot": "2.8m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 48 points",
-      "url": "https://github.com/FedNazar/KittenRed"
-    },
-    {
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "hot": "2.8m",
-      "desc": "bbc.co.uk",
-      "source": "tech",
-      "tag": "⬆️ 284 points",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt"
-    },
-    {
-      "title": "BX3D Engine for NES",
-      "hot": "2.8m",
-      "desc": "bxfoundry.com",
-      "source": "tech",
-      "tag": "⬆️ 119 points",
-      "url": "https://www.bxfoundry.com/bx3d/"
-    },
-    {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "hot": "2.8m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 642 points",
-      "url": "https://news.ycombinator.com/item?id=50936177"
-    },
-    {
-      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "hot": "2.7m",
-      "desc": "workatastartup.com",
-      "source": "tech",
-      "tag": "⬆️ 1 points",
-      "url": "https://www.workatastartup.com/jobs/131519"
-    },
-    {
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "hot": "2.7m",
-      "desc": "mpic.de",
-      "source": "tech",
-      "tag": "⬆️ 107 points",
-      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"
-    },
-    {
-      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
-      "hot": "2.7m",
-      "desc": "whiteboard.build",
-      "source": "tech",
-      "tag": "⬆️ 33 points",
-      "url": "https://whiteboard.build/"
     }
   ],
   "github": [
     {
       "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 26.4k",
+      "hot": "⭐ 27.8k",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "source": "github",
       "tag": "Python",
@@ -458,7 +458,7 @@
     },
     {
       "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
-      "hot": "⭐ 4.9k",
+      "hot": "⭐ 5.2k",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
       "source": "github",
       "tag": "JavaScript",
@@ -466,11 +466,19 @@
     },
     {
       "title": "ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your ow",
-      "hot": "⭐ 4.0k",
+      "hot": "⭐ 4.3k",
       "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder f",
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Lin",
+      "hot": "⭐ 2.5k",
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio M",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/lymvista/DeskDive"
     },
     {
       "title": "anomalyco/blood: A safe systems programming language with zero unsafe, typed eff",
@@ -479,14 +487,6 @@
       "source": "github",
       "tag": "GitHub",
       "url": "https://github.com/anomalyco/blood"
-    },
-    {
-      "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Lin",
-      "hot": "⭐ 2.3k",
-      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio M",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/lymvista/DeskDive"
     },
     {
       "title": "lostfnm/hotd0g: ",
@@ -505,20 +505,20 @@
       "url": "https://github.com/petergpt/cpp-3d-styles"
     },
     {
-      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 1.7k",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/azakhary/humanoit"
-    },
-    {
       "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "hot": "⭐ 1.6k",
+      "hot": "⭐ 1.8k",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "source": "github",
       "tag": "JavaScript",
       "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
+      "hot": "⭐ 1.8k",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/azakhary/humanoit"
     },
     {
       "title": "huami1314/Facet: iOS Wallet card face, status bar & system customization utility",
@@ -529,6 +529,14 @@
       "url": "https://github.com/huami1314/Facet"
     },
     {
+      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
+      "hot": "⭐ 1.3k",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
       "title": "51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading fro",
       "hot": "⭐ 1.2k",
       "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) a",
@@ -537,12 +545,12 @@
       "url": "https://github.com/51bodila/awesome-chatgpt-trading"
     },
     {
-      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
+      "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill fo",
       "hot": "⭐ 1.1k",
-      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
+      "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir ",
       "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/nexu-io/opentv"
+      "tag": "Python",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
     },
     {
       "title": "zhenbai123/GPT-code-video-skills: GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、Mini",
@@ -551,14 +559,6 @@
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/zhenbai123/GPT-code-video-skills"
-    },
-    {
-      "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill fo",
-      "hot": "⭐ 1.1k",
-      "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir ",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
     },
     {
       "title": "ShintoKosei/Opusetta: LSPosed (API 102) Device Region & Environment Guard Module",
