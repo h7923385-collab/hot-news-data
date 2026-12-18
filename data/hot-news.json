@@ -1,42 +1,66 @@
 {
-  "updatedAt": "2026-12-18T08:55:13.339Z",
+  "updatedAt": "2026-12-18T15:26:59.910Z",
   "source": "live",
   "dev": [
     {
+      "title": "What was your win this week?!",
+      "hot": "❤️ 40 💬 11",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1"
+    },
+    {
       "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 18 💬 4",
+      "hot": "❤️ 29 💬 7",
       "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
       "source": "dev",
       "tag": "ai,  gemini",
       "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
     },
     {
-      "title": "What Happens When 1,000 People Show Up?",
-      "hot": "❤️ 29 💬 2",
-      "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "hot": "❤️ 10 💬 1",
+      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
       "source": "dev",
-      "tag": "codenewbie,  webperf",
-      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
+      "tag": "testing,  docker",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     },
     {
       "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
-      "hot": "❤️ 25 💬 9",
+      "hot": "❤️ 26 💬 10",
       "desc": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
       "source": "dev",
       "tag": "ai,  gemini",
       "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e"
     },
     {
+      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+      "hot": "❤️ 14 💬 6",
+      "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
+      "source": "dev",
+      "tag": "googlecloud,  kafka",
+      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
+    },
+    {
       "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 91 💬 17",
+      "hot": "❤️ 97 💬 17",
       "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
       "source": "dev",
       "tag": "top7,  discuss",
       "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91"
     },
     {
+      "title": "Benchmarking Gemini Decision 2 vs. Decision 1",
+      "hot": "❤️ 14 💬 2",
+      "desc": "Speed, confidence calibration, and a surprise latency crossover from 1 to 1,000...",
+      "source": "dev",
+      "tag": "gemini,  googlecloud",
+      "url": "https://dev.to/gde/benchmarking-gemini-decision-2-vs-decision-1-1eni"
+    },
+    {
       "title": "No Flights Found, or Did One Search Source Never Answer?",
-      "hot": "❤️ 29 💬 35",
+      "hot": "❤️ 30 💬 35",
       "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
       "source": "dev",
       "tag": "testing,  ai",
@@ -44,7 +68,7 @@
     },
     {
       "title": "How to generate a parallax game with Gemini Nano Banana and Antigravity",
-      "hot": "❤️ 13 💬 1",
+      "hot": "❤️ 15 💬 1",
       "desc": "Building a 16-bit parallax game using Gemini Nano Banana 3 SVG layering and Google Antigravity.",
       "source": "dev",
       "tag": "gemini,  antigravity",
@@ -59,6 +83,14 @@
       "url": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn"
     },
     {
+      "title": "What Happens When 1,000 People Show Up?",
+      "hot": "❤️ 30 💬 3",
+      "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
+      "source": "dev",
+      "tag": "codenewbie,  webperf",
+      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
+    },
+    {
       "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
       "hot": "❤️ 24 💬 15",
       "desc": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-",
@@ -68,19 +100,11 @@
     },
     {
       "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-      "hot": "❤️ 30 💬 4",
+      "hot": "❤️ 31 💬 4",
       "desc": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 ",
       "source": "dev",
       "tag": "gemini,  adk",
       "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
-    },
-    {
-      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
-      "hot": "❤️ 16 💬 7",
-      "desc": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
-      "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6"
     },
     {
       "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
@@ -100,7 +124,7 @@
     },
     {
       "title": "Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!",
-      "hot": "❤️ 87 💬 11",
+      "hot": "❤️ 91 💬 12",
       "desc": "We're excited to announce our newest challenge with OpenClaw!  Running through December 23, the...",
       "source": "dev",
       "tag": "devchallenge,  openclawchallenge",
@@ -108,7 +132,7 @@
     },
     {
       "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
-      "hot": "❤️ 27 💬 2",
+      "hot": "❤️ 28 💬 2",
       "desc": "Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1.",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -127,16 +151,8 @@
       "hot": "❤️ 64 💬 41",
       "desc": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
       "source": "dev",
-      "tag": "music,  neocz",
+      "tag": "music,  necoz",
       "url": "https://dev.to/necoz/music-monday-3ifp"
-    },
-    {
-      "title": "Welcome Thread - v406",
-      "hot": "❤️ 53 💬 147",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/devteam/welcome-thread-v406-4a3b"
     },
     {
       "title": "Trace One Agent Decision Back to Two Independent Events",
@@ -145,187 +161,49 @@
       "source": "dev",
       "tag": "observability,  opentelemetry",
       "url": "https://dev.to/gde/trace-one-agent-decision-back-to-two-independent-events-2loe"
-    },
-    {
-      "title": "With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU",
-      "hot": "❤️ 25 💬 10",
-      "desc": "With thinking on, Gemma 4 E2B answered 348 of 500 AI2D diagram questions on an 8 GB RTX 3050, against 235 with it off an",
-      "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/with-thinking-on-gemma-4-e2b-reads-diagrams-like-e4b-on-an-8-gb-gpu-52c0"
-    },
-    {
-      "title": "What was your win this week?",
-      "hot": "❤️ 135 💬 91",
-      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
-      "source": "dev",
-      "tag": "weeklyretro",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
-    }
-  ],
-  "tech": [
-    {
-      "title": "The Hacker News community in your city",
-      "hot": "3.0m",
-      "desc": "meet.hn",
-      "source": "tech",
-      "tag": "⬆️ 296 points",
-      "url": "https://meet.hn"
-    },
-    {
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "hot": "3.0m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 156 points",
-      "url": "https://github.com/jonathanmuller/NoModem"
-    },
-    {
-      "title": "Mistral 5 Nano and Flash",
-      "hot": "3.0m",
-      "desc": "mistral.ai",
-      "source": "tech",
-      "tag": "⬆️ 1325 points",
-      "url": "https://mistral.ai/news/mistral-5/"
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "hot": "3.0m",
-      "desc": "openmedia.org",
-      "source": "tech",
-      "tag": "⬆️ 1475 points",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
-    },
-    {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 75 points",
-      "url": "https://github.com/web-casa/divemakeup"
-    },
-    {
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "hot": "2.9m",
-      "desc": "support.google.com",
-      "source": "tech",
-      "tag": "⬆️ 279 points",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en"
-    },
-    {
-      "title": "Internet Friends",
-      "hot": "2.9m",
-      "desc": "xkcd.com",
-      "source": "tech",
-      "tag": "⬆️ 2719 points",
-      "url": "https://xkcd.com/3338/"
-    },
-    {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "hot": "2.9m",
-      "desc": "opencode.ai",
-      "source": "tech",
-      "tag": "⬆️ 913 points",
-      "url": "https://opencode.ai/changelog/v2.6.0"
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "hot": "2.9m",
-      "desc": "nvd.nist.gov",
-      "source": "tech",
-      "tag": "⬆️ 368 points",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
-    },
-    {
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "hot": "2.9m",
-      "desc": "arxiv.org",
-      "source": "tech",
-      "tag": "⬆️ 79 points",
-      "url": "https://arxiv.org/abs/2612.26424"
-    },
-    {
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "hot": "2.9m",
-      "desc": "arxiv.org",
-      "source": "tech",
-      "tag": "⬆️ 9 points",
-      "url": "https://arxiv.org/abs/2612.28743"
-    },
-    {
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "hot": "2.8m",
-      "desc": "terra.security",
-      "source": "tech",
-      "tag": "⬆️ 460 points",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
-    },
-    {
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "hot": "2.8m",
-      "desc": "blog.magnolia-ca.eu",
-      "source": "tech",
-      "tag": "⬆️ 302 points",
-      "url": "https://blog.magnolia-ca.eu/hello/"
-    },
-    {
-      "title": "Unshredding the Epstein Files",
-      "hot": "2.8m",
-      "desc": "thijs.net",
-      "source": "tech",
-      "tag": "⬆️ 635 points",
-      "url": "https://thijs.net/posts/epstein-files-unshredded"
-    },
-    {
-      "title": "Pangram Bounty Claimed",
-      "hot": "2.8m",
-      "desc": "pangram.com",
-      "source": "tech",
-      "tag": "⬆️ 204 points",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026"
-    },
-    {
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "hot": "2.8m",
-      "desc": "gr.inc",
-      "source": "tech",
-      "tag": "⬆️ 44 points",
-      "url": "https://www.gr.inc/releases/relic"
-    },
-    {
-      "title": "My first hardware project in Shenzhen",
-      "hot": "2.8m",
-      "desc": "livingmechanisms.com",
-      "source": "tech",
-      "tag": "⬆️ 57 points",
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
-    },
-    {
-      "title": "Mathocalypse Tracker",
-      "hot": "2.7m",
-      "desc": "defensesindepth.bio",
-      "source": "tech",
-      "tag": "⬆️ 142 points",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/"
-    },
-    {
-      "title": "Claude Conjectures",
-      "hot": "2.7m",
-      "desc": "anthropic.com",
-      "source": "tech",
-      "tag": "⬆️ 581 points",
-      "url": "https://www.anthropic.com/conjectures"
-    },
-    {
-      "title": "Pgvector in Production: What Nobody Tells You",
-      "hot": "2.7m",
-      "desc": "xahidex.com",
-      "source": "tech",
-      "tag": "⬆️ 9 points",
-      "url": "https://xahidex.com/blog/pgvector-in-production"
     }
   ],
   "space": [
+    {
+      "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+      "hot": "12/18",
+      "desc": "Robert Hinshaw NASA Ames Research Center  MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial repl",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/"
+    },
+    {
+      "title": "Exploring Venus with Electrolysis (EVE)",
+      "hot": "12/18",
+      "desc": "Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid o",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/"
+    },
+    {
+      "title": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
+      "hot": "12/18",
+      "desc": "Kenneth CarpenterNASA Goddard Space Flight Center The Artemis-enabled Stellar Imager (AeSI) represents a transformative opportunity to advance astroph",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/"
+    },
+    {
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "hot": "12/18",
+      "desc": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without el",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
+    },
+    {
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "hot": "12/18",
+      "desc": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "source": "space",
+      "tag": "Arstechnica",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
+    },
     {
       "title": "Perseverance Update: The Martian Graffiti Artist",
       "hot": "12/18",
@@ -405,52 +283,174 @@
       "source": "space",
       "tag": "NASASpaceflight",
       "url": "https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Long Live Anna's Archive",
+      "hot": "3.0m",
+      "desc": "murugappan.com",
+      "source": "tech",
+      "tag": "⬆️ 266 points",
+      "url": "https://murugappan.com/long-live-annas-archive/"
     },
     {
-      "title": "Terran R hits major testing and Florida pad milestones ahead of 2027 debut",
-      "hot": "12/17",
-      "desc": "Relativity Space is closing out 2026 with its first Terran R booster mated in Long…\nThe post Terran R hits major testing and Florida pad milestones ah",
-      "source": "space",
-      "tag": "NASASpaceflight",
-      "url": "https://www.nasaspaceflight.com/2026/12/terran-r-hits-major-testing-and-florida-pad-milestones-ahead-of-2027-debut/"
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "hot": "3.0m",
+      "desc": "chalmovsky.com",
+      "source": "tech",
+      "tag": "⬆️ 55 points",
+      "url": "https://chalmovsky.com/posts/contabo"
     },
     {
-      "title": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
-      "hot": "12/17",
-      "desc": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket buil",
-      "source": "space",
-      "tag": "European Spaceflight",
-      "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/"
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "hot": "3.0m",
+      "desc": "community.wolfram.com",
+      "source": "tech",
+      "tag": "⬆️ 26 points",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659"
     },
     {
-      "title": "Using space to fix the weather forecast with Rei Goffer",
-      "hot": "12/17",
-      "desc": "\nIn this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting compa",
-      "source": "space",
-      "tag": "SpaceNews",
-      "url": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/"
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "hot": "3.0m",
+      "desc": "hamel.dev",
+      "source": "tech",
+      "tag": "⬆️ 263 points",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
     },
     {
-      "title": "Northern Coalsack Nebula",
-      "hot": "12/17",
-      "desc": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in im",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
+      "title": "IP address retention by ISPs approved in Germany",
+      "hot": "2.9m",
+      "desc": "bundestag.de",
+      "source": "tech",
+      "tag": "⬆️ 303 points",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328"
     },
     {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "hot": "12/17",
-      "desc": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a nee",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+      "title": "The Hacker News community in your city",
+      "hot": "2.9m",
+      "desc": "meet.hn",
+      "source": "tech",
+      "tag": "⬆️ 633 points",
+      "url": "https://meet.hn"
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 441 points",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 139 points",
+      "url": "https://news.ycombinator.com/item?id=50950472"
+    },
+    {
+      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+      "hot": "2.9m",
+      "desc": "jessewaites.com",
+      "source": "tech",
+      "tag": "⬆️ 5 points",
+      "url": "https://jessewaites.com/blog/post/robert-johnson"
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "hot": "2.9m",
+      "desc": "mistral.ai",
+      "source": "tech",
+      "tag": "⬆️ 1531 points",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Trees Before Trees: A Natural History of Billions of Years of Plant Evolution",
+      "hot": "2.9m",
+      "desc": "lithub.com",
+      "source": "tech",
+      "tag": "⬆️ 18 points",
+      "url": "https://lithub.com/trees-before-trees-a-natural-history-of-billions-of-years-of-plant-evolution/"
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "hot": "2.8m",
+      "desc": "openmedia.org",
+      "source": "tech",
+      "tag": "⬆️ 1577 points",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+    },
+    {
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "hot": "2.8m",
+      "desc": "ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 1 points",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm"
+    },
+    {
+      "title": "Surprise find of pristine galaxy promises insights into first star formation",
+      "hot": "2.8m",
+      "desc": "mpia.de",
+      "source": "tech",
+      "tag": "⬆️ 16 points",
+      "url": "https://www.mpia.de/news/science/2026-12-pristine-galaxy"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 200 points",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "hot": "2.8m",
+      "desc": "support.google.com",
+      "source": "tech",
+      "tag": "⬆️ 395 points",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en"
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "hot": "2.8m",
+      "desc": "opencode.ai",
+      "source": "tech",
+      "tag": "⬆️ 989 points",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "title": "The Future of Libjpeg-Turbo",
+      "hot": "2.7m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 7 points",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "hot": "2.7m",
+      "desc": "livingmechanisms.com",
+      "source": "tech",
+      "tag": "⬆️ 189 points",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/"
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "hot": "2.7m",
+      "desc": "nvd.nist.gov",
+      "source": "tech",
+      "tag": "⬆️ 426 points",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227"
     }
   ],
   "github": [
     {
       "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 27.8k",
+      "hot": "⭐ 29.3k",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "source": "github",
       "tag": "Python",
@@ -458,7 +458,7 @@
     },
     {
       "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
-      "hot": "⭐ 5.2k",
+      "hot": "⭐ 5.4k",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
       "source": "github",
       "tag": "JavaScript",
@@ -466,7 +466,7 @@
     },
     {
       "title": "ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your ow",
-      "hot": "⭐ 4.3k",
+      "hot": "⭐ 4.6k",
       "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder f",
       "source": "github",
       "tag": "Python",
@@ -474,7 +474,7 @@
     },
     {
       "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Lin",
-      "hot": "⭐ 2.5k",
+      "hot": "⭐ 2.9k",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio M",
       "source": "github",
       "tag": "Rust",
@@ -498,27 +498,35 @@
     },
     {
       "title": "petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a",
-      "hot": "⭐ 2.2k",
+      "hot": "⭐ 2.3k",
       "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "source": "github",
       "tag": "C++",
       "url": "https://github.com/petergpt/cpp-3d-styles"
     },
     {
+      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
+      "hot": "⭐ 2.0k",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
       "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "hot": "⭐ 1.8k",
+      "hot": "⭐ 2.0k",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "source": "github",
       "tag": "JavaScript",
       "url": "https://github.com/SirilLM/siri-llm"
     },
     {
-      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 1.8k",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
+      "hot": "⭐ 1.4k",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
       "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/azakhary/humanoit"
+      "tag": "TypeScript",
+      "url": "https://github.com/nexu-io/opentv"
     },
     {
       "title": "huami1314/Facet: iOS Wallet card face, status bar & system customization utility",
@@ -529,12 +537,12 @@
       "url": "https://github.com/huami1314/Facet"
     },
     {
-      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
-      "hot": "⭐ 1.3k",
-      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
+      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
+      "hot": "⭐ 1.2k",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
       "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/nexu-io/opentv"
+      "tag": "C",
+      "url": "https://github.com/jonathanmuller/NoModem"
     },
     {
       "title": "51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading fro",
@@ -546,7 +554,7 @@
     },
     {
       "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill fo",
-      "hot": "⭐ 1.1k",
+      "hot": "⭐ 1.2k",
       "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir ",
       "source": "github",
       "tag": "Python",
@@ -555,18 +563,10 @@
     {
       "title": "zhenbai123/GPT-code-video-skills: GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、Mini",
       "hot": "⭐ 1.1k",
-      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持��推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/zhenbai123/GPT-code-video-skills"
-    },
-    {
-      "title": "ShintoKosei/Opusetta: LSPosed (API 102) Device Region & Environment Guard Module",
-      "hot": "⭐ 1.1k",
-      "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-      "source": "github",
-      "tag": "Kotlin",
-      "url": "https://github.com/ShintoKosei/Opusetta"
     }
   ]
 }
