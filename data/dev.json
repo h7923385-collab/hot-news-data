@@ -2,7 +2,7 @@
   "data": [
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 62 💬 23",
+      "hot": "❤️ 76 💬 31",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -18,39 +18,31 @@
     },
     {
       "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 15 💬 3",
+      "hot": "❤️ 17 💬 4",
       "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
       "source": "dev",
       "tag": "testing,  docker",
       "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     },
     {
-      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
-      "hot": "❤️ 7 💬 0",
-      "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
-      "source": "dev",
-      "tag": "gemini,  gemma",
-      "url": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l"
-    },
-    {
       "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
-      "hot": "❤️ 7 💬 0",
+      "hot": "❤️ 9 💬 0",
       "desc": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scor",
       "source": "dev",
       "tag": "gemma,  adk",
       "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
     },
     {
-      "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
-      "hot": "❤️ 6 💬 1",
-      "desc": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, ",
+      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
+      "hot": "❤️ 11 💬 0",
+      "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
       "source": "dev",
-      "tag": "agents,  ai",
-      "url": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf"
+      "tag": "gemini,  gemma",
+      "url": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l"
     },
     {
       "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
-      "hot": "❤️ 14 💬 6",
+      "hot": "❤️ 15 💬 6",
       "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
       "source": "dev",
       "tag": "googlecloud,  kafka",
@@ -63,6 +55,14 @@
       "source": "dev",
       "tag": "top7,  discuss",
       "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91"
+    },
+    {
+      "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
+      "hot": "❤️ 6 💬 1",
+      "desc": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, ",
+      "source": "dev",
+      "tag": "agents,  ai",
+      "url": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf"
     },
     {
       "title": "Benchmarking Gemini Decision 2 vs. Decision 1",
@@ -90,7 +90,7 @@
     },
     {
       "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
-      "hot": "❤️ 26 💬 10",
+      "hot": "❤️ 27 💬 10",
       "desc": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
       "source": "dev",
       "tag": "ai,  gemini",
@@ -98,7 +98,7 @@
     },
     {
       "title": "What Happens When 1,000 People Show Up?",
-      "hot": "❤️ 30 💬 3",
+      "hot": "❤️ 32 💬 3",
       "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
       "source": "dev",
       "tag": "codenewbie,  webperf",
@@ -106,7 +106,7 @@
     },
     {
       "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-      "hot": "❤️ 31 💬 4",
+      "hot": "❤️ 32 💬 4",
       "desc": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 ",
       "source": "dev",
       "tag": "gemini,  adk",
@@ -129,14 +129,6 @@
       "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
     },
     {
-      "title": "Join the OpenClaw Challenge: Round 2! $5,000 in Requesty Credits and an NVIDIA DGX Spark up for grabs!",
-      "hot": "❤️ 94 💬 15",
-      "desc": "We're excited to announce our newest challenge with OpenClaw!  Running through December 23, the...",
-      "source": "dev",
-      "tag": "devchallenge,  openclawchallenge",
-      "url": "https://dev.to/devteam/join-the-openclaw-challenge-round-2-5000-in-requesty-credits-and-an-nvidia-dgx-spark-up-for-4o2c"
-    },
-    {
       "title": "Exploring Decision Models, Part 2: Testing Gemini Decision 2",
       "hot": "❤️ 28 💬 2",
       "desc": "Google's new Gemini Decision 2 is faster on small to medium tasks and unlocks new use cases that failed on Decision 1.",
@@ -146,7 +138,7 @@
     },
     {
       "title": "No Flights Found, or Did One Search Source Never Answer?",
-      "hot": "❤️ 30 💬 35",
+      "hot": "❤️ 31 💬 35",
       "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
       "source": "dev",
       "tag": "testing,  ai",
@@ -159,7 +151,15 @@
       "source": "dev",
       "tag": "vibecoding,  ai",
       "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac"
+    },
+    {
+      "title": "music monday",
+      "hot": "❤️ 64 💬 41",
+      "desc": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
+      "source": "dev",
+      "tag": "music,  necoz",
+      "url": "https://dev.to/necoz/music-monday-3ifp"
     }
   ],
-  "updatedAt": "2026-12-18T19:54:31.371Z"
+  "updatedAt": "2026-12-18T23:11:20.052Z"
 }
