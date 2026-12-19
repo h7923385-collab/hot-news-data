@@ -2,35 +2,11 @@
   "data": [
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 77 💬 32",
+      "hot": "❤️ 82 💬 37",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1"
-    },
-    {
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 31 💬 8",
-      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
-      "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
-    },
-    {
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 17 💬 5",
-      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "source": "dev",
-      "tag": "testing,  docker",
-      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
-    },
-    {
-      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
-      "hot": "❤️ 14 💬 0",
-      "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
-      "source": "dev",
-      "tag": "gemini,  gemma",
-      "url": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l"
     },
     {
       "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
@@ -41,12 +17,20 @@
       "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
     },
     {
-      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
-      "hot": "❤️ 15 💬 6",
-      "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "hot": "❤️ 21 💬 7",
+      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
       "source": "dev",
-      "tag": "googlecloud,  kafka",
-      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
+      "tag": "testing,  docker",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
+    },
+    {
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "hot": "❤️ 35 💬 10",
+      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "source": "dev",
+      "tag": "ai,  gemini",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
     },
     {
       "title": "Top 7 Featured DEV Posts of the Week",
@@ -58,15 +42,23 @@
     },
     {
       "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
-      "hot": "❤️ 6 💬 1",
+      "hot": "❤️ 7 💬 1",
       "desc": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, ",
       "source": "dev",
       "tag": "agents,  ai",
       "url": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf"
     },
     {
+      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
+      "hot": "❤️ 14 💬 0",
+      "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
+      "source": "dev",
+      "tag": "gemini,  gemma",
+      "url": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l"
+    },
+    {
       "title": "Benchmarking Gemini Decision 2 vs. Decision 1",
-      "hot": "❤️ 16 💬 2",
+      "hot": "❤️ 16 💬 6",
       "desc": "Speed, confidence calibration, and a surprise latency crossover from 1 to 1,000...",
       "source": "dev",
       "tag": "gemini,  googlecloud",
@@ -81,20 +73,20 @@
       "url": "https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg"
     },
     {
-      "title": "A multicloud control tower for AI agents: Backstage, AGNTCY and auto-discovery",
-      "hot": "❤️ 16 💬 1",
-      "desc": "AI agents appear in many places at once. We find them from the root of each cloud, publish them to a federated AGNTCY di",
-      "source": "dev",
-      "tag": "googlecloud,  azure",
-      "url": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn"
-    },
-    {
       "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
       "hot": "❤️ 27 💬 10",
       "desc": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
       "source": "dev",
       "tag": "ai,  gemini",
       "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e"
+    },
+    {
+      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+      "hot": "❤️ 16 💬 7",
+      "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
+      "source": "dev",
+      "tag": "googlecloud,  kafka",
+      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
     },
     {
       "title": "What Happens When 1,000 People Show Up?",
@@ -146,7 +138,7 @@
     },
     {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "hot": "❤️ 65 💬 42",
+      "hot": "❤️ 65 💬 43",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
       "source": "dev",
       "tag": "vibecoding,  ai",
@@ -159,7 +151,15 @@
       "source": "dev",
       "tag": "music,  necoz",
       "url": "https://dev.to/necoz/music-monday-3ifp"
+    },
+    {
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+      "hot": "❤️ 25 💬 15",
+      "desc": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-",
+      "source": "dev",
+      "tag": "adk,  gemini",
+      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
     }
   ],
-  "updatedAt": "2026-12-19T02:23:07.527Z"
+  "updatedAt": "2026-12-19T08:11:35.166Z"
 }

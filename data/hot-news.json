@@ -1,38 +1,14 @@
 {
-  "updatedAt": "2026-12-19T02:23:07.527Z",
+  "updatedAt": "2026-12-19T08:11:35.166Z",
   "source": "live",
   "dev": [
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 77 💬 32",
+      "hot": "❤️ 82 💬 37",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1"
-    },
-    {
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 31 💬 8",
-      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
-      "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
-    },
-    {
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 17 💬 5",
-      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "source": "dev",
-      "tag": "testing,  docker",
-      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
-    },
-    {
-      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
-      "hot": "❤️ 14 💬 0",
-      "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
-      "source": "dev",
-      "tag": "gemini,  gemma",
-      "url": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l"
     },
     {
       "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
@@ -43,12 +19,20 @@
       "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
     },
     {
-      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
-      "hot": "❤️ 15 💬 6",
-      "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "hot": "❤️ 21 💬 7",
+      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
       "source": "dev",
-      "tag": "googlecloud,  kafka",
-      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
+      "tag": "testing,  docker",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
+    },
+    {
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "hot": "❤️ 35 💬 10",
+      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "source": "dev",
+      "tag": "ai,  gemini",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
     },
     {
       "title": "Top 7 Featured DEV Posts of the Week",
@@ -60,15 +44,23 @@
     },
     {
       "title": "Agents CLI 2.0 alpha: CLI for coding agents, Command Center for humans",
-      "hot": "❤️ 6 💬 1",
+      "hot": "❤️ 7 💬 1",
       "desc": "Your coding agent drives Agents CLI in the terminal. Agent Command Center in 2.0 alpha shows you the same runs, traces, ",
       "source": "dev",
       "tag": "agents,  ai",
       "url": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf"
     },
     {
+      "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
+      "hot": "❤️ 14 💬 0",
+      "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
+      "source": "dev",
+      "tag": "gemini,  gemma",
+      "url": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l"
+    },
+    {
       "title": "Benchmarking Gemini Decision 2 vs. Decision 1",
-      "hot": "❤️ 16 💬 2",
+      "hot": "❤️ 16 💬 6",
       "desc": "Speed, confidence calibration, and a surprise latency crossover from 1 to 1,000...",
       "source": "dev",
       "tag": "gemini,  googlecloud",
@@ -83,20 +75,20 @@
       "url": "https://dev.to/googleai/how-to-generate-a-parallax-game-with-gemini-nano-banana-and-antigravity-5djg"
     },
     {
-      "title": "A multicloud control tower for AI agents: Backstage, AGNTCY and auto-discovery",
-      "hot": "❤️ 16 💬 1",
-      "desc": "AI agents appear in many places at once. We find them from the root of each cloud, publish them to a federated AGNTCY di",
-      "source": "dev",
-      "tag": "googlecloud,  azure",
-      "url": "https://dev.to/gde/a-multicloud-control-tower-for-ai-agents-backstage-agntcy-and-auto-discovery-12dn"
-    },
-    {
       "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
       "hot": "❤️ 27 💬 10",
       "desc": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
       "source": "dev",
       "tag": "ai,  gemini",
       "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e"
+    },
+    {
+      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+      "hot": "❤️ 16 💬 7",
+      "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
+      "source": "dev",
+      "tag": "googlecloud,  kafka",
+      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
     },
     {
       "title": "What Happens When 1,000 People Show Up?",
@@ -148,7 +140,7 @@
     },
     {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "hot": "❤️ 65 💬 42",
+      "hot": "❤️ 65 💬 43",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
       "source": "dev",
       "tag": "vibecoding,  ai",
@@ -161,9 +153,57 @@
       "source": "dev",
       "tag": "music,  necoz",
       "url": "https://dev.to/necoz/music-monday-3ifp"
+    },
+    {
+      "title": "Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval",
+      "hot": "❤️ 25 💬 15",
+      "desc": "Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-",
+      "source": "dev",
+      "tag": "adk,  gemini",
+      "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
     }
   ],
   "space": [
+    {
+      "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+      "hot": "12/19",
+      "desc": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…\nThe post Starship Flight 16 moves to Pad 2 as Booster 24 comp",
+      "source": "space",
+      "tag": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+    },
+    {
+      "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
+      "hot": "12/19",
+      "desc": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 mil",
+      "source": "space",
+      "tag": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/"
+    },
+    {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "hot": "12/19",
+      "desc": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Pictur",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+    },
+    {
+      "title": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
+      "hot": "12/19",
+      "desc": "This evening the Senate passed the NASA Authorization Act of 2026, sending it to the President for approval. The bill endorses NASA’s plan to return a",
+      "source": "space",
+      "tag": "SpacePolicyOnline.com",
+      "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
+    },
+    {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "hot": "12/19",
+      "desc": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challeng",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+    },
     {
       "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
       "hot": "12/18",
@@ -243,63 +283,31 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
-    },
-    {
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "hot": "12/18",
-      "desc": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a win",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
-    },
-    {
-      "title": "LEAP: Legged Exploration Across the Plume",
-      "hot": "12/18",
-      "desc": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/"
-    },
-    {
-      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
-      "hot": "12/18",
-      "desc": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiol",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/"
-    },
-    {
-      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-      "hot": "12/18",
-      "desc": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by includi",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/"
-    },
-    {
-      "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-      "hot": "12/18",
-      "desc": "John MatherNASA Goddard Space Flight Center  The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory fo",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/"
     }
   ],
   "tech": [
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
       "hot": "3.0m",
-      "desc": "modulovalue.com",
+      "desc": "opendingo.com",
       "source": "tech",
-      "tag": "⬆️ 266 points",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+      "tag": "⬆️ 174 points",
+      "url": "https://opendingo.com/research/2026-11-popular-websites"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "hot": "3.0m",
+      "desc": "anthropic.com",
+      "source": "tech",
+      "tag": "⬆️ 471 points",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     },
     {
       "title": "Anna's Archive Torrent Swarm Triage",
       "hot": "3.0m",
       "desc": "project-elyx.github.io",
       "source": "tech",
-      "tag": "⬆️ 901 points",
+      "tag": "⬆️ 1073 points",
       "url": "https://project-elyx.github.io/ATor/"
     },
     {
@@ -307,150 +315,142 @@
       "hot": "3.0m",
       "desc": "dev.meta.ai",
       "source": "tech",
-      "tag": "⬆️ 322 points",
+      "tag": "⬆️ 497 points",
       "url": "https://dev.meta.ai/models/muse-glimmer"
-    },
-    {
-      "title": "Muse Video 2",
-      "hot": "3.0m",
-      "desc": "dev.meta.ai",
-      "source": "tech",
-      "tag": "⬆️ 34 points",
-      "url": "https://dev.meta.ai/models/muse-video"
     },
     {
       "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "hot": "2.9m",
       "desc": "weirdware.io",
       "source": "tech",
-      "tag": "⬆️ 33 points",
+      "tag": "⬆️ 193 points",
       "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+    },
+    {
+      "title": "Ask HN: How can one help improve open models?",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 189 points",
+      "url": "https://news.ycombinator.com/item?id=50960937"
     },
     {
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "hot": "2.9m",
       "desc": "knoxcall.com",
       "source": "tech",
-      "tag": "⬆️ 185 points",
+      "tag": "⬆️ 254 points",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
     },
     {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "title": "Making Firecracker Deterministic",
       "hot": "2.9m",
-      "desc": "github.com",
+      "desc": "trigger.dev",
       "source": "tech",
-      "tag": "⬆️ 213 points",
-      "url": "https://github.com/V3sr/chonk.cpp"
+      "tag": "⬆️ 9 points",
+      "url": "https://trigger.dev/blog/deterministic-firecracker-vms"
     },
     {
       "title": "New versions of CockroachDB are going to be closed source",
       "hot": "2.9m",
       "desc": "cockroachlabs.com",
       "source": "tech",
-      "tag": "⬆️ 228 points",
+      "tag": "⬆️ 332 points",
       "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
     },
     {
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "hot": "2.9m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 210 points",
-      "url": "https://github.com/emberian/swarmholler"
+      "tag": "⬆️ 289 points",
+      "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "hot": "2.9m",
+      "desc": "about.gitlab.com",
+      "source": "tech",
+      "tag": "⬆️ 47 points",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "hot": "2.8m",
+      "desc": "modulovalue.com",
+      "source": "tech",
+      "tag": "⬆️ 445 points",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
+    {
+      "title": "1970s Houseplants",
+      "hot": "2.8m",
+      "desc": "goretro.com",
+      "source": "tech",
+      "tag": "⬆️ 64 points",
+      "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html"
     },
     {
       "title": "Bongo Cat",
-      "hot": "2.9m",
+      "hot": "2.8m",
       "desc": "bongo.cat",
       "source": "tech",
-      "tag": "⬆️ 159 points",
+      "tag": "⬆️ 260 points",
       "url": "https://bongo.cat/"
     },
     {
-      "title": "Expanding our safeguards on AI research",
-      "hot": "2.9m",
-      "desc": "anthropic.com",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "hot": "2.8m",
+      "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 19 points",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      "tag": "⬆️ 284 points",
+      "url": "https://github.com/emberian/swarmholler"
     },
     {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "title": "The Microverdi Is Europe's Tiny (and Cheap) Answer to the Slate Truck",
       "hot": "2.8m",
-      "desc": "openai.com",
+      "desc": "insideevs.com",
       "source": "tech",
-      "tag": "⬆️ 405 points",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      "tag": "⬆️ 17 points",
+      "url": "https://insideevs.com/news/818868/microverdi-microlino-suv-official-specs-price/"
     },
     {
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "title": "Discord: Enabling Project Phoenix",
       "hot": "2.8m",
-      "desc": "portwatch-vi.xyz",
+      "desc": "ashwinnaren.com",
       "source": "tech",
-      "tag": "⬆️ 245 points",
-      "url": "https://portwatch-vi.xyz/"
+      "tag": "⬆️ 9 points",
+      "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/"
     },
     {
       "title": "Ultrasonic Investigations in Shopping Centres (2024)",
-      "hot": "2.8m",
+      "hot": "2.7m",
       "desc": "windytan.com",
       "source": "tech",
-      "tag": "⬆️ 14 points",
+      "tag": "⬆️ 64 points",
       "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html"
     },
     {
-      "title": "Gemini Helium",
-      "hot": "2.8m",
-      "desc": "blog.google",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "hot": "2.7m",
+      "desc": "openai.com",
       "source": "tech",
-      "tag": "⬆️ 624 points",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-    },
-    {
-      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
-      "hot": "2.8m",
-      "desc": "arxiv.org",
-      "source": "tech",
-      "tag": "⬆️ 39 points",
-      "url": "https://arxiv.org/abs/2612.28930"
+      "tag": "⬆️ 435 points",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     },
     {
       "title": "Anthropic's Rattle Language",
-      "hot": "2.8m",
+      "hot": "2.7m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 584 points",
+      "tag": "⬆️ 642 points",
       "url": "https://github.com/anthropics/rattle"
-    },
-    {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "hot": "2.7m",
-      "desc": "developers.googleblog.com",
-      "source": "tech",
-      "tag": "⬆️ 178 points",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
-    },
-    {
-      "title": "Solution for Noita's eye messages puzzle",
-      "hot": "2.7m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 33 points",
-      "url": "https://github.com/Amon0x/noita-eyes"
-    },
-    {
-      "title": "Immich v4.0",
-      "hot": "2.7m",
-      "desc": "immich.app",
-      "source": "tech",
-      "tag": "⬆️ 172 points",
-      "url": "https://immich.app/blog/v4.0.0-release"
     }
   ],
   "github": [
     {
       "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 30.8k",
+      "hot": "⭐ 31.7k",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "source": "github",
       "tag": "Python",
@@ -458,7 +458,7 @@
     },
     {
       "title": "anthropics/rattle: ",
-      "hot": "⭐ 9.6k",
+      "hot": "⭐ 13.2k",
       "desc": "anthropics/rattle",
       "source": "github",
       "tag": "Rust",
@@ -466,7 +466,7 @@
     },
     {
       "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
-      "hot": "⭐ 5.7k",
+      "hot": "⭐ 5.9k",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
       "source": "github",
       "tag": "JavaScript",
@@ -474,7 +474,7 @@
     },
     {
       "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Lin",
-      "hot": "⭐ 3.4k",
+      "hot": "⭐ 3.6k",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio M",
       "source": "github",
       "tag": "Rust",
@@ -482,11 +482,19 @@
     },
     {
       "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
-      "hot": "⭐ 2.6k",
+      "hot": "⭐ 3.2k",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
       "source": "github",
       "tag": "C",
       "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
+      "hot": "⭐ 2.9k",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/azakhary/humanoit"
     },
     {
       "title": "anomalyco/blood: A safe systems programming language with zero unsafe, typed eff",
@@ -495,14 +503,6 @@
       "source": "github",
       "tag": "GitHub",
       "url": "https://github.com/anomalyco/blood"
-    },
-    {
-      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 2.3k",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/azakhary/humanoit"
     },
     {
       "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
@@ -546,11 +546,19 @@
     },
     {
       "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
-      "hot": "⭐ 1.0k",
+      "hot": "⭐ 1.1k",
       "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
       "source": "github",
       "tag": "PowerShell",
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "title": "IA-pour-adultes/ai-best-video-tool: Create hot AI photos and videos without all ",
+      "hot": "⭐ 998",
+      "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and ",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool"
     },
     {
       "title": "11charts/11charts-app: Free order flow terminal for crypto. Footprints, delta cl",
@@ -559,14 +567,6 @@
       "source": "github",
       "tag": "GitHub",
       "url": "https://github.com/11charts/11charts-app"
-    },
-    {
-      "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
-      "hot": "⭐ 959",
-      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionde",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
     }
   ]
 }
