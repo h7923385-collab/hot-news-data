@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T23:11:20.052Z",
+  "updatedAt": "2026-12-19T02:23:07.527Z",
   "source": "live",
   "dev": [
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 76 💬 31",
+      "hot": "❤️ 77 💬 32",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -20,27 +20,27 @@
     },
     {
       "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 17 💬 4",
+      "hot": "❤️ 17 💬 5",
       "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
       "source": "dev",
       "tag": "testing,  docker",
       "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     },
     {
-      "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
-      "hot": "❤️ 9 💬 0",
-      "desc": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scor",
-      "source": "dev",
-      "tag": "gemma,  adk",
-      "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
-    },
-    {
       "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
-      "hot": "❤️ 11 💬 0",
+      "hot": "❤️ 14 💬 0",
       "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
       "source": "dev",
       "tag": "gemini,  gemma",
       "url": "https://dev.to/gde/gemini-4-helium-against-neon-hydrogen-carbon-argon-flash-and-gemma-same-scores-smallest-bill-2o8l"
+    },
+    {
+      "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
+      "hot": "❤️ 12 💬 0",
+      "desc": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scor",
+      "source": "dev",
+      "tag": "gemma,  adk",
+      "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
     },
     {
       "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 97 💬 17",
+      "hot": "❤️ 99 💬 17",
       "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
       "source": "dev",
       "tag": "top7,  discuss",
@@ -68,7 +68,7 @@
     },
     {
       "title": "Benchmarking Gemini Decision 2 vs. Decision 1",
-      "hot": "❤️ 15 💬 2",
+      "hot": "❤️ 16 💬 2",
       "desc": "Speed, confidence calibration, and a surprise latency crossover from 1 to 1,000...",
       "source": "dev",
       "tag": "gemini,  googlecloud",
@@ -164,6 +164,14 @@
     }
   ],
   "space": [
+    {
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "hot": "12/18",
+      "desc": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Part",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+    },
     {
       "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
       "hot": "12/18",
@@ -275,182 +283,174 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/"
-    },
-    {
-      "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
-      "hot": "12/18",
-      "desc": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for construc",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/"
     }
   ],
   "tech": [
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "hot": "3.0m",
+      "desc": "modulovalue.com",
+      "source": "tech",
+      "tag": "⬆️ 266 points",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
     {
       "title": "Anna's Archive Torrent Swarm Triage",
       "hot": "3.0m",
       "desc": "project-elyx.github.io",
       "source": "tech",
-      "tag": "⬆️ 757 points",
+      "tag": "⬆️ 901 points",
       "url": "https://project-elyx.github.io/ATor/"
     },
     {
-      "title": "Muse Glimmer 30B",
+      "title": "Muse Glimmer 1.5",
       "hot": "3.0m",
       "desc": "dev.meta.ai",
       "source": "tech",
-      "tag": "⬆️ 154 points",
+      "tag": "⬆️ 322 points",
       "url": "https://dev.meta.ai/models/muse-glimmer"
     },
     {
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "title": "Muse Video 2",
       "hot": "3.0m",
-      "desc": "knoxcall.com",
+      "desc": "dev.meta.ai",
       "source": "tech",
-      "tag": "⬆️ 112 points",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+      "tag": "⬆️ 34 points",
+      "url": "https://dev.meta.ai/models/muse-video"
     },
     {
-      "title": "New versions of CockroachDB are going to be closed source",
-      "hot": "3.0m",
-      "desc": "cockroachlabs.com",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "hot": "2.9m",
+      "desc": "weirdware.io",
       "source": "tech",
-      "tag": "⬆️ 128 points",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
+      "tag": "⬆️ 33 points",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+    },
+    {
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "hot": "2.9m",
+      "desc": "knoxcall.com",
+      "source": "tech",
+      "tag": "⬆️ 185 points",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
     },
     {
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "hot": "2.9m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 148 points",
+      "tag": "⬆️ 213 points",
       "url": "https://github.com/V3sr/chonk.cpp"
     },
     {
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "title": "New versions of CockroachDB are going to be closed source",
       "hot": "2.9m",
-      "desc": "portwatch-vi.xyz",
+      "desc": "cockroachlabs.com",
       "source": "tech",
-      "tag": "⬆️ 75 points",
-      "url": "https://portwatch-vi.xyz/"
+      "tag": "⬆️ 228 points",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
     },
     {
       "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
       "hot": "2.9m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 172 points",
+      "tag": "⬆️ 210 points",
       "url": "https://github.com/emberian/swarmholler"
     },
     {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "title": "Bongo Cat",
       "hot": "2.9m",
+      "desc": "bongo.cat",
+      "source": "tech",
+      "tag": "⬆️ 159 points",
+      "url": "https://bongo.cat/"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "hot": "2.9m",
+      "desc": "anthropic.com",
+      "source": "tech",
+      "tag": "⬆️ 19 points",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "hot": "2.8m",
       "desc": "openai.com",
       "source": "tech",
-      "tag": "⬆️ 369 points",
+      "tag": "⬆️ 405 points",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     },
     {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "hot": "2.8m",
+      "desc": "portwatch-vi.xyz",
+      "source": "tech",
+      "tag": "⬆️ 245 points",
+      "url": "https://portwatch-vi.xyz/"
+    },
+    {
+      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+      "hot": "2.8m",
+      "desc": "windytan.com",
+      "source": "tech",
+      "tag": "⬆️ 14 points",
+      "url": "https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html"
+    },
+    {
       "title": "Gemini Helium",
-      "hot": "2.9m",
+      "hot": "2.8m",
       "desc": "blog.google",
       "source": "tech",
-      "tag": "⬆️ 551 points",
+      "tag": "⬆️ 624 points",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     {
-      "title": "Immich v4.0",
-      "hot": "2.9m",
-      "desc": "immich.app",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "hot": "2.8m",
+      "desc": "arxiv.org",
       "source": "tech",
-      "tag": "⬆️ 60 points",
-      "url": "https://immich.app/blog/v4.0.0-release"
-    },
-    {
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "hot": "2.9m",
-      "desc": "developers.googleblog.com",
-      "source": "tech",
-      "tag": "⬆️ 151 points",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+      "tag": "⬆️ 39 points",
+      "url": "https://arxiv.org/abs/2612.28930"
     },
     {
       "title": "Anthropic's Rattle Language",
       "hot": "2.8m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 507 points",
+      "tag": "⬆️ 584 points",
       "url": "https://github.com/anthropics/rattle"
     },
     {
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "hot": "2.8m",
-      "desc": "therecord.media",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "hot": "2.7m",
+      "desc": "developers.googleblog.com",
       "source": "tech",
-      "tag": "⬆️ 297 points",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+      "tag": "⬆️ 178 points",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
     },
     {
-      "title": "The Future of Libjpeg-Turbo",
-      "hot": "2.8m",
+      "title": "Solution for Noita's eye messages puzzle",
+      "hot": "2.7m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 230 points",
-      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
+      "tag": "⬆️ 33 points",
+      "url": "https://github.com/Amon0x/noita-eyes"
     },
     {
-      "title": "Muse Glimmer 1.5",
-      "hot": "2.8m",
-      "desc": "research.meta.ai",
-      "source": "tech",
-      "tag": "⬆️ 32 points",
-      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
-    },
-    {
-      "title": "Bongo Cat",
-      "hot": "2.8m",
-      "desc": "bongo.cat",
-      "source": "tech",
-      "tag": "⬆️ 49 points",
-      "url": "https://bongo.cat/"
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "hot": "2.8m",
-      "desc": "hamel.dev",
-      "source": "tech",
-      "tag": "⬆️ 450 points",
-      "url": "https://hamel.dev/blog/posts/benchmarks/"
-    },
-    {
-      "title": "I Love APL and Tacit Programming [video]",
+      "title": "Immich v4.0",
       "hot": "2.7m",
-      "desc": "youtube.com",
+      "desc": "immich.app",
       "source": "tech",
-      "tag": "⬆️ 29 points",
-      "url": "https://www.youtube.com/watch?v=qE5JRyqj7Ck"
-    },
-    {
-      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
-      "hot": "2.7m",
-      "desc": "rohan.padhye.org",
-      "source": "tech",
-      "tag": "⬆️ 70 points",
-      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html"
-    },
-    {
-      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
-      "hot": "2.7m",
-      "desc": "subjective.work",
-      "source": "tech",
-      "tag": "⬆️ 16 points",
-      "url": "https://subjective.work/blog/piskuit/en.html"
+      "tag": "⬆️ 172 points",
+      "url": "https://immich.app/blog/v4.0.0-release"
     }
   ],
   "github": [
     {
       "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 30.5k",
+      "hot": "⭐ 30.8k",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "source": "github",
       "tag": "Python",
@@ -458,7 +458,7 @@
     },
     {
       "title": "anthropics/rattle: ",
-      "hot": "⭐ 7.4k",
+      "hot": "⭐ 9.6k",
       "desc": "anthropics/rattle",
       "source": "github",
       "tag": "Rust",
@@ -473,20 +473,20 @@
       "url": "https://github.com/saadkamal/opensky"
     },
     {
-      "title": "ACE-Music/ACE-Music-V1-Flash: ACE Music V1 Flash: text to whole songs on your ow",
-      "hot": "⭐ 4.6k",
-      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder f",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
       "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Lin",
-      "hot": "⭐ 3.3k",
+      "hot": "⭐ 3.4k",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio M",
       "source": "github",
       "tag": "Rust",
       "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
+      "hot": "⭐ 2.6k",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/jonathanmuller/NoModem"
     },
     {
       "title": "anomalyco/blood: A safe systems programming language with zero unsafe, typed eff",
@@ -497,32 +497,8 @@
       "url": "https://github.com/anomalyco/blood"
     },
     {
-      "title": "lostfnm/hotd0g: ",
-      "hot": "⭐ 2.4k",
-      "desc": "lostfnm/hotd0g",
-      "source": "github",
-      "tag": "Objective-C",
-      "url": "https://github.com/lostfnm/hotd0g"
-    },
-    {
-      "title": "petergpt/cpp-3d-styles: Explore 630 animation styles and 15 longer films. Find a",
-      "hot": "⭐ 2.3k",
-      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "source": "github",
-      "tag": "C++",
-      "url": "https://github.com/petergpt/cpp-3d-styles"
-    },
-    {
-      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
-      "hot": "⭐ 2.2k",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/jonathanmuller/NoModem"
-    },
-    {
       "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 2.1k",
+      "hot": "⭐ 2.3k",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "source": "github",
       "tag": "JavaScript",
@@ -530,7 +506,7 @@
     },
     {
       "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "hot": "⭐ 2.0k",
+      "hot": "⭐ 2.1k",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "source": "github",
       "tag": "JavaScript",
@@ -553,20 +529,44 @@
       "url": "https://github.com/huami1314/Facet"
     },
     {
-      "title": "51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading fro",
-      "hot": "⭐ 1.2k",
-      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) a",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
-    },
-    {
       "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill fo",
       "hot": "⭐ 1.2k",
       "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir ",
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "title": "zhenbai123/GPT-code-video-skills: GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、Mini",
+      "hot": "⭐ 1.1k",
+      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    },
+    {
+      "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
+      "hot": "⭐ 1.0k",
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "source": "github",
+      "tag": "PowerShell",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "title": "11charts/11charts-app: Free order flow terminal for crypto. Footprints, delta cl",
+      "hot": "⭐ 993",
+      "desc": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/11charts/11charts-app"
+    },
+    {
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
+      "hot": "⭐ 959",
+      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionde",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
     }
   ]
 }
