@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T10:57:21.830Z",
+  "updatedAt": "2026-12-20T15:54:41.167Z",
   "source": "live",
   "dev": [
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 90 💬 50",
+      "hot": "❤️ 91 💬 52",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -52,19 +52,11 @@
     },
     {
       "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
-      "hot": "❤️ 16 💬 1",
+      "hot": "❤️ 17 💬 1",
       "desc": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scor",
       "source": "dev",
       "tag": "gemma,  adk",
       "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
-    },
-    {
-      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-      "hot": "❤️ 32 💬 4",
-      "desc": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 ",
-      "source": "dev",
-      "tag": "gemini,  adk",
-      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
     },
     {
       "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
@@ -92,7 +84,7 @@
     },
     {
       "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
-      "hot": "❤️ 20 💬 2",
+      "hot": "❤️ 21 💬 2",
       "desc": "Gemini 4 Helium through the Gemini API on GSM8K, BFCL and all 30 AIME 2025 problems, beside the seven Gemini and Gemma m",
       "source": "dev",
       "tag": "gemini,  gemma",
@@ -107,20 +99,20 @@
       "url": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf"
     },
     {
+      "title": "No Flights Found, or Did One Search Source Never Answer?",
+      "hot": "❤️ 31 💬 37",
+      "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
+      "source": "dev",
+      "tag": "testing,  ai",
+      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2"
+    },
+    {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
       "hot": "❤️ 65 💬 44",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
       "source": "dev",
       "tag": "vibecoding,  ai",
       "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac"
-    },
-    {
-      "title": "No Flights Found, or Did One Search Source Never Answer?",
-      "hot": "❤️ 31 💬 36",
-      "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
-      "source": "dev",
-      "tag": "testing,  ai",
-      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2"
     },
     {
       "title": "music monday",
@@ -147,6 +139,14 @@
       "url": "https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid"
     },
     {
+      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+      "hot": "❤️ 32 💬 4",
+      "desc": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 ",
+      "source": "dev",
+      "tag": "gemini,  adk",
+      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
+    },
+    {
       "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
       "hot": "❤️ 16 💬 9",
       "desc": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
@@ -165,167 +165,175 @@
   ],
   "tech": [
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
+      "title": "Block Anthropic traffic from your websites",
       "hot": "3.0m",
-      "desc": "colinhacks.com",
+      "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 161 points",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers"
-    },
-    {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "hot": "3.0m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 77 points",
-      "url": "https://news.ycombinator.com/item?id=50929628"
+      "tag": "⬆️ 684 points",
+      "url": "https://github.com/LEXUGE/robotic"
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
       "hot": "3.0m",
       "desc": "news.ycombinator.com",
       "source": "tech",
-      "tag": "⬆️ 15 points",
+      "tag": "⬆️ 202 points",
       "url": "https://news.ycombinator.com/item?id=50975131"
     },
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "title": "TypeScript's new Content Mapper API is a big deal",
       "hot": "3.0m",
-      "desc": "compute.cheap",
+      "desc": "colinhacks.com",
       "source": "tech",
-      "tag": "⬆️ 423 points",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+      "tag": "⬆️ 347 points",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "hot": "2.9m",
-      "desc": "news.ycombinator.com",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "hot": "3.0m",
+      "desc": "windigoproductions.itch.io",
       "source": "tech",
-      "tag": "⬆️ 1497 points",
-      "url": "https://news.ycombinator.com/item?id=50968353"
+      "tag": "⬆️ 72 points",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
     },
     {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "hot": "2.9m",
-      "desc": "github.com",
+      "desc": "youtube.com",
       "source": "tech",
-      "tag": "⬆️ 31 points",
-      "url": "https://github.com/jordanful/supergif"
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "hot": "2.9m",
-      "desc": "alphaxiv.org",
-      "source": "tech",
-      "tag": "⬆️ 269 points",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+      "tag": "⬆️ 42 points",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
     },
     {
       "title": "We Still Need to Memorise",
       "hot": "2.9m",
       "desc": "dcaulfield.com",
       "source": "tech",
-      "tag": "⬆️ 10 points",
+      "tag": "⬆️ 154 points",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt"
     },
     {
-      "title": "Don't pay Claude API rates",
+      "title": "40C3 – Schedule Calendar",
       "hot": "2.9m",
-      "desc": "lukasschwab.me",
+      "desc": "fahrplan.events.ccc.de",
       "source": "tech",
-      "tag": "⬆️ 792 points",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      "tag": "⬆️ 100 points",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
     },
     {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
       "hot": "2.9m",
-      "desc": "theguardian.com",
+      "desc": "mightycamera.com",
       "source": "tech",
-      "tag": "⬆️ 350 points",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
+      "tag": "⬆️ 96 points",
+      "url": "https://mightycamera.com/pro"
     },
     {
-      "title": "What code looks like when you're blind",
+      "title": "Great Stalacpipe Organ",
       "hot": "2.9m",
-      "desc": "quin.fyi",
+      "desc": "en.wikipedia.org",
       "source": "tech",
-      "tag": "⬆️ 378 points",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html"
+      "tag": "⬆️ 54 points",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ"
     },
     {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "hot": "2.9m",
+      "desc": "lemmy.ml",
+      "source": "tech",
+      "tag": "⬆️ 314 points",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 119 points",
+      "url": "https://news.ycombinator.com/item?id=50929628"
+    },
+    {
+      "title": "What RLHF and human in the loop mean",
+      "hot": "2.8m",
+      "desc": "skillfrog.io",
+      "source": "tech",
+      "tag": "⬆️ 16 points",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "hot": "2.8m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 1667 points",
+      "url": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "hot": "2.8m",
+      "desc": "science.org",
+      "source": "tech",
+      "tag": "⬆️ 6 points",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours"
+    },
+    {
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "hot": "2.8m",
+      "desc": "nytimes.com",
+      "source": "tech",
+      "tag": "⬆️ 16 points",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html"
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "hot": "2.8m",
+      "desc": "apnews.com",
+      "source": "tech",
+      "tag": "⬆️ 196 points",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+    },
+    {
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
       "hot": "2.8m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 95 points",
-      "url": "https://github.com/gianklug/esp-dect"
+      "tag": "⬆️ 108 points",
+      "url": "https://github.com/jordanful/supergif"
     },
     {
-      "title": "City Wikis could make the internet kinda fun again",
-      "hot": "2.8m",
-      "desc": "weirdgloop.org",
-      "source": "tech",
-      "tag": "⬆️ 287 points",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
-    },
-    {
-      "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "hot": "2.8m",
-      "desc": "chipsandcheese.com",
-      "source": "tech",
-      "tag": "⬆️ 68 points",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "hot": "2.8m",
-      "desc": "twitter.com",
-      "source": "tech",
-      "tag": "⬆️ 2476 points",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497"
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "hot": "2.8m",
-      "desc": "theregister.com",
-      "source": "tech",
-      "tag": "⬆️ 380 points",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
-    },
-    {
-      "title": "Replicas halved p99 for my vector search; shards didn't",
-      "hot": "2.8m",
-      "desc": "philipychen.com",
-      "source": "tech",
-      "tag": "⬆️ 22 points",
-      "url": "https://philipychen.com/writing/replicate-vs-shard/"
-    },
-    {
-      "title": "Notes from atop the A.I. summit",
-      "hot": "2.7m",
-      "desc": "idlewords.com",
-      "source": "tech",
-      "tag": "⬆️ 284 points",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
-    },
-    {
-      "title": "FLAME: Modified LAME MP3 encoder",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
       "hot": "2.7m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 197 points",
-      "url": "https://github.com/marcoarment/flame"
+      "tag": "⬆️ 21 points",
+      "url": "https://github.com/hitxueliang/cancel-without-pain"
     },
     {
-      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "title": "Announcing: Login with Bridgy",
       "hot": "2.7m",
-      "desc": "youtube.com",
+      "desc": "blog.anew.social",
       "source": "tech",
-      "tag": "⬆️ 42 points",
-      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw"
+      "tag": "⬆️ 10 points",
+      "url": "https://blog.anew.social/announcing-login-with-bridgy/"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "hot": "2.7m",
+      "desc": "alphaxiv.org",
+      "source": "tech",
+      "tag": "⬆️ 329 points",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
     }
   ],
   "space": [
+    {
+      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+      "hot": "12/20",
+      "desc": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is",
+      "source": "space",
+      "tag": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+    },
     {
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "hot": "12/20",
@@ -437,20 +445,12 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/"
-    },
-    {
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "hot": "12/18",
-      "desc": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to b",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
     }
   ],
   "github": [
     {
       "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 34.9k",
+      "hot": "⭐ 35.5k",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "source": "github",
       "tag": "Python",
@@ -458,15 +458,23 @@
     },
     {
       "title": "anthropics/rattle: ",
-      "hot": "⭐ 23.0k",
+      "hot": "⭐ 24.3k",
       "desc": "anthropics/rattle",
       "source": "github",
       "tag": "Rust",
       "url": "https://github.com/anthropics/rattle"
     },
     {
+      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
+      "hot": "⭐ 9.5k",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
       "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
-      "hot": "⭐ 6.5k",
+      "hot": "⭐ 7.0k",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
       "source": "github",
       "tag": "C",
@@ -474,23 +482,15 @@
     },
     {
       "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
-      "hot": "⭐ 6.4k",
+      "hot": "⭐ 6.5k",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
       "source": "github",
       "tag": "JavaScript",
       "url": "https://github.com/saadkamal/opensky"
     },
     {
-      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
-      "hot": "⭐ 6.4k",
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    {
       "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 4.8k",
+      "hot": "⭐ 5.1k",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "source": "github",
       "tag": "JavaScript",
@@ -498,7 +498,7 @@
     },
     {
       "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for ",
-      "hot": "⭐ 4.2k",
+      "hot": "⭐ 4.3k",
       "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdi",
       "source": "github",
       "tag": "Rust",
@@ -506,19 +506,27 @@
     },
     {
       "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "hot": "⭐ 2.3k",
+      "hot": "⭐ 2.4k",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "source": "github",
       "tag": "JavaScript",
       "url": "https://github.com/SirilLM/siri-llm"
     },
     {
-      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB fi",
-      "hot": "⭐ 1.9k",
-      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.1 MB fil",
+      "hot": "⭐ 2.1k",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "title": "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs of",
+      "hot": "⭐ 1.8k",
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/emberian/swarmholler"
     },
     {
       "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
@@ -529,12 +537,12 @@
       "url": "https://github.com/nexu-io/opentv"
     },
     {
-      "title": "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs of",
-      "hot": "⭐ 1.6k",
-      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender at",
+      "hot": "⭐ 1.5k",
+      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
       "source": "github",
       "tag": "Python",
-      "url": "https://github.com/emberian/swarmholler"
+      "url": "https://github.com/TiElixir/blender-anything"
     },
     {
       "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
@@ -553,20 +561,12 @@
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
     },
     {
-      "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill fo",
+      "title": "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to ",
       "hot": "⭐ 1.3k",
-      "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir ",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "source": "github",
       "tag": "Python",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
-    },
-    {
-      "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender at",
-      "hot": "⭐ 1.3k",
-      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/TiElixir/blender-anything"
+      "url": "https://github.com/khanhduytran0/3uFPSync"
     }
   ]
 }
