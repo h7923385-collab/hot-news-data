@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:39:29.004Z",
+  "updatedAt": "2026-12-20T22:54:37.942Z",
   "source": "live",
   "dev": [
     {
@@ -19,12 +19,12 @@
       "url": "https://dev.to/gde/benchmarking-gemini-decision-2-vs-decision-1-1eni"
     },
     {
-      "title": "What Happens When 1,000 People Show Up?",
-      "hot": "❤️ 32 💬 7",
-      "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "hot": "❤️ 43 💬 15",
+      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
       "source": "dev",
-      "tag": "codenewbie,  webperf",
-      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
+      "tag": "ai,  gemini",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
     },
     {
       "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
@@ -33,14 +33,6 @@
       "source": "dev",
       "tag": "googlecloud,  kafka",
       "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
-    },
-    {
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 42 💬 14",
-      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
-      "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
     },
     {
       "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
@@ -108,7 +100,7 @@
     },
     {
       "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 23 💬 10",
+      "hot": "❤️ 25 💬 18",
       "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
       "source": "dev",
       "tag": "testing,  docker",
@@ -147,6 +139,14 @@
       "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6"
     },
     {
+      "title": "What Happens When 1,000 People Show Up?",
+      "hot": "❤️ 32 💬 8",
+      "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
+      "source": "dev",
+      "tag": "codenewbie,  webperf",
+      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
+    },
+    {
       "title": "With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU",
       "hot": "❤️ 25 💬 10",
       "desc": "With thinking on, Gemma 4 E2B answered 348 of 500 AI2D diagram questions on an 8 GB RTX 3050, against 235 with it off an",
@@ -165,11 +165,19 @@
   ],
   "tech": [
     {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "hot": "3.0m",
+      "desc": "paul.koeck.dev",
+      "source": "tech",
+      "tag": "⬆️ 212 points",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
       "title": "3FS: High Performance Distributed Filesystem",
       "hot": "3.0m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 103 points",
+      "tag": "⬆️ 221 points",
       "url": "https://github.com/deepseek-ai/3fs"
     },
     {
@@ -177,31 +185,47 @@
       "hot": "3.0m",
       "desc": "sebastianraschka.com",
       "source": "tech",
-      "tag": "⬆️ 126 points",
+      "tag": "⬆️ 272 points",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-    },
-    {
-      "title": "A 17 year old macOS bug",
-      "hot": "3.0m",
-      "desc": "blog.yossarian.net",
-      "source": "tech",
-      "tag": "⬆️ 41 points",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
     },
     {
       "title": "Ask HN: What are your predictions for 2027?",
       "hot": "3.0m",
       "desc": "news.ycombinator.com",
       "source": "tech",
-      "tag": "⬆️ 112 points",
+      "tag": "⬆️ 290 points",
       "url": "https://news.ycombinator.com/item?id=50977627"
+    },
+    {
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "hot": "2.9m",
+      "desc": "core77.com",
+      "source": "tech",
+      "tag": "⬆️ 83 points",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "hot": "2.9m",
+      "desc": "blog.yossarian.net",
+      "source": "tech",
+      "tag": "⬆️ 109 points",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+    },
+    {
+      "title": "Iskierka – programming language for synthetic data generation",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 28 points",
+      "url": "https://github.com/wojfil/iskierka"
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
       "hot": "2.9m",
       "desc": "news.ycombinator.com",
       "source": "tech",
-      "tag": "⬆️ 345 points",
+      "tag": "⬆️ 382 points",
       "url": "https://news.ycombinator.com/item?id=50975131"
     },
     {
@@ -209,55 +233,55 @@
       "hot": "2.9m",
       "desc": "luxir.org",
       "source": "tech",
-      "tag": "⬆️ 23 points",
+      "tag": "⬆️ 81 points",
       "url": "https://luxir.org/"
     },
     {
-      "title": "Block Anthropic traffic from your websites",
+      "title": "What models do when humanity disappears",
       "hot": "2.9m",
-      "desc": "github.com",
+      "desc": "octopus-os.si",
       "source": "tech",
-      "tag": "⬆️ 1192 points",
-      "url": "https://github.com/LEXUGE/robotic"
+      "tag": "⬆️ 54 points",
+      "url": "https://octopus-os.si/experiments/silent-earth/"
+    },
+    {
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "hot": "2.9m",
+      "desc": "loderunner2099.techpique.com",
+      "source": "tech",
+      "tag": "⬆️ 48 points",
+      "url": "https://loderunner2099.techpique.com"
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "hot": "2.9m",
+      "hot": "2.8m",
       "desc": "colinhacks.com",
       "source": "tech",
-      "tag": "⬆️ 456 points",
+      "tag": "⬆️ 520 points",
       "url": "https://colinhacks.com/essays/typescript-content-mappers"
     },
     {
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "hot": "2.9m",
-      "desc": "uab.edu",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "hot": "2.8m",
+      "desc": "petapixel.com",
       "source": "tech",
-      "tag": "⬆️ 58 points",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
+      "tag": "⬆️ 7 points",
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/"
     },
     {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "hot": "2.9m",
-      "desc": "kumc.edu",
+      "title": "Block Anthropic traffic from your websites",
+      "hot": "2.8m",
+      "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 88 points",
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
-    },
-    {
-      "title": "The next version of Bluetooth will stream video",
-      "hot": "2.9m",
-      "desc": "makeuseof.com",
-      "source": "tech",
-      "tag": "⬆️ 43 points",
-      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/"
+      "tag": "⬆️ 1316 points",
+      "url": "https://github.com/LEXUGE/robotic"
     },
     {
       "title": "Rome: Rise and Fall – A new C64 strategy game",
       "hot": "2.8m",
       "desc": "windigoproductions.itch.io",
       "source": "tech",
-      "tag": "⬆️ 128 points",
+      "tag": "⬆️ 170 points",
       "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
     },
     {
@@ -265,186 +289,40 @@
       "hot": "2.8m",
       "desc": "dcaulfield.com",
       "source": "tech",
-      "tag": "⬆️ 241 points",
+      "tag": "⬆️ 286 points",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt"
-    },
-    {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "hot": "2.8m",
-      "desc": "youtube.com",
-      "source": "tech",
-      "tag": "⬆️ 92 points",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
-    },
-    {
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "hot": "2.8m",
-      "desc": "mightycamera.com",
-      "source": "tech",
-      "tag": "⬆️ 164 points",
-      "url": "https://mightycamera.com/pro"
-    },
-    {
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "hot": "2.8m",
-      "desc": "loderunner2099.techpique.com",
-      "source": "tech",
-      "tag": "⬆️ 12 points",
-      "url": "https://loderunner2099.techpique.com"
     },
     {
       "title": "40C3 – Schedule Calendar",
       "hot": "2.8m",
       "desc": "fahrplan.events.ccc.de",
       "source": "tech",
-      "tag": "⬆️ 156 points",
+      "tag": "⬆️ 200 points",
       "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
     },
     {
-      "title": "Valk Lang 0.11 Release",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
       "hot": "2.7m",
-      "desc": "valk-lang.dev",
+      "desc": "uab.edu",
       "source": "tech",
-      "tag": "⬆️ 5 points",
-      "url": "https://valk-lang.dev/blog/valk-0-11"
+      "tag": "⬆️ 73 points",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "hot": "2.7m",
-      "desc": "news.ycombinator.com",
+      "desc": "youtube.com",
       "source": "tech",
-      "tag": "⬆️ 1757 points",
-      "url": "https://news.ycombinator.com/item?id=50968353"
+      "tag": "⬆️ 111 points",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
     },
     {
-      "title": "Was It Picasso's Work? Is It Yours?",
+      "title": "An Unneccessary Number of Alphas",
       "hot": "2.7m",
-      "desc": "science.org",
+      "desc": "thejpster.org.uk",
       "source": "tech",
-      "tag": "⬆️ 41 points",
-      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours"
-    }
-  ],
-  "github": [
-    {
-      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 35.8k",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/walidboulanouar/freefall"
-    },
-    {
-      "title": "anthropics/rattle: ",
-      "hot": "⭐ 25.1k",
-      "desc": "anthropics/rattle",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/anthropics/rattle"
-    },
-    {
-      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
-      "hot": "⭐ 11.1k",
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    {
-      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
-      "hot": "⭐ 7.3k",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/jonathanmuller/NoModem"
-    },
-    {
-      "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
-      "hot": "⭐ 6.5k",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/saadkamal/opensky"
-    },
-    {
-      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 5.3k",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/azakhary/humanoit"
-    },
-    {
-      "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for ",
-      "hot": "⭐ 4.4k",
-      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdi",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/lymvista/DeskDive"
-    },
-    {
-      "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "hot": "⭐ 2.4k",
-      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/SirilLM/siri-llm"
-    },
-    {
-      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.1 MB fil",
-      "hot": "⭐ 2.3k",
-      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/Bndrwe/bob"
-    },
-    {
-      "title": "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs of",
-      "hot": "⭐ 1.9k",
-      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/emberian/swarmholler"
-    },
-    {
-      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
-      "hot": "⭐ 1.7k",
-      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/nexu-io/opentv"
-    },
-    {
-      "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender at",
-      "hot": "⭐ 1.5k",
-      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/TiElixir/blender-anything"
-    },
-    {
-      "title": "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to ",
-      "hot": "⭐ 1.5k",
-      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/khanhduytran0/3uFPSync"
-    },
-    {
-      "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
-      "hot": "⭐ 1.4k",
-      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionde",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
-    },
-    {
-      "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
-      "hot": "⭐ 1.4k",
-      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "source": "github",
-      "tag": "PowerShell",
-      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+      "tag": "⬆️ 11 points",
+      "url": "https://thejpster.org.uk/blog/blog-2026-12-16/"
     }
   ],
   "space": [
@@ -567,6 +445,128 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+    }
+  ],
+  "github": [
+    {
+      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
+      "hot": "⭐ 36.0k",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "title": "anthropics/rattle: ",
+      "hot": "⭐ 25.5k",
+      "desc": "anthropics/rattle",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
+      "hot": "⭐ 11.8k",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
+      "hot": "⭐ 7.5k",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
+      "hot": "⭐ 6.6k",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
+      "hot": "⭐ 5.4k",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for ",
+      "hot": "⭐ 4.5k",
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdi",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "hot": "⭐ 2.4k",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.1 MB fil",
+      "hot": "⭐ 2.3k",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "title": "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs of",
+      "hot": "⭐ 2.0k",
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/emberian/swarmholler"
+    },
+    {
+      "title": "ChipBeeRegister/Lossless-Scaling-2026: Lossless Scaling is a versatile applicati",
+      "hot": "⭐ 1.9k",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensu",
+      "source": "github",
+      "tag": "HTML",
+      "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026"
+    },
+    {
+      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
+      "hot": "⭐ 1.8k",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender at",
+      "hot": "⭐ 1.6k",
+      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/TiElixir/blender-anything"
+    },
+    {
+      "title": "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to ",
+      "hot": "⭐ 1.6k",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
+      "hot": "⭐ 1.4k",
+      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionde",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
     }
   ]
 }
