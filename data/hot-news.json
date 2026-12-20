@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T15:54:41.167Z",
+  "updatedAt": "2026-12-20T19:39:29.004Z",
   "source": "live",
   "dev": [
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 91 💬 52",
+      "hot": "❤️ 92 💬 53",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -17,14 +17,6 @@
       "source": "dev",
       "tag": "gemini,  googlecloud",
       "url": "https://dev.to/gde/benchmarking-gemini-decision-2-vs-decision-1-1eni"
-    },
-    {
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 23 💬 10",
-      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "source": "dev",
-      "tag": "testing,  docker",
-      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     },
     {
       "title": "What Happens When 1,000 People Show Up?",
@@ -99,14 +91,6 @@
       "url": "https://dev.to/googlecloud/agents-cli-20-alpha-cli-for-coding-agents-command-center-for-humans-1maf"
     },
     {
-      "title": "No Flights Found, or Did One Search Source Never Answer?",
-      "hot": "❤️ 31 💬 37",
-      "desc": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
-      "source": "dev",
-      "tag": "testing,  ai",
-      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2"
-    },
-    {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
       "hot": "❤️ 65 💬 44",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
@@ -121,6 +105,14 @@
       "source": "dev",
       "tag": "music,  necoz",
       "url": "https://dev.to/necoz/music-monday-3ifp"
+    },
+    {
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "hot": "❤️ 23 💬 10",
+      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
+      "source": "dev",
+      "tag": "testing,  docker",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     },
     {
       "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
@@ -161,171 +153,309 @@
       "source": "dev",
       "tag": "gemma,  llm",
       "url": "https://dev.to/gde/with-thinking-on-gemma-4-e2b-reads-diagrams-like-e4b-on-an-8-gb-gpu-52c0"
+    },
+    {
+      "title": "What was your win this week?",
+      "hot": "❤️ 135 💬 91",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
     }
   ],
   "tech": [
     {
-      "title": "Block Anthropic traffic from your websites",
+      "title": "3FS: High Performance Distributed Filesystem",
       "hot": "3.0m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 684 points",
-      "url": "https://github.com/LEXUGE/robotic"
+      "tag": "⬆️ 103 points",
+      "url": "https://github.com/deepseek-ai/3fs"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "hot": "3.0m",
+      "desc": "sebastianraschka.com",
+      "source": "tech",
+      "tag": "⬆️ 126 points",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "hot": "3.0m",
+      "desc": "blog.yossarian.net",
+      "source": "tech",
+      "tag": "⬆️ 41 points",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "hot": "3.0m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 112 points",
+      "url": "https://news.ycombinator.com/item?id=50977627"
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
-      "hot": "3.0m",
+      "hot": "2.9m",
       "desc": "news.ycombinator.com",
       "source": "tech",
-      "tag": "⬆️ 202 points",
+      "tag": "⬆️ 345 points",
       "url": "https://news.ycombinator.com/item?id=50975131"
     },
     {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "hot": "2.9m",
+      "desc": "luxir.org",
+      "source": "tech",
+      "tag": "⬆️ 23 points",
+      "url": "https://luxir.org/"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 1192 points",
+      "url": "https://github.com/LEXUGE/robotic"
+    },
+    {
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "hot": "3.0m",
+      "hot": "2.9m",
       "desc": "colinhacks.com",
       "source": "tech",
-      "tag": "⬆️ 347 points",
+      "tag": "⬆️ 456 points",
       "url": "https://colinhacks.com/essays/typescript-content-mappers"
     },
     {
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "hot": "2.9m",
+      "desc": "uab.edu",
+      "source": "tech",
+      "tag": "⬆️ 58 points",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf"
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "hot": "2.9m",
+      "desc": "kumc.edu",
+      "source": "tech",
+      "tag": "⬆️ 88 points",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+    },
+    {
+      "title": "The next version of Bluetooth will stream video",
+      "hot": "2.9m",
+      "desc": "makeuseof.com",
+      "source": "tech",
+      "tag": "⬆️ 43 points",
+      "url": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/"
+    },
+    {
       "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "hot": "3.0m",
+      "hot": "2.8m",
       "desc": "windigoproductions.itch.io",
       "source": "tech",
-      "tag": "⬆️ 72 points",
+      "tag": "⬆️ 128 points",
       "url": "https://windigoproductions.itch.io/rome-rise-and-fall"
     },
     {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "hot": "2.9m",
-      "desc": "youtube.com",
-      "source": "tech",
-      "tag": "⬆️ 42 points",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
-    },
-    {
       "title": "We Still Need to Memorise",
-      "hot": "2.9m",
+      "hot": "2.8m",
       "desc": "dcaulfield.com",
       "source": "tech",
-      "tag": "⬆️ 154 points",
+      "tag": "⬆️ 241 points",
       "url": "https://www.dcaulfield.com/memorisation-chatgpt"
     },
     {
-      "title": "40C3 – Schedule Calendar",
-      "hot": "2.9m",
-      "desc": "fahrplan.events.ccc.de",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "hot": "2.8m",
+      "desc": "youtube.com",
       "source": "tech",
-      "tag": "⬆️ 100 points",
-      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+      "tag": "⬆️ 92 points",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
     },
     {
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "hot": "2.9m",
+      "hot": "2.8m",
       "desc": "mightycamera.com",
       "source": "tech",
-      "tag": "⬆️ 96 points",
+      "tag": "⬆️ 164 points",
       "url": "https://mightycamera.com/pro"
     },
     {
-      "title": "Great Stalacpipe Organ",
-      "hot": "2.9m",
-      "desc": "en.wikipedia.org",
-      "source": "tech",
-      "tag": "⬆️ 54 points",
-      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ"
-    },
-    {
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "hot": "2.9m",
-      "desc": "lemmy.ml",
-      "source": "tech",
-      "tag": "⬆️ 314 points",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
-    },
-    {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "hot": "2.9m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 119 points",
-      "url": "https://news.ycombinator.com/item?id=50929628"
-    },
-    {
-      "title": "What RLHF and human in the loop mean",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
       "hot": "2.8m",
-      "desc": "skillfrog.io",
+      "desc": "loderunner2099.techpique.com",
       "source": "tech",
-      "tag": "⬆️ 16 points",
-      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean"
+      "tag": "⬆️ 12 points",
+      "url": "https://loderunner2099.techpique.com"
+    },
+    {
+      "title": "40C3 – Schedule Calendar",
+      "hot": "2.8m",
+      "desc": "fahrplan.events.ccc.de",
+      "source": "tech",
+      "tag": "⬆️ 156 points",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
+    },
+    {
+      "title": "Valk Lang 0.11 Release",
+      "hot": "2.7m",
+      "desc": "valk-lang.dev",
+      "source": "tech",
+      "tag": "⬆️ 5 points",
+      "url": "https://valk-lang.dev/blog/valk-0-11"
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "hot": "2.8m",
+      "hot": "2.7m",
       "desc": "news.ycombinator.com",
       "source": "tech",
-      "tag": "⬆️ 1667 points",
+      "tag": "⬆️ 1757 points",
       "url": "https://news.ycombinator.com/item?id=50968353"
     },
     {
       "title": "Was It Picasso's Work? Is It Yours?",
-      "hot": "2.8m",
+      "hot": "2.7m",
       "desc": "science.org",
       "source": "tech",
-      "tag": "⬆️ 6 points",
+      "tag": "⬆️ 41 points",
       "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours"
+    }
+  ],
+  "github": [
+    {
+      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
+      "hot": "⭐ 35.8k",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/walidboulanouar/freefall"
     },
     {
-      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-      "hot": "2.8m",
-      "desc": "nytimes.com",
-      "source": "tech",
-      "tag": "⬆️ 16 points",
-      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html"
+      "title": "anthropics/rattle: ",
+      "hot": "⭐ 25.1k",
+      "desc": "anthropics/rattle",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/anthropics/rattle"
     },
     {
-      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "hot": "2.8m",
-      "desc": "apnews.com",
-      "source": "tech",
-      "tag": "⬆️ 196 points",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
+      "hot": "⭐ 11.1k",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/the-shop/mitnc"
     },
     {
-      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-      "hot": "2.8m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 108 points",
-      "url": "https://github.com/jordanful/supergif"
+      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
+      "hot": "⭐ 7.3k",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/jonathanmuller/NoModem"
     },
     {
-      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-      "hot": "2.7m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 21 points",
-      "url": "https://github.com/hitxueliang/cancel-without-pain"
+      "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
+      "hot": "⭐ 6.5k",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/saadkamal/opensky"
     },
     {
-      "title": "Announcing: Login with Bridgy",
-      "hot": "2.7m",
-      "desc": "blog.anew.social",
-      "source": "tech",
-      "tag": "⬆️ 10 points",
-      "url": "https://blog.anew.social/announcing-login-with-bridgy/"
+      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
+      "hot": "⭐ 5.3k",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/azakhary/humanoit"
     },
     {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "hot": "2.7m",
-      "desc": "alphaxiv.org",
-      "source": "tech",
-      "tag": "⬆️ 329 points",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+      "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for ",
+      "hot": "⭐ 4.4k",
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdi",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "hot": "⭐ 2.4k",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.1 MB fil",
+      "hot": "⭐ 2.3k",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "title": "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs of",
+      "hot": "⭐ 1.9k",
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/emberian/swarmholler"
+    },
+    {
+      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
+      "hot": "⭐ 1.7k",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender at",
+      "hot": "⭐ 1.5k",
+      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/TiElixir/blender-anything"
+    },
+    {
+      "title": "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to ",
+      "hot": "⭐ 1.5k",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
+      "hot": "⭐ 1.4k",
+      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionde",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
+    },
+    {
+      "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
+      "hot": "⭐ 1.4k",
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "source": "github",
+      "tag": "PowerShell",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
     }
   ],
   "space": [
+    {
+      "title": "What’s Happening in Space Policy December 20-31, 2026",
+      "hot": "12/20",
+      "desc": "Here is SpacePolicyOnline.com’s list of space policy events for the rest of the year, December 20-31, 2026, and any insight we can offer about them. T",
+      "source": "space",
+      "tag": "SpacePolicyOnline.com",
+      "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-december-20-31-2026/"
+    },
     {
       "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
       "hot": "12/20",
@@ -437,136 +567,6 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
-    },
-    {
-      "title": "EIC: Earth Science Technology Office",
-      "hot": "12/18",
-      "desc": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understa",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/"
-    }
-  ],
-  "github": [
-    {
-      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 35.5k",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/walidboulanouar/freefall"
-    },
-    {
-      "title": "anthropics/rattle: ",
-      "hot": "⭐ 24.3k",
-      "desc": "anthropics/rattle",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/anthropics/rattle"
-    },
-    {
-      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
-      "hot": "⭐ 9.5k",
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    {
-      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
-      "hot": "⭐ 7.0k",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/jonathanmuller/NoModem"
-    },
-    {
-      "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
-      "hot": "⭐ 6.5k",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/saadkamal/opensky"
-    },
-    {
-      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 5.1k",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/azakhary/humanoit"
-    },
-    {
-      "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for ",
-      "hot": "⭐ 4.3k",
-      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdi",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/lymvista/DeskDive"
-    },
-    {
-      "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "hot": "⭐ 2.4k",
-      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/SirilLM/siri-llm"
-    },
-    {
-      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.1 MB fil",
-      "hot": "⭐ 2.1k",
-      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/Bndrwe/bob"
-    },
-    {
-      "title": "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs of",
-      "hot": "⭐ 1.8k",
-      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/emberian/swarmholler"
-    },
-    {
-      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
-      "hot": "⭐ 1.7k",
-      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/nexu-io/opentv"
-    },
-    {
-      "title": "TiElixir/blender-anything: Film a place on your phone, get it back in Blender at",
-      "hot": "⭐ 1.5k",
-      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/TiElixir/blender-anything"
-    },
-    {
-      "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
-      "hot": "⭐ 1.4k",
-      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionde",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
-    },
-    {
-      "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
-      "hot": "⭐ 1.4k",
-      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "source": "github",
-      "tag": "PowerShell",
-      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
-    },
-    {
-      "title": "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to ",
-      "hot": "⭐ 1.3k",
-      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/khanhduytran0/3uFPSync"
     }
   ]
 }
