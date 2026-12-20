@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:11:41.185Z",
+  "updatedAt": "2026-12-20T05:23:05.648Z",
   "source": "live",
   "dev": [
     {
@@ -9,22 +9,6 @@
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1"
-    },
-    {
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 39 💬 11",
-      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
-      "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
-    },
-    {
-      "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
-      "hot": "❤️ 14 💬 0",
-      "desc": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scor",
-      "source": "dev",
-      "tag": "gemma,  adk",
-      "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
     },
     {
       "title": "Gemini 4 Helium Against Neon, Hydrogen, Carbon, Argon, Flash and Gemma: Same Scores, Smallest Bill",
@@ -59,12 +43,28 @@
       "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
     },
     {
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "hot": "❤️ 39 💬 13",
+      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "source": "dev",
+      "tag": "ai,  gemini",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
+    },
+    {
       "title": "What Happens When 1,000 People Show Up?",
       "hot": "❤️ 32 💬 3",
       "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
       "source": "dev",
       "tag": "codenewbie,  webperf",
       "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
+    },
+    {
+      "title": "The ADK Hello World on a Cloud TPU VM, Next to Gemma 4",
+      "hot": "❤️ 15 💬 1",
+      "desc": "The ADK 2.x hello world agent runs on the host CPU of a Cloud TPU v5e-1 and calls Gemma 4 E2B on vLLM at 127.0.0.1. Scor",
+      "source": "dev",
+      "tag": "gemma,  adk",
+      "url": "https://dev.to/gde/the-adk-hello-world-on-a-cloud-tpu-vm-next-to-gemma-4-5b9b"
     },
     {
       "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
@@ -163,291 +163,15 @@
       "url": "https://dev.to/gde/with-thinking-on-gemma-4-e2b-reads-diagrams-like-e4b-on-an-8-gb-gpu-52c0"
     }
   ],
-  "tech": [
-    {
-      "title": "Don't Pay Claude API Rates",
-      "hot": "3.0m",
-      "desc": "lukasschwab.me",
-      "source": "tech",
-      "tag": "⬆️ 234 points",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "hot": "3.0m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 964 points",
-      "url": "https://news.ycombinator.com/item?id=50968353"
-    },
-    {
-      "title": "What code looks like when you're blind",
-      "hot": "3.0m",
-      "desc": "quin.fyi",
-      "source": "tech",
-      "tag": "⬆️ 159 points",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html"
-    },
-    {
-      "title": "City Wikis could make the internet kinda fun again",
-      "hot": "3.0m",
-      "desc": "weirdgloop.org",
-      "source": "tech",
-      "tag": "⬆️ 130 points",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
-    },
-    {
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "hot": "2.9m",
-      "desc": "theguardian.com",
-      "source": "tech",
-      "tag": "⬆️ 148 points",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
-    },
-    {
-      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "hot": "2.9m",
-      "desc": "en.ara.cat",
-      "source": "tech",
-      "tag": "⬆️ 56 points",
-      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
-    },
-    {
-      "title": "Notes from atop the A.I. summit",
-      "hot": "2.9m",
-      "desc": "idlewords.com",
-      "source": "tech",
-      "tag": "⬆️ 103 points",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
-    },
-    {
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 89 points",
-      "url": "https://github.com/marcoarment/flame"
-    },
-    {
-      "title": "Brilliant computer chip Diné weaving",
-      "hot": "2.9m",
-      "desc": "righto.com",
-      "source": "tech",
-      "tag": "⬆️ 123 points",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "hot": "2.9m",
-      "desc": "twitter.com",
-      "source": "tech",
-      "tag": "⬆️ 1879 points",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497"
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 1604 points",
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "hot": "2.8m",
-      "desc": "theregister.com",
-      "source": "tech",
-      "tag": "⬆️ 231 points",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
-    },
-    {
-      "title": "ADHD Simulator",
-      "hot": "2.8m",
-      "desc": "straitstimes.com",
-      "source": "tech",
-      "tag": "⬆️ 96 points",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
-    },
-    {
-      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-      "hot": "2.8m",
-      "desc": "resident.ngo",
-      "source": "tech",
-      "tag": "⬆️ 27 points",
-      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
-    },
-    {
-      "title": "SSHush – a policy-aware SSH agent",
-      "hot": "2.8m",
-      "desc": "sshu.sh",
-      "source": "tech",
-      "tag": "⬆️ 15 points",
-      "url": "https://sshu.sh/"
-    },
-    {
-      "title": "Precision Clock XL",
-      "hot": "2.8m",
-      "desc": "mitxela.com",
-      "source": "tech",
-      "tag": "⬆️ 40 points",
-      "url": "https://mitxela.com/projects/precision_clock_xl"
-    },
-    {
-      "title": "Digital Watercolors Postcards",
-      "hot": "2.8m",
-      "desc": "postcards.olup.me",
-      "source": "tech",
-      "tag": "⬆️ 50 points",
-      "url": "https://postcards.olup.me/windward-point"
-    },
-    {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "hot": "2.7m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 1060 points",
-      "url": "https://news.ycombinator.com/item?id=50962809"
-    },
-    {
-      "title": "The law of leaky abstractions (2002)",
-      "hot": "2.7m",
-      "desc": "joelonsoftware.com",
-      "source": "tech",
-      "tag": "⬆️ 77 points",
-      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
-    },
-    {
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "hot": "2.7m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 342 points",
-      "url": "https://news.ycombinator.com/item?id=50968901"
-    }
-  ],
-  "github": [
-    {
-      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 33.8k",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/walidboulanouar/freefall"
-    },
-    {
-      "title": "anthropics/rattle: ",
-      "hot": "⭐ 20.9k",
-      "desc": "anthropics/rattle",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/anthropics/rattle"
-    },
-    {
-      "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
-      "hot": "⭐ 6.2k",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/saadkamal/opensky"
-    },
-    {
-      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
-      "hot": "⭐ 5.4k",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/jonathanmuller/NoModem"
-    },
-    {
-      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 4.1k",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/azakhary/humanoit"
-    },
-    {
-      "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Lin",
-      "hot": "⭐ 4.0k",
-      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio M",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/lymvista/DeskDive"
-    },
-    {
-      "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "hot": "⭐ 2.2k",
-      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/SirilLM/siri-llm"
-    },
-    {
-      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
-      "hot": "⭐ 1.6k",
-      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/nexu-io/opentv"
-    },
-    {
-      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
-      "hot": "⭐ 1.6k",
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    {
-      "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
-      "hot": "⭐ 1.4k",
-      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionde",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
-    },
-    {
-      "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
-      "hot": "⭐ 1.3k",
-      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "source": "github",
-      "tag": "PowerShell",
-      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
-    },
-    {
-      "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill fo",
-      "hot": "⭐ 1.2k",
-      "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir ",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
-    },
-    {
-      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB fi",
-      "hot": "⭐ 1.2k",
-      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/Bndrwe/bob"
-    },
-    {
-      "title": "yushu-ing/MacOverseas: 【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检",
-      "hot": "⭐ 1.1k",
-      "desc": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日",
-      "source": "github",
-      "tag": "Swift",
-      "url": "https://github.com/yushu-ing/MacOverseas"
-    },
-    {
-      "title": "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs of",
-      "hot": "⭐ 1.1k",
-      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/emberian/swarmholler"
-    }
-  ],
   "space": [
+    {
+      "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+      "hot": "12/20",
+      "desc": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch…\nThe post Starship Flight 16 set for launch with double catch atte",
+      "source": "space",
+      "tag": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+    },
     {
       "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
       "hot": "12/19",
@@ -559,14 +283,290 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "hot": "3.0m",
+      "desc": "compute.cheap",
+      "source": "tech",
+      "tag": "⬆️ 134 points",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash"
     },
     {
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "hot": "12/18",
-      "desc": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradi",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "hot": "3.0m",
+      "desc": "alphaxiv.org",
+      "source": "tech",
+      "tag": "⬆️ 164 points",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "hot": "3.0m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 1269 points",
+      "url": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "hot": "3.0m",
+      "desc": "chipsandcheese.com",
+      "source": "tech",
+      "tag": "⬆️ 21 points",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "hot": "2.9m",
+      "desc": "lukasschwab.me",
+      "source": "tech",
+      "tag": "⬆️ 597 points",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "hot": "2.9m",
+      "desc": "quin.fyi",
+      "source": "tech",
+      "tag": "⬆️ 283 points",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html"
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "hot": "2.9m",
+      "desc": "weirdgloop.org",
+      "source": "tech",
+      "tag": "⬆️ 228 points",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again"
+    },
+    {
+      "title": "The idea was so cool I just had to try it",
+      "hot": "2.9m",
+      "desc": "unsung.aresluna.org",
+      "source": "tech",
+      "tag": "⬆️ 54 points",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/"
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "hot": "2.9m",
+      "desc": "theguardian.com",
+      "source": "tech",
+      "tag": "⬆️ 254 points",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "hot": "2.9m",
+      "desc": "idlewords.com",
+      "source": "tech",
+      "tag": "⬆️ 215 points",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 26 points",
+      "url": "https://github.com/gianklug/esp-dect"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "hot": "2.8m",
+      "desc": "daniellitt.com",
+      "source": "tech",
+      "tag": "⬆️ 201 points",
+      "url": "https://www.daniellitt.com/research-preview/"
+    },
+    {
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 159 points",
+      "url": "https://github.com/marcoarment/flame"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "hot": "2.8m",
+      "desc": "twitter.com",
+      "source": "tech",
+      "tag": "⬆️ 2214 points",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497"
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "hot": "2.8m",
+      "desc": "theregister.com",
+      "source": "tech",
+      "tag": "⬆️ 321 points",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "hot": "2.8m",
+      "desc": "righto.com",
+      "source": "tech",
+      "tag": "⬆️ 158 points",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "hot": "2.8m",
+      "desc": "en.ara.cat",
+      "source": "tech",
+      "tag": "⬆️ 87 points",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html"
+    },
+    {
+      "title": "5k chariots: the largest chariot battle ever fought",
+      "hot": "2.7m",
+      "desc": "en.wikipedia.org",
+      "source": "tech",
+      "tag": "⬆️ 4 points",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh"
+    },
+    {
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "hot": "2.7m",
+      "desc": "discovermagazine.com",
+      "source": "tech",
+      "tag": "⬆️ 29 points",
+      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "hot": "2.7m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 1781 points",
+      "url": "https://github.com/the-shop/mitnc"
+    }
+  ],
+  "github": [
+    {
+      "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
+      "hot": "⭐ 34.2k",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+      "title": "anthropics/rattle: ",
+      "hot": "⭐ 21.8k",
+      "desc": "anthropics/rattle",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "title": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS,",
+      "hot": "⭐ 6.3k",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
+      "hot": "⭐ 6.0k",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
+      "hot": "⭐ 4.4k",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/azakhary/humanoit"
+    },
+    {
+      "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for ",
+      "hot": "⭐ 4.1k",
+      "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdi",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/lymvista/DeskDive"
+    },
+    {
+      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
+      "hot": "⭐ 3.5k",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "hot": "⭐ 2.3k",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/SirilLM/siri-llm"
+    },
+    {
+      "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short",
+      "hot": "⭐ 1.6k",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ cod",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/nexu-io/opentv"
+    },
+    {
+      "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB fi",
+      "hot": "⭐ 1.5k",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator: Best AI For Generating Images ",
+      "hot": "⭐ 1.4k",
+      "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionde",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator"
+    },
+    {
+      "title": "emberian/swarmholler: Search Anna’s Archive and other book and paper catalogs of",
+      "hot": "⭐ 1.4k",
+      "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/emberian/swarmholler"
+    },
+    {
+      "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
+      "hot": "⭐ 1.3k",
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "source": "github",
+      "tag": "PowerShell",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "title": "cayden970207/nb3-pixel-character-craft: Open-source Nano Banana 3 Agent Skill fo",
+      "hot": "⭐ 1.3k",
+      "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir ",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    },
+    {
+      "title": "yushu-ing/MacOverseas: 【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检",
+      "hot": "⭐ 1.1k",
+      "desc": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日",
+      "source": "github",
+      "tag": "Swift",
+      "url": "https://github.com/yushu-ing/MacOverseas"
     }
   ]
 }
