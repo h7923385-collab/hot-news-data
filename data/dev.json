@@ -1,20 +1,36 @@
 {
   "data": [
     {
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "hot": "❤️ 57 💬 18",
+      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "source": "dev",
+      "tag": "top7,  discuss",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57"
+    },
+    {
       "title": "I'm going on parental leave",
-      "hot": "❤️ 140 💬 35",
+      "hot": "❤️ 147 💬 36",
       "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
     },
     {
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 53 💬 18",
-      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "title": "What the Hack? Students on What They Really Learn at Hackathons",
+      "hot": "❤️ 5 💬 0",
+      "desc": "What do you actually get out of a hackathon? Students answer that question best.  This fall, Darin...",
       "source": "dev",
-      "tag": "top7,  discuss",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57"
+      "tag": "hackathon,  career",
+      "url": "https://blog.mlh.com/what-the-hack-students-on-what-they-really-learn-at-hackathons-21ka"
+    },
+    {
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "hot": "❤️ 45 💬 88",
+      "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
+      "source": "dev",
+      "tag": "ai,  programming",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
     },
     {
       "title": "Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq",
@@ -23,22 +39,6 @@
       "source": "dev",
       "tag": "googlecloud,  networking",
       "url": "https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm"
-    },
-    {
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "hot": "❤️ 42 💬 86",
-      "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
-      "source": "dev",
-      "tag": "ai,  programming",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
-    },
-    {
-      "title": "Meme Monday",
-      "hot": "❤️ 45 💬 14",
-      "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
-      "source": "dev",
-      "tag": "discuss,  jokes",
-      "url": "https://dev.to/ben/meme-monday-278h"
     },
     {
       "title": "Benchmarking Gemini Decisions API on Othello and Chess Against Token Generation",
@@ -58,7 +58,7 @@
     },
     {
       "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
-      "hot": "❤️ 16 💬 6",
+      "hot": "❤️ 16 💬 7",
       "desc": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt re",
       "source": "dev",
       "tag": "gemma,  vulkan",
@@ -66,7 +66,7 @@
     },
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 102 💬 61",
+      "hot": "❤️ 102 💬 63",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -74,11 +74,19 @@
     },
     {
       "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
-      "hot": "❤️ 20 💬 13",
+      "hot": "❤️ 20 💬 18",
       "desc": "The client reported that it could not reach the receipt service. The service's counter stayed at one....",
       "source": "dev",
       "tag": "containers,  docker",
       "url": "https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62"
+    },
+    {
+      "title": "Meme Monday",
+      "hot": "❤️ 47 💬 14",
+      "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
+      "source": "dev",
+      "tag": "discuss,  jokes",
+      "url": "https://dev.to/ben/meme-monday-278h"
     },
     {
       "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
@@ -87,14 +95,6 @@
       "source": "dev",
       "tag": "cypress,  testing",
       "url": "https://dev.to/gde/how-do-you-diagnose-a-headless-cypress-session-that-never-reaches-a-test-43d3"
-    },
-    {
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 28 💬 35",
-      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "source": "dev",
-      "tag": "testing,  docker",
-      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     },
     {
       "title": "Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP",
@@ -153,13 +153,13 @@
       "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947"
     },
     {
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 51 💬 23",
-      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+      "hot": "❤️ 25 💬 7",
+      "desc": "A QLoRA adapter trained on one 8 GB RTX 3050 takes Gemma 4 E2B from 177 to 480 of 500 agent tasks under Google ADK, ahea",
       "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1"
     }
   ],
-  "updatedAt": "2026-12-22T18:22:13.283Z"
+  "updatedAt": "2026-12-22T23:22:31.327Z"
 }

@@ -1,22 +1,38 @@
 {
-  "updatedAt": "2026-12-22T18:22:13.283Z",
+  "updatedAt": "2026-12-22T23:22:31.327Z",
   "source": "live",
   "dev": [
     {
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "hot": "❤️ 57 💬 18",
+      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "source": "dev",
+      "tag": "top7,  discuss",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57"
+    },
+    {
       "title": "I'm going on parental leave",
-      "hot": "❤️ 140 💬 35",
+      "hot": "❤️ 147 💬 36",
       "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
     },
     {
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 53 💬 18",
-      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "title": "What the Hack? Students on What They Really Learn at Hackathons",
+      "hot": "❤️ 5 💬 0",
+      "desc": "What do you actually get out of a hackathon? Students answer that question best.  This fall, Darin...",
       "source": "dev",
-      "tag": "top7,  discuss",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57"
+      "tag": "hackathon,  career",
+      "url": "https://blog.mlh.com/what-the-hack-students-on-what-they-really-learn-at-hackathons-21ka"
+    },
+    {
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "hot": "❤️ 45 💬 88",
+      "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
+      "source": "dev",
+      "tag": "ai,  programming",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
     },
     {
       "title": "Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq",
@@ -25,22 +41,6 @@
       "source": "dev",
       "tag": "googlecloud,  networking",
       "url": "https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm"
-    },
-    {
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "hot": "❤️ 42 💬 86",
-      "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
-      "source": "dev",
-      "tag": "ai,  programming",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
-    },
-    {
-      "title": "Meme Monday",
-      "hot": "❤️ 45 💬 14",
-      "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
-      "source": "dev",
-      "tag": "discuss,  jokes",
-      "url": "https://dev.to/ben/meme-monday-278h"
     },
     {
       "title": "Benchmarking Gemini Decisions API on Othello and Chess Against Token Generation",
@@ -60,7 +60,7 @@
     },
     {
       "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
-      "hot": "❤️ 16 💬 6",
+      "hot": "❤️ 16 💬 7",
       "desc": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt re",
       "source": "dev",
       "tag": "gemma,  vulkan",
@@ -68,7 +68,7 @@
     },
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 102 💬 61",
+      "hot": "❤️ 102 💬 63",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -76,11 +76,19 @@
     },
     {
       "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
-      "hot": "❤️ 20 💬 13",
+      "hot": "❤️ 20 💬 18",
       "desc": "The client reported that it could not reach the receipt service. The service's counter stayed at one....",
       "source": "dev",
       "tag": "containers,  docker",
       "url": "https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62"
+    },
+    {
+      "title": "Meme Monday",
+      "hot": "❤️ 47 💬 14",
+      "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
+      "source": "dev",
+      "tag": "discuss,  jokes",
+      "url": "https://dev.to/ben/meme-monday-278h"
     },
     {
       "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
@@ -89,14 +97,6 @@
       "source": "dev",
       "tag": "cypress,  testing",
       "url": "https://dev.to/gde/how-do-you-diagnose-a-headless-cypress-session-that-never-reaches-a-test-43d3"
-    },
-    {
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 28 💬 35",
-      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "source": "dev",
-      "tag": "testing,  docker",
-      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     },
     {
       "title": "Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP",
@@ -155,15 +155,217 @@
       "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947"
     },
     {
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "hot": "❤️ 51 💬 23",
-      "desc": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
+      "hot": "❤️ 25 💬 7",
+      "desc": "A QLoRA adapter trained on one 8 GB RTX 3050 takes Gemma 4 E2B from 177 to 480 of 500 agent tasks under Google ADK, ahea",
       "source": "dev",
-      "tag": "ai,  gemini",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d"
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Starship Caught",
+      "hot": "3.0m",
+      "desc": "space.com",
+      "source": "tech",
+      "tag": "⬆️ 777 points",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+    },
+    {
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "hot": "3.0m",
+      "desc": "openrouter.ai",
+      "source": "tech",
+      "tag": "⬆️ 260 points",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "hot": "3.0m",
+      "desc": "mistral.ai",
+      "source": "tech",
+      "tag": "⬆️ 1198 points",
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "hot": "3.0m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 310 points",
+      "url": "https://news.ycombinator.com/item?id=51008888"
+    },
+    {
+      "title": "New York governor vetoes threat to the open web",
+      "hot": "2.9m",
+      "desc": "eff.org",
+      "source": "tech",
+      "tag": "⬆️ 217 points",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "hot": "2.9m",
+      "desc": "humanparadox.org",
+      "source": "tech",
+      "tag": "⬆️ 222 points",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/"
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "hot": "2.9m",
+      "desc": "blog.google",
+      "source": "tech",
+      "tag": "⬆️ 161 points",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "hot": "2.9m",
+      "desc": "mistral.ai",
+      "source": "tech",
+      "tag": "⬆️ 39 points",
+      "url": "https://mistral.ai/pricing/"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "hot": "2.9m",
+      "desc": "aurorasilicon.org",
+      "source": "tech",
+      "tag": "⬆️ 698 points",
+      "url": "https://aurorasilicon.org/"
+    },
+    {
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "hot": "2.9m",
+      "desc": "tellviolet.com",
+      "source": "tech",
+      "tag": "⬆️ 13 points",
+      "url": "https://tellviolet.com/"
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 121 points",
+      "url": "https://github.com/anthropics/crypto-notes"
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "hot": "2.8m",
+      "desc": "openai.com",
+      "source": "tech",
+      "tag": "⬆️ 16 points",
+      "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "hot": "2.8m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 1246 points",
+      "url": "https://news.ycombinator.com/item?id=51002896"
+    },
+    {
+      "title": "Melbourne, One Tram Stop at a Time",
+      "hot": "2.8m",
+      "desc": "teddyaryono.dev",
+      "source": "tech",
+      "tag": "⬆️ 25 points",
+      "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/"
+    },
+    {
+      "title": "Ask HN: Best book you read in 2026?",
+      "hot": "2.8m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 138 points",
+      "url": "https://news.ycombinator.com/item?id=51008021"
+    },
+    {
+      "title": "Mental frameworks I've given up",
+      "hot": "2.8m",
+      "desc": "mossnotes.bearblog.dev",
+      "source": "tech",
+      "tag": "⬆️ 13 points",
+      "url": "https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/"
+    },
+    {
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "hot": "2.8m",
+      "desc": "buttondown.com",
+      "source": "tech",
+      "tag": "⬆️ 62 points",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/"
+    },
+    {
+      "title": "AI is worse for the climate than previously known",
+      "hot": "2.7m",
+      "desc": "skepticalscience.com",
+      "source": "tech",
+      "tag": "⬆️ 180 points",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html"
+    },
+    {
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "hot": "2.7m",
+      "desc": "intechopen.com",
+      "source": "tech",
+      "tag": "⬆️ 467 points",
+      "url": "https://www.intechopen.com/chapters/1241764"
+    },
+    {
+      "title": "BOOX Picco",
+      "hot": "2.7m",
+      "desc": "shop.boox.com",
+      "source": "tech",
+      "tag": "⬆️ 30 points",
+      "url": "https://shop.boox.com/products/picco"
     }
   ],
   "space": [
+    {
+      "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+      "hot": "12/22",
+      "desc": "In the next-to-last week of 2026, launch providers plan to launch from various sites in…\nThe post Launch Preview: Falcon 9, Soyuz, and Electron to lau",
+      "source": "space",
+      "tag": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/"
+    },
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "hot": "12/22",
+      "desc": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+    },
+    {
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "hot": "12/22",
+      "desc": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling lo",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+    },
+    {
+      "title": "Starship Demonstrates Full Reusability on Flight 16",
+      "hot": "12/22",
+      "desc": "SpaceX’s 16th Starship flight demonstrated full reusability for the first time with both the Booster and Ship returning to the launch tower at Starbas",
+      "source": "space",
+      "tag": "SpacePolicyOnline.com",
+      "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "hot": "12/22",
+      "desc": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during th",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+    },
     {
       "title": "Italian startup Space Industries maps growth plans for new factory",
       "hot": "12/22",
@@ -243,214 +445,12 @@
       "source": "space",
       "tag": "SpacePolicyOnline.com",
       "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
-    },
-    {
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "hot": "12/21",
-      "desc": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to t",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-    },
-    {
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "hot": "12/21",
-      "desc": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA p",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
-    },
-    {
-      "title": "NASA Looks Ahead to Moon Base Mission Control",
-      "hot": "12/21",
-      "desc": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
-    },
-    {
-      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-      "hot": "12/21",
-      "desc": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
-    },
-    {
-      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-      "hot": "12/21",
-      "desc": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a l",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
-    }
-  ],
-  "tech": [
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "hot": "3.0m",
-      "desc": "mistral.ai",
-      "source": "tech",
-      "tag": "⬆️ 553 points",
-      "url": "https://mistral.ai/news/mistral-discovery/"
-    },
-    {
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "hot": "3.0m",
-      "desc": "garygitton.com",
-      "source": "tech",
-      "tag": "⬆️ 55 points",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit"
-    },
-    {
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "hot": "3.0m",
-      "desc": "intechopen.com",
-      "source": "tech",
-      "tag": "⬆️ 340 points",
-      "url": "https://www.intechopen.com/chapters/1241764"
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "hot": "3.0m",
-      "desc": "comentr.com",
-      "source": "tech",
-      "tag": "⬆️ 1485 points",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-    },
-    {
-      "title": "Linux on Apple Silicon M1-M6",
-      "hot": "2.9m",
-      "desc": "aurorasilicon.org",
-      "source": "tech",
-      "tag": "⬆️ 505 points",
-      "url": "https://aurorasilicon.org/"
-    },
-    {
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "hot": "2.9m",
-      "desc": "claude.com",
-      "source": "tech",
-      "tag": "⬆️ 292 points",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
-    },
-    {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "hot": "2.9m",
-      "desc": "developer.bosch-homecomfortgroup.com",
-      "source": "tech",
-      "tag": "⬆️ 332 points",
-      "url": "https://developer.bosch-homecomfortgroup.com/"
-    },
-    {
-      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
-      "hot": "2.9m",
-      "desc": "railsatscale.com",
-      "source": "tech",
-      "tag": "⬆️ 119 points",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
-    },
-    {
-      "title": "W3C Security incident of 19–20 December 2026",
-      "hot": "2.9m",
-      "desc": "w3.org",
-      "source": "tech",
-      "tag": "⬆️ 40 points",
-      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
-    },
-    {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "hot": "2.9m",
-      "desc": "mutable.cc",
-      "source": "tech",
-      "tag": "⬆️ 1116 points",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-    },
-    {
-      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "hot": "2.9m",
-      "desc": "lwn.net",
-      "source": "tech",
-      "tag": "⬆️ 104 points",
-      "url": "https://lwn.net/Articles/1115634/"
-    },
-    {
-      "title": "Show HN: Native macOS Immich App",
-      "hot": "2.8m",
-      "desc": "semblense.ricobeck.de",
-      "source": "tech",
-      "tag": "⬆️ 42 points",
-      "url": "https://semblense.ricobeck.de"
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "hot": "2.8m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 968 points",
-      "url": "https://news.ycombinator.com/item?id=51002896"
-    },
-    {
-      "title": "Quantifier Elimination",
-      "hot": "2.8m",
-      "desc": "strandmark.net",
-      "source": "tech",
-      "tag": "⬆️ 46 points",
-      "url": "https://www.strandmark.net/noquant.html"
-    },
-    {
-      "title": "Simulated Violin",
-      "hot": "2.8m",
-      "desc": "virtu.is",
-      "source": "tech",
-      "tag": "⬆️ 178 points",
-      "url": "https://www.virtu.is/p/simulated-violin"
-    },
-    {
-      "title": "“I can't give you that tokenizer”",
-      "hot": "2.8m",
-      "desc": "claude.ai",
-      "source": "tech",
-      "tag": "⬆️ 2716 points",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-    },
-    {
-      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
-      "hot": "2.8m",
-      "desc": "apollo.rokas.dev",
-      "source": "tech",
-      "tag": "⬆️ 39 points",
-      "url": "https://apollo.rokas.dev/"
-    },
-    {
-      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
-      "hot": "2.7m",
-      "desc": "colorado.edu",
-      "source": "tech",
-      "tag": "⬆️ 240 points",
-      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks"
-    },
-    {
-      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-      "hot": "2.7m",
-      "desc": "ucf.edu",
-      "source": "tech",
-      "tag": "⬆️ 5 points",
-      "url": "https://www.ucf.edu/news/typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-screens/"
-    },
-    {
-      "title": "You probably want to train your own decision model",
-      "hot": "2.7m",
-      "desc": "gradiated.com",
-      "source": "tech",
-      "tag": "⬆️ 9 points",
-      "url": "https://www.gradiated.com/library/train-your-own-decision-model/"
     }
   ],
   "github": [
     {
       "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk",
-      "hot": "⭐ 39.9k",
+      "hot": "⭐ 40.1k",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "source": "github",
       "tag": "Python",
@@ -458,7 +458,7 @@
     },
     {
       "title": "anthropics/rattle: ",
-      "hot": "⭐ 31.3k",
+      "hot": "⭐ 31.5k",
       "desc": "anthropics/rattle",
       "source": "github",
       "tag": "Rust",
@@ -466,7 +466,7 @@
     },
     {
       "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
-      "hot": "⭐ 21.6k",
+      "hot": "⭐ 21.9k",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "source": "github",
       "tag": "GitHub",
@@ -474,7 +474,7 @@
     },
     {
       "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
-      "hot": "⭐ 10.4k",
+      "hot": "⭐ 10.6k",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
       "source": "github",
       "tag": "C",
@@ -482,7 +482,7 @@
     },
     {
       "title": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, ",
-      "hot": "⭐ 6.7k",
+      "hot": "⭐ 6.8k",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "source": "github",
       "tag": "JavaScript",
@@ -490,7 +490,7 @@
     },
     {
       "title": "lymvista/DeskDive: Open-source ~10-14 MB Rust alternative to OpenAI Skydive for ",
-      "hot": "⭐ 5.3k",
+      "hot": "⭐ 5.4k",
       "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdi",
       "source": "github",
       "tag": "Rust",
@@ -513,6 +513,14 @@
       "url": "https://github.com/Bndrwe/bob"
     },
     {
+      "title": "21ar/open-ui: ",
+      "hot": "⭐ 2.7k",
+      "desc": "21ar/open-ui",
+      "source": "github",
+      "tag": "Swift",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
       "title": "SirilLM/siri-llm: Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "hot": "⭐ 2.6k",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
@@ -527,14 +535,6 @@
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/emberian/swarmholler"
-    },
-    {
-      "title": "21ar/open-ui: ",
-      "hot": "⭐ 2.3k",
-      "desc": "21ar/open-ui",
-      "source": "github",
-      "tag": "Swift",
-      "url": "https://github.com/21ar/open-ui"
     },
     {
       "title": "julianpatrick73/Anime-AI-Image-Video-Generator: Anime AI image & video generator",
@@ -561,12 +561,12 @@
       "url": "https://github.com/TiElixir/blender-anything"
     },
     {
-      "title": "kesnsandi/Uncensored-AI-Image-Video-Generator: Uncensored AI image & video gener",
+      "title": "Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-grap",
       "hot": "⭐ 1.7k",
-      "desc": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the c",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API ",
       "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator"
+      "tag": "TypeScript",
+      "url": "https://github.com/Sudhendra/pretrain-index"
     }
   ]
 }
