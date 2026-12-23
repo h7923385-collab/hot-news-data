@@ -2,31 +2,31 @@
   "data": [
     {
       "title": "I'm going on parental leave",
-      "hot": "❤️ 149 💬 38",
+      "hot": "❤️ 157 💬 38",
       "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
     },
     {
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 60 💬 18",
-      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
-      "source": "dev",
-      "tag": "top7,  discuss",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57"
-    },
-    {
       "title": "What the Hack? Students on What They Really Learn at Hackathons",
-      "hot": "❤️ 5 💬 0",
+      "hot": "❤️ 8 💬 1",
       "desc": "What do you actually get out of a hackathon? Students answer that question best.  This fall, Darin...",
       "source": "dev",
       "tag": "hackathon,  career",
       "url": "https://blog.mlh.com/what-the-hack-students-on-what-they-really-learn-at-hackathons-21ka"
     },
     {
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "hot": "❤️ 65 💬 20",
+      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "source": "dev",
+      "tag": "top7,  discuss",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57"
+    },
+    {
       "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "hot": "❤️ 46 💬 88",
+      "hot": "❤️ 49 💬 90",
       "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
       "source": "dev",
       "tag": "ai,  programming",
@@ -50,7 +50,7 @@
     },
     {
       "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
-      "hot": "❤️ 16 💬 7",
+      "hot": "❤️ 17 💬 8",
       "desc": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt re",
       "source": "dev",
       "tag": "gemma,  vulkan",
@@ -58,7 +58,7 @@
     },
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 102 💬 63",
+      "hot": "❤️ 105 💬 64",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -66,7 +66,7 @@
     },
     {
       "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
-      "hot": "❤️ 20 💬 18",
+      "hot": "❤️ 21 💬 18",
       "desc": "The client reported that it could not reach the receipt service. The service's counter stayed at one....",
       "source": "dev",
       "tag": "containers,  docker",
@@ -79,14 +79,6 @@
       "source": "dev",
       "tag": "discuss,  jokes",
       "url": "https://dev.to/ben/meme-monday-278h"
-    },
-    {
-      "title": "Benchmarking Gemini Decisions API on Othello and Chess Against Token Generation",
-      "hot": "❤️ 17 💬 8",
-      "desc": "Can zero-output-token AI compete in 60 games? Speed, cost, strength, and thinking-cap traps        ...",
-      "source": "dev",
-      "tag": "gemini,  ai",
-      "url": "https://dev.to/gde/benchmarking-gemini-decisions-api-on-othello-and-chess-against-token-generation-57g8"
     },
     {
       "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
@@ -159,7 +151,15 @@
       "source": "dev",
       "tag": "gemma,  llm",
       "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1"
+    },
+    {
+      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+      "hot": "❤️ 18 💬 8",
+      "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
+      "source": "dev",
+      "tag": "googlecloud,  kafka",
+      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
     }
   ],
-  "updatedAt": "2026-12-23T03:26:31.489Z"
+  "updatedAt": "2026-12-23T10:34:48.108Z"
 }
