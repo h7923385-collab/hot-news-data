@@ -2,7 +2,7 @@
   "data": [
     {
       "title": "I'm going on parental leave",
-      "hot": "❤️ 166 💬 40",
+      "hot": "❤️ 169 💬 40",
       "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
       "source": "dev",
       "tag": "devjournal,  news",
@@ -10,7 +10,7 @@
     },
     {
       "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "hot": "❤️ 53 💬 91",
+      "hot": "❤️ 56 💬 95",
       "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
       "source": "dev",
       "tag": "ai,  programming",
@@ -18,7 +18,7 @@
     },
     {
       "title": "What the Hack? Students on What They Really Learn at Hackathons",
-      "hot": "❤️ 11 💬 2",
+      "hot": "❤️ 12 💬 2",
       "desc": "What do you actually get out of a hackathon? Students answer that question best.  This fall, Darin...",
       "source": "dev",
       "tag": "hackathon,  career",
@@ -57,30 +57,6 @@
       "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1"
     },
     {
-      "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
-      "hot": "❤️ 22 💬 18",
-      "desc": "The client reported that it could not reach the receipt service. The service's counter stayed at one....",
-      "source": "dev",
-      "tag": "containers,  docker",
-      "url": "https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62"
-    },
-    {
-      "title": "Meme Monday",
-      "hot": "❤️ 49 💬 14",
-      "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
-      "source": "dev",
-      "tag": "discuss,  jokes",
-      "url": "https://dev.to/ben/meme-monday-278h"
-    },
-    {
-      "title": "How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?",
-      "hot": "❤️ 22 💬 9",
-      "desc": "Cypress accepted my command to run a broken spec. The command exited with code zero. A moment later...",
-      "source": "dev",
-      "tag": "cypress,  testing",
-      "url": "https://dev.to/gde/how-do-you-diagnose-a-headless-cypress-session-that-never-reaches-a-test-43d3"
-    },
-    {
       "title": "Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP",
       "hot": "❤️ 22 💬 6",
       "desc": "How we studied NVIDIA Run:ai's open-source Kubernetes control plane and adapted its best GPU efficiency, fair-share quot",
@@ -98,7 +74,7 @@
     },
     {
       "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
-      "hot": "❤️ 254 💬 120",
+      "hot": "❤️ 257 💬 121",
       "desc": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...",
       "source": "dev",
       "tag": "discuss,  community",
@@ -130,7 +106,7 @@
     },
     {
       "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
-      "hot": "❤️ 18 💬 9",
+      "hot": "❤️ 19 💬 9",
       "desc": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt re",
       "source": "dev",
       "tag": "gemma,  vulkan",
@@ -145,21 +121,45 @@
       "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947"
     },
     {
-      "title": "QLoRA on an 8 GB GPU: Gemma 4 E2B Beats the 12B It Learned From as an ADK Agent",
-      "hot": "❤️ 25 💬 7",
-      "desc": "A QLoRA adapter trained on one 8 GB RTX 3050 takes Gemma 4 E2B from 177 to 480 of 500 agent tasks under Google ADK, ahea",
-      "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/qlora-on-an-8-gb-gpu-gemma-4-e2b-beats-the-12b-it-learned-from-as-an-adk-agent-ja1"
-    },
-    {
       "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
       "hot": "❤️ 18 💬 8",
       "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
       "source": "dev",
       "tag": "googlecloud,  kafka",
       "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
+    },
+    {
+      "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
+      "hot": "❤️ 22 💬 19",
+      "desc": "The client reported that it could not reach the receipt service. The service's counter stayed at one....",
+      "source": "dev",
+      "tag": "containers,  docker",
+      "url": "https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62"
+    },
+    {
+      "title": "Meme Monday",
+      "hot": "❤️ 49 💬 14",
+      "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
+      "source": "dev",
+      "tag": "discuss,  jokes",
+      "url": "https://dev.to/ben/meme-monday-278h"
+    },
+    {
+      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+      "hot": "❤️ 32 💬 4",
+      "desc": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 ",
+      "source": "dev",
+      "tag": "gemini,  adk",
+      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
+    },
+    {
+      "title": "Benchmarking Gemini Decisions API on Othello and Chess Against Token Generation",
+      "hot": "❤️ 19 💬 9",
+      "desc": "Can zero-output-token AI compete in 60 games? Speed, cost, strength, and thinking-cap traps        ...",
+      "source": "dev",
+      "tag": "gemini,  ai",
+      "url": "https://dev.to/gde/benchmarking-gemini-decisions-api-on-othello-and-chess-against-token-generation-57g8"
     }
   ],
-  "updatedAt": "2026-12-23T17:38:47.105Z"
+  "updatedAt": "2026-12-23T22:18:44.308Z"
 }
