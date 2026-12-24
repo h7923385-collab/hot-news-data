@@ -2,27 +2,11 @@
   "data": [
     {
       "title": "I'm going on parental leave",
-      "hot": "❤️ 174 💬 42",
+      "hot": "❤️ 186 💬 43",
       "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
-    },
-    {
-      "title": "Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq",
-      "hot": "❤️ 7 💬 4",
-      "desc": "Control-plane checks - like auditing Private Google Access settings, firewall rules, or Cloud NAT...",
-      "source": "dev",
-      "tag": "googlecloud,  networking",
-      "url": "https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm"
-    },
-    {
-      "title": "Benchmarking Gemini Decision 2 vs. Decision 1",
-      "hot": "❤️ 16 💬 6",
-      "desc": "Speed, confidence calibration, and a surprise latency crossover from 1 to 1,000...",
-      "source": "dev",
-      "tag": "gemini,  googlecloud",
-      "url": "https://dev.to/gde/benchmarking-gemini-decision-2-vs-decision-1-1eni"
     },
     {
       "title": "What was your win this week?!",
@@ -42,27 +26,11 @@
     },
     {
       "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "hot": "❤️ 62 💬 99",
+      "hot": "❤️ 62 💬 103",
       "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
       "source": "dev",
       "tag": "ai,  programming",
       "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
-    },
-    {
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 71 💬 21",
-      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
-      "source": "dev",
-      "tag": "top7,  discuss",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57"
-    },
-    {
-      "title": "Bringing NVIDIA Run:ai Control Plane Ideas to Docker Compose: Node Pools, Fair-Share Borrowing, 3-Layer Policies & Read-Only MCP",
-      "hot": "❤️ 22 💬 6",
-      "desc": "How we studied NVIDIA Run:ai's open-source Kubernetes control plane and adapted its best GPU efficiency, fair-share quot",
-      "source": "dev",
-      "tag": "ai,  devops",
-      "url": "https://dev.to/gde/bringing-nvidia-runai-control-plane-ideas-to-docker-compose-node-pools-fair-share-borrowing-51d2"
     },
     {
       "title": "Gemini Decision 2 in Practice: Upgrading, Real Benchmarks & Gotchas",
@@ -81,14 +49,6 @@
       "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
     },
     {
-      "title": "When Does an MLflow Span End for a Streamed Response?",
-      "hot": "❤️ 26 💬 24",
-      "desc": "My synthetic response iterator threw after its first text event. The caller caught the error. The...",
-      "source": "dev",
-      "tag": "mlflow,  observability",
-      "url": "https://dev.to/gde/when-does-an-mlflow-span-end-for-a-streamed-response-24ee"
-    },
-    {
       "title": "Top 7 Featured DEV Posts of the Week",
       "hot": "❤️ 103 💬 17",
       "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
@@ -98,7 +58,7 @@
     },
     {
       "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "hot": "❤️ 65 💬 45",
+      "hot": "❤️ 66 💬 45",
       "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
       "source": "dev",
       "tag": "vibecoding,  ai",
@@ -106,27 +66,27 @@
     },
     {
       "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
-      "hot": "❤️ 20 💬 9",
+      "hot": "❤️ 21 💬 9",
       "desc": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt re",
       "source": "dev",
       "tag": "gemma,  vulkan",
       "url": "https://dev.to/gde/one-llamacpp-commit-makes-gemma-4-e2b-read-prompts-259x-faster-on-an-intel-iris-xe-15g7"
     },
     {
-      "title": "Can Modern Web Guidance Improve a Booking Dialog?",
-      "hot": "❤️ 29 💬 16",
-      "desc": "In Chrome, the confirmation dialog opened on Cancel, closed on Escape, and returned focus to its...",
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "hot": "❤️ 77 💬 22",
+      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
       "source": "dev",
-      "tag": "webdev,  a11y",
-      "url": "https://dev.to/gde/can-modern-web-guidance-improve-a-booking-dialog-5947"
+      "tag": "top7,  discuss",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-g57"
     },
     {
-      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
-      "hot": "❤️ 18 💬 8",
-      "desc": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workf",
+      "title": "Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq",
+      "hot": "❤️ 10 💬 4",
+      "desc": "Control-plane checks - like auditing Private Google Access settings, firewall rules, or Cloud NAT...",
       "source": "dev",
-      "tag": "googlecloud,  kafka",
-      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb"
+      "tag": "googlecloud,  networking",
+      "url": "https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm"
     },
     {
       "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
@@ -138,7 +98,7 @@
     },
     {
       "title": "Meme Monday",
-      "hot": "❤️ 49 💬 15",
+      "hot": "❤️ 58 💬 15",
       "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
       "source": "dev",
       "tag": "discuss,  jokes",
@@ -153,13 +113,53 @@
       "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j"
     },
     {
+      "title": "Co-Researching Chemo Neuropathy for My Family with Gemini and Antigravity",
+      "hot": "❤️ 16 💬 9",
+      "desc": "Using AI swarms and physics simulation to find practical chemo-care choices    Before my family...",
+      "source": "dev",
+      "tag": "ai,  gemini",
+      "url": "https://dev.to/gde/co-researching-chemo-neuropathy-for-my-family-with-gemini-and-antigravity-24o6"
+    },
+    {
       "title": "Benchmarking Gemini Decisions API on Othello and Chess Against Token Generation",
       "hot": "❤️ 20 💬 9",
       "desc": "Can zero-output-token AI compete in 60 games? Speed, cost, strength, and thinking-cap traps        ...",
       "source": "dev",
       "tag": "gemini,  ai",
       "url": "https://dev.to/gde/benchmarking-gemini-decisions-api-on-othello-and-chess-against-token-generation-57g8"
+    },
+    {
+      "title": "The ADK Hello World on a Laptop CPU, With Gemma 4 on a Cloud TPU",
+      "hot": "❤️ 17 💬 1",
+      "desc": "The ADK 2.x hello world agent runs on a laptop CPU and sends every model call to Gemma 4 E2B on vLLM on one Cloud TPU v5",
+      "source": "dev",
+      "tag": "gemma,  adk",
+      "url": "https://dev.to/gde/the-adk-hello-world-on-a-laptop-cpu-with-gemma-4-on-a-cloud-tpu-2ijk"
+    },
+    {
+      "title": "What was your win this week?",
+      "hot": "❤️ 137 💬 92",
+      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k"
+    },
+    {
+      "title": "What Happens When 1,000 People Show Up?",
+      "hot": "❤️ 33 💬 11",
+      "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
+      "source": "dev",
+      "tag": "codenewbie,  webperf",
+      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
+    },
+    {
+      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
+      "hot": "❤️ 28 💬 41",
+      "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
+      "source": "dev",
+      "tag": "testing,  docker",
+      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133"
     }
   ],
-  "updatedAt": "2026-12-24T09:32:00.174Z"
+  "updatedAt": "2026-12-24T16:53:02.192Z"
 }
