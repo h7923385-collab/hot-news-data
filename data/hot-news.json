@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-24T02:47:51.503Z",
+  "updatedAt": "2026-12-24T09:32:00.174Z",
   "source": "live",
   "dev": [
     {
       "title": "I'm going on parental leave",
-      "hot": "❤️ 170 💬 40",
+      "hot": "❤️ 174 💬 42",
       "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
       "source": "dev",
       "tag": "devjournal,  news",
@@ -28,7 +28,7 @@
     },
     {
       "title": "What was your win this week?!",
-      "hot": "❤️ 106 💬 65",
+      "hot": "❤️ 106 💬 66",
       "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
       "source": "dev",
       "tag": "weeklyretro",
@@ -44,7 +44,7 @@
     },
     {
       "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "hot": "❤️ 57 💬 97",
+      "hot": "❤️ 62 💬 99",
       "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
       "source": "dev",
       "tag": "ai,  programming",
@@ -52,7 +52,7 @@
     },
     {
       "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 70 💬 21",
+      "hot": "❤️ 71 💬 21",
       "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
       "source": "dev",
       "tag": "top7,  discuss",
@@ -108,7 +108,7 @@
     },
     {
       "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
-      "hot": "❤️ 19 💬 9",
+      "hot": "❤️ 20 💬 9",
       "desc": "Gemma 4 E2B on the Iris Xe GPU inside a Core i5-1340P laptop, on an October and a December build of llama.cpp. Prompt re",
       "source": "dev",
       "tag": "gemma,  vulkan",
@@ -116,7 +116,7 @@
     },
     {
       "title": "Can Modern Web Guidance Improve a Booking Dialog?",
-      "hot": "❤️ 28 💬 16",
+      "hot": "❤️ 29 💬 16",
       "desc": "In Chrome, the confirmation dialog opened on Cancel, closed on Escape, and returned focus to its...",
       "source": "dev",
       "tag": "webdev,  a11y",
@@ -132,7 +132,7 @@
     },
     {
       "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
-      "hot": "❤️ 22 💬 19",
+      "hot": "❤️ 23 💬 19",
       "desc": "The client reported that it could not reach the receipt service. The service's counter stayed at one....",
       "source": "dev",
       "tag": "containers,  docker",
@@ -140,7 +140,7 @@
     },
     {
       "title": "Meme Monday",
-      "hot": "❤️ 49 💬 14",
+      "hot": "❤️ 49 💬 15",
       "desc": "Meme Monday!  Today's cover image comes from the last thread.  DEV is an inclusive space! Humor in...",
       "source": "dev",
       "tag": "discuss,  jokes",
@@ -156,7 +156,7 @@
     },
     {
       "title": "Benchmarking Gemini Decisions API on Othello and Chess Against Token Generation",
-      "hot": "❤️ 19 💬 9",
+      "hot": "❤️ 20 💬 9",
       "desc": "Can zero-output-token AI compete in 60 games? Speed, cost, strength, and thinking-cap traps        ...",
       "source": "dev",
       "tag": "gemini,  ai",
@@ -165,167 +165,305 @@
   ],
   "tech": [
     {
-      "title": "We are entering the software singularity",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "hot": "3.0m",
-      "desc": "borischerny.com",
+      "desc": "fermionresearch.com",
       "source": "tech",
-      "tag": "⬆️ 445 points",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+      "tag": "⬆️ 270 points",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/"
     },
     {
       "title": "Shellvetica",
       "hot": "3.0m",
       "desc": "eieio.games",
       "source": "tech",
-      "tag": "⬆️ 955 points",
+      "tag": "⬆️ 1106 points",
       "url": "https://eieio.games/shellvetica/"
     },
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "title": "We are entering the software singularity",
       "hot": "3.0m",
-      "desc": "micjm.com",
+      "desc": "borischerny.com",
       "source": "tech",
-      "tag": "⬆️ 249 points",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+      "tag": "⬆️ 694 points",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
     },
     {
-      "title": "I Stand with ASML",
+      "title": "The PalmPilot was a software wonderland–no app store required",
       "hot": "3.0m",
-      "desc": "lithowar.com",
+      "desc": "fastcompany.com",
       "source": "tech",
-      "tag": "⬆️ 100 points",
-      "url": "https://lithowar.com/stand-with-asml/"
+      "tag": "⬆️ 145 points",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps"
     },
     {
-      "title": "A Sonnet for Another Machine",
+      "title": "New Inkling Interaction Model",
       "hot": "2.9m",
-      "desc": "openai.com",
+      "desc": "thinkingmachines.ai",
       "source": "tech",
-      "tag": "⬆️ 25 points",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
-    },
-    {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "hot": "2.9m",
-      "desc": "adriankrebs.ch",
-      "source": "tech",
-      "tag": "⬆️ 357 points",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+      "tag": "⬆️ 62 points",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
     },
     {
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "hot": "2.9m",
       "desc": "devin.ai",
       "source": "tech",
-      "tag": "⬆️ 119 points",
+      "tag": "⬆️ 331 points",
       "url": "https://devin.ai/blog/neon-vs-opus"
     },
     {
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "title": "Ugly (But Fast) Dot Product",
       "hot": "2.9m",
+      "desc": "fedemagnani.github.io",
+      "source": "tech",
+      "tag": "⬆️ 35 points",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html"
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "hot": "2.9m",
+      "desc": "micjm.com",
+      "source": "tech",
+      "tag": "⬆️ 455 points",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "hot": "2.9m",
+      "desc": "adriankrebs.ch",
+      "source": "tech",
+      "tag": "⬆️ 437 points",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+    },
+    {
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "hot": "2.9m",
+      "desc": "paulirish.github.io",
+      "source": "tech",
+      "tag": "⬆️ 56 points",
+      "url": "https://paulirish.github.io/chromatype/"
+    },
+    {
+      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "hot": "2.9m",
+      "desc": "gist.github.com",
+      "source": "tech",
+      "tag": "⬆️ 1 points",
+      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c"
+    },
+    {
+      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+      "hot": "2.8m",
+      "desc": "lovethatforyou.blog",
+      "source": "tech",
+      "tag": "⬆️ 14 points",
+      "url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid"
+    },
+    {
+      "title": "Phantom of Heilbronn",
+      "hot": "2.8m",
+      "desc": "en.wikipedia.org",
+      "source": "tech",
+      "tag": "⬆️ 12 points",
+      "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn"
+    },
+    {
+      "title": "A sonnet for another machine",
+      "hot": "2.8m",
+      "desc": "openai.com",
+      "source": "tech",
+      "tag": "⬆️ 370 points",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+      "title": "Derek Lowe: A Clinical Trial Nightmare",
+      "hot": "2.8m",
+      "desc": "science.org",
+      "source": "tech",
+      "tag": "⬆️ 22 points",
+      "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare"
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "hot": "2.8m",
       "desc": "jamanetwork.com",
       "source": "tech",
-      "tag": "⬆️ 122 points",
+      "tag": "⬆️ 207 points",
       "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
-    },
-    {
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "hot": "2.9m",
-      "desc": "righto.com",
-      "source": "tech",
-      "tag": "⬆️ 137 points",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
-    },
-    {
-      "title": "Paged Out Issue #10 [pdf]",
-      "hot": "2.9m",
-      "desc": "pagedout.institute",
-      "source": "tech",
-      "tag": "⬆️ 150 points",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf"
-    },
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "hot": "2.9m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 459 points",
-      "url": "https://news.ycombinator.com/item?id=51027707"
     },
     {
       "title": "Beating optimized CUDA with ordinary Rust",
       "hot": "2.8m",
       "desc": "vectorware.com",
       "source": "tech",
-      "tag": "⬆️ 308 points",
+      "tag": "⬆️ 360 points",
       "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     },
     {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "hot": "2.8m",
-      "desc": "e2b.dev",
-      "source": "tech",
-      "tag": "⬆️ 122 points",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
-    },
-    {
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "hot": "2.8m",
-      "desc": "hippocraticpost.com",
-      "source": "tech",
-      "tag": "⬆️ 74 points",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/"
-    },
-    {
       "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "hot": "2.8m",
+      "hot": "2.7m",
       "desc": "news.ycombinator.com",
       "source": "tech",
-      "tag": "⬆️ 21 points",
+      "tag": "⬆️ 148 points",
       "url": "https://news.ycombinator.com/item?id=51031812"
     },
     {
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "hot": "2.8m",
-      "desc": "nissestyrelsen.dk",
-      "source": "tech",
-      "tag": "⬆️ 10 points",
-      "url": "https://nissestyrelsen.dk/en/index.html"
-    },
-    {
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "hot": "2.8m",
-      "desc": "hexagonmath.org",
-      "source": "tech",
-      "tag": "⬆️ 71 points",
-      "url": "https://hexagonmath.org/2612.06298v1"
-    },
-    {
-      "title": "Ono-Sendai Model 7",
+      "title": "Paged Out Issue #10 [pdf]",
       "hot": "2.7m",
-      "desc": "runbeyondreality.com",
+      "desc": "pagedout.institute",
       "source": "tech",
-      "tag": "⬆️ 31 points",
-      "url": "https://runbeyondreality.com/"
+      "tag": "⬆️ 228 points",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf"
     },
     {
-      "title": "The Tragedy of WebRTC",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
       "hot": "2.7m",
-      "desc": "pion.ly",
+      "desc": "hippocraticpost.com",
       "source": "tech",
-      "tag": "⬆️ 65 points",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/"
+      "tag": "⬆️ 126 points",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/"
+    }
+  ],
+  "github": [
+    {
+      "title": "anthropics/rattle: ",
+      "hot": "⭐ 32.6k",
+      "desc": "anthropics/rattle",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/anthropics/rattle"
     },
     {
-      "title": "Where the joules go in verified code: Rattle's zlib, measured",
-      "hot": "2.7m",
-      "desc": "chakibbelgaid.com",
-      "source": "tech",
-      "tag": "⬆️ 6 points",
-      "url": "https://chakibbelgaid.com/writing/rattle-zlib-energy/"
+      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
+      "hot": "⭐ 23.8k",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
+      "hot": "⭐ 11.1k",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/jonathanmuller/NoModem"
+    },
+    {
+      "title": "21ar/open-ui: A curated collection of real-world UI interactions, motion pattern",
+      "hot": "⭐ 3.9k",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "title": "Bndrwe/bob: A 3D modeling, lighting and rendering engine for AI agents. One 1.16",
+      "hot": "⭐ 3.6k",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "title": "PycKamil/skyfall: A local-first macOS computer-use agent powered by Gemma and Ap",
+      "hot": "⭐ 2.3k",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the",
+      "source": "github",
+      "tag": "Swift",
+      "url": "https://github.com/PycKamil/skyfall"
+    },
+    {
+      "title": "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to ",
+      "hot": "⭐ 2.1k",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/khanhduytran0/3uFPSync"
+    },
+    {
+      "title": "Taichu-AI/ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Phys",
+      "hot": "⭐ 2.1k",
+      "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B"
+    },
+    {
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator: Anime AI image & video generator",
+      "hot": "⭐ 1.9k",
+      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
+    },
+    {
+      "title": "Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-grap",
+      "hot": "⭐ 1.8k",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API ",
+      "source": "github",
+      "tag": "TypeScript",
+      "url": "https://github.com/Sudhendra/pretrain-index"
+    },
+    {
+      "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
+      "hot": "⭐ 1.6k",
+      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "source": "github",
+      "tag": "PowerShell",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    },
+    {
+      "title": "RitOnchain/opentick: Open-source TradingView alternative in one native binary, w",
+      "hot": "⭐ 1.5k",
+      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "source": "github",
+      "tag": "HTML",
+      "url": "https://github.com/RitOnchain/opentick"
+    },
+    {
+      "title": "web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for mac",
+      "hot": "⭐ 1.4k",
+      "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by de",
+      "source": "github",
+      "tag": "Go",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "title": "khang99kl/ai-pentest: AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、S",
+      "hot": "⭐ 1.1k",
+      "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/khang99kl/ai-pentest"
+    },
+    {
+      "title": "whstudio123/ChipCell: A single-chip LTE base station on ESP32-S31. One microcont",
+      "hot": "⭐ 1.1k",
+      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 1",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/whstudio123/ChipCell"
     }
   ],
   "space": [
+    {
+      "title": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
+      "hot": "12/24",
+      "desc": "French Space Minister Philippe Baptiste has expressed surprise at ArianeGroup’s abrupt removal of MaiaSpace CEO Yohann Leroy, cautioning against burde",
+      "source": "space",
+      "tag": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/"
+    },
+    {
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "hot": "12/24",
+      "desc": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss �� APOD Astronomy Pict",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+    },
     {
       "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
       "hot": "12/24",
@@ -429,144 +567,6 @@
       "source": "space",
       "tag": "SpacePolicyOnline.com",
       "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/"
-    },
-    {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "hot": "12/22",
-      "desc": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "source": "space",
-      "tag": "Arstechnica",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
-    },
-    {
-      "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-      "hot": "12/22",
-      "desc": "In the next-to-last week of 2026, launch providers plan to launch from various sites in…\nThe post Launch Preview: Falcon 9, Soyuz, and Electron to lau",
-      "source": "space",
-      "tag": "NASASpaceflight",
-      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/"
-    }
-  ],
-  "github": [
-    {
-      "title": "anthropics/rattle: ",
-      "hot": "⭐ 32.5k",
-      "desc": "anthropics/rattle",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/anthropics/rattle"
-    },
-    {
-      "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
-      "hot": "⭐ 23.5k",
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/the-shop/mitnc"
-    },
-    {
-      "title": "jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi",
-      "hot": "⭐ 11.1k",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. I",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/jonathanmuller/NoModem"
-    },
-    {
-      "title": "21ar/open-ui: A curated collection of real-world UI interactions, motion pattern",
-      "hot": "⭐ 3.7k",
-      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/21ar/open-ui"
-    },
-    {
-      "title": "Bndrwe/bob: A 3D modeling, lighting and rendering engine for AI agents. One 1.16",
-      "hot": "⭐ 3.5k",
-      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/Bndrwe/bob"
-    },
-    {
-      "title": "khanhduytran0/3uFPSync: Standalone script to install 3uTools' FairPlay creds to ",
-      "hot": "⭐ 2.1k",
-      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/khanhduytran0/3uFPSync"
-    },
-    {
-      "title": "PycKamil/skyfall: A local-first macOS computer-use agent powered by Gemma and Ap",
-      "hot": "⭐ 2.0k",
-      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the",
-      "source": "github",
-      "tag": "Swift",
-      "url": "https://github.com/PycKamil/skyfall"
-    },
-    {
-      "title": "julianpatrick73/Anime-AI-Image-Video-Generator: Anime AI image & video generator",
-      "hot": "⭐ 1.9k",
-      "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator"
-    },
-    {
-      "title": "Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-grap",
-      "hot": "⭐ 1.8k",
-      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API ",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/Sudhendra/pretrain-index"
-    },
-    {
-      "title": "51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way ",
-      "hot": "⭐ 1.6k",
-      "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "source": "github",
-      "tag": "PowerShell",
-      "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
-    },
-    {
-      "title": "RitOnchain/opentick: Open-source TradingView alternative in one native binary, w",
-      "hot": "⭐ 1.5k",
-      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-      "source": "github",
-      "tag": "HTML",
-      "url": "https://github.com/RitOnchain/opentick"
-    },
-    {
-      "title": "web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for mac",
-      "hot": "⭐ 1.4k",
-      "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by de",
-      "source": "github",
-      "tag": "Go",
-      "url": "https://github.com/web-casa/divemakeup"
-    },
-    {
-      "title": "whstudio123/ChipCell: A single-chip LTE base station on ESP32-S31. One microcont",
-      "hot": "⭐ 1.1k",
-      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 1",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/whstudio123/ChipCell"
-    },
-    {
-      "title": "qybaihe/skyphone: Talk to your Android phone: a single-binary Rust CLI that stre",
-      "hot": "⭐ 989",
-      "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and ",
-      "source": "github",
-      "tag": "Rust",
-      "url": "https://github.com/qybaihe/skyphone"
-    },
-    {
-      "title": "soci-art/3uFPSync-iOS: 移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对",
-      "hot": "⭐ 976",
-      "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel inst",
-      "source": "github",
-      "tag": "Swift",
-      "url": "https://github.com/soci-art/3uFPSync-iOS"
     }
   ]
 }
