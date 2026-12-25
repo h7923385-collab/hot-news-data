@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T08:18:58.351Z",
+  "updatedAt": "2026-12-25T15:50:56.350Z",
   "source": "live",
   "dev": [
     {
       "title": "I'm going on parental leave",
-      "hot": "❤️ 187 💬 43",
+      "hot": "❤️ 195 💬 44",
       "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
       "source": "dev",
       "tag": "devjournal,  news",
@@ -28,7 +28,7 @@
     },
     {
       "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "hot": "❤️ 67 💬 110",
+      "hot": "❤️ 67 💬 111",
       "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
       "source": "dev",
       "tag": "ai,  programming",
@@ -132,7 +132,7 @@
     },
     {
       "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "hot": "❤️ 28 💬 41",
+      "hot": "❤️ 29 💬 41",
       "desc": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
       "source": "dev",
       "tag": "testing,  docker",
@@ -161,6 +161,168 @@
       "source": "dev",
       "tag": "mentalhealth,  discuss",
       "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k"
+    }
+  ],
+  "tech": [
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "hot": "3.0m",
+      "desc": "discourse.nixos.org",
+      "source": "tech",
+      "tag": "⬆️ 108 points",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+    },
+    {
+      "title": "The Grug Brained Developer",
+      "hot": "3.0m",
+      "desc": "grugbrain.dev",
+      "source": "tech",
+      "tag": "⬆️ 267 points",
+      "url": "https://grugbrain.dev/"
+    },
+    {
+      "title": "Ruby 4.1.0 Released",
+      "hot": "3.0m",
+      "desc": "ruby-lang.org",
+      "source": "tech",
+      "tag": "⬆️ 129 points",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+    },
+    {
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "hot": "3.0m",
+      "desc": "japan.kfc.co.jp",
+      "source": "tech",
+      "tag": "⬆️ 122 points",
+      "url": "https://japan.kfc.co.jp/news_release/8208"
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "hot": "2.9m",
+      "desc": "blog.remote-mcp.com",
+      "source": "tech",
+      "tag": "⬆️ 18 points",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a"
+    },
+    {
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "hot": "2.9m",
+      "desc": "twitter.com",
+      "source": "tech",
+      "tag": "⬆️ 407 points",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "hot": "2.9m",
+      "desc": "semafor.com",
+      "source": "tech",
+      "tag": "⬆️ 1801 points",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 12 points",
+      "url": "https://news.ycombinator.com/item?id=51050528"
+    },
+    {
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "hot": "2.9m",
+      "desc": "hol.org",
+      "source": "tech",
+      "tag": "⬆️ 33 points",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended"
+    },
+    {
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "hot": "2.9m",
+      "desc": "codewithrails.com",
+      "source": "tech",
+      "tag": "⬆️ 14 points",
+      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/"
+    },
+    {
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "hot": "2.9m",
+      "desc": "crypto.news",
+      "source": "tech",
+      "tag": "⬆️ 63 points",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "hot": "2.8m",
+      "desc": "gist.github.com",
+      "source": "tech",
+      "tag": "⬆️ 1304 points",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "hot": "2.8m",
+      "desc": "twitter.com",
+      "source": "tech",
+      "tag": "⬆️ 1146 points",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+    },
+    {
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 21 points",
+      "url": "https://github.com/cl3m/swift-native"
+    },
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "hot": "2.8m",
+      "desc": "openwall.com",
+      "source": "tech",
+      "tag": "⬆️ 649 points",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    },
+    {
+      "title": "What's New in Ruby 4.1",
+      "hot": "2.8m",
+      "desc": "nithinbekal.com",
+      "source": "tech",
+      "tag": "⬆️ 240 points",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/"
+    },
+    {
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "hot": "2.8m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 42 points",
+      "url": "https://news.ycombinator.com/item?id=51048950"
+    },
+    {
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "hot": "2.7m",
+      "desc": "science.org",
+      "source": "tech",
+      "tag": "⬆️ 41 points",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh"
+    },
+    {
+      "title": "How Perplexity made sessions faster",
+      "hot": "2.7m",
+      "desc": "perplexity.ai",
+      "source": "tech",
+      "tag": "⬆️ 21 points",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"
+    },
+    {
+      "title": "Anacron was backdoored, what now",
+      "hot": "2.7m",
+      "desc": "codon.org.uk",
+      "source": "tech",
+      "tag": "⬆️ 167 points",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
     }
   ],
   "space": [
@@ -285,172 +447,10 @@
       "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
     }
   ],
-  "tech": [
-    {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "hot": "3.0m",
-      "desc": "semafor.com",
-      "source": "tech",
-      "tag": "⬆️ 1455 points",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "hot": "3.0m",
-      "desc": "twitter.com",
-      "source": "tech",
-      "tag": "⬆️ 367 points",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
-    },
-    {
-      "title": "What's New in Ruby 4.1",
-      "hot": "3.0m",
-      "desc": "nithinbekal.com",
-      "source": "tech",
-      "tag": "⬆️ 128 points",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/"
-    },
-    {
-      "title": "Getting Started with Open Models",
-      "hot": "3.0m",
-      "desc": "gist.github.com",
-      "source": "tech",
-      "tag": "⬆️ 974 points",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "hot": "2.9m",
-      "desc": "openwall.com",
-      "source": "tech",
-      "tag": "⬆️ 502 points",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "hot": "2.9m",
-      "desc": "calif.io",
-      "source": "tech",
-      "tag": "⬆️ 275 points",
-      "url": "https://calif.io/research/airdrop"
-    },
-    {
-      "title": "Zerotier Data Security Incident",
-      "hot": "2.9m",
-      "desc": "status.zerotier.com",
-      "source": "tech",
-      "tag": "⬆️ 94 points",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB"
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "hot": "2.9m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 1240 points",
-      "url": "https://news.ycombinator.com/item?id=51039205"
-    },
-    {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "hot": "2.9m",
-      "desc": "ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 1 points",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure"
-    },
-    {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "hot": "2.9m",
-      "desc": "regolith-desktop.com",
-      "source": "tech",
-      "tag": "⬆️ 15 points",
-      "url": "https://regolith-desktop.com/"
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "hot": "2.9m",
-      "desc": "jeffgeerling.com",
-      "source": "tech",
-      "tag": "⬆️ 487 points",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
-    },
-    {
-      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "hot": "2.8m",
-      "desc": "reuters.com",
-      "source": "tech",
-      "tag": "⬆️ 798 points",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "hot": "2.8m",
-      "desc": "meetevenlab.vercel.app",
-      "source": "tech",
-      "tag": "⬆️ 21 points",
-      "url": "https://meetevenlab.vercel.app/"
-    },
-    {
-      "title": "Anacron was backdoored, what now",
-      "hot": "2.8m",
-      "desc": "codon.org.uk",
-      "source": "tech",
-      "tag": "⬆️ 38 points",
-      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
-    },
-    {
-      "title": "The hard problem of consciousness doesn't correlate with anything",
-      "hot": "2.8m",
-      "desc": "astralcodexten.com",
-      "source": "tech",
-      "tag": "⬆️ 253 points",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
-    },
-    {
-      "title": "Shellvetica",
-      "hot": "2.8m",
-      "desc": "eieio.games",
-      "source": "tech",
-      "tag": "⬆️ 1377 points",
-      "url": "https://eieio.games/shellvetica/"
-    },
-    {
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "hot": "2.8m",
-      "desc": "nsarchive.gwu.edu",
-      "source": "tech",
-      "tag": "⬆️ 248 points",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
-    },
-    {
-      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "hot": "2.7m",
-      "desc": "nytimes.com",
-      "source": "tech",
-      "tag": "⬆️ 173 points",
-      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
-    },
-    {
-      "title": "Roc is sans-io",
-      "hot": "2.7m",
-      "desc": "arjunbajaj.com",
-      "source": "tech",
-      "tag": "⬆️ 131 points",
-      "url": "https://arjunbajaj.com/roc-is-sans-io/"
-    },
-    {
-      "title": "Show HN: Say Sans – see how English sounds",
-      "hot": "2.7m",
-      "desc": "adam.am",
-      "source": "tech",
-      "tag": "⬆️ 219 points",
-      "url": "https://adam.am/saysans/"
-    }
-  ],
   "github": [
     {
       "title": "the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms ",
-      "hot": "⭐ 24.4k",
+      "hot": "⭐ 24.6k",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "source": "github",
       "tag": "GitHub",
@@ -458,11 +458,19 @@
     },
     {
       "title": "21ar/open-ui: A curated collection of real-world UI interactions, motion pattern",
-      "hot": "⭐ 4.4k",
+      "hot": "⭐ 4.5k",
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/21ar/open-ui"
+    },
+    {
+      "title": "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Li",
+      "hot": "⭐ 4.2k",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "source": "github",
+      "tag": "Go",
+      "url": "https://github.com/yetone/alma"
     },
     {
       "title": "Bndrwe/bob: A 3D modeling, lighting and rendering engine for AI agents. One 1.25",
@@ -473,16 +481,8 @@
       "url": "https://github.com/Bndrwe/bob"
     },
     {
-      "title": "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Li",
-      "hot": "⭐ 3.0k",
-      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "source": "github",
-      "tag": "Go",
-      "url": "https://github.com/yetone/alma"
-    },
-    {
       "title": "PycKamil/skyfall: A local-first macOS computer-use agent powered by Gemma and Ap",
-      "hot": "⭐ 2.8k",
+      "hot": "⭐ 2.9k",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the",
       "source": "github",
       "tag": "Swift",
@@ -498,7 +498,7 @@
     },
     {
       "title": "cvhris144/uncensored-ai-photo-video-generators: Completely uncensored AI image &",
-      "hot": "⭐ 2.2k",
+      "hot": "⭐ 2.4k",
       "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk",
       "source": "github",
       "tag": "GitHub",
@@ -521,14 +521,6 @@
       "url": "https://github.com/Sudhendra/pretrain-index"
     },
     {
-      "title": "vunokfertoas/codex-jailbreak: Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 ",
-      "hot": "⭐ 1.6k",
-      "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/vunokfertoas/codex-jailbreak"
-    },
-    {
       "title": "RitOnchain/opentick: Open-source TradingView alternative in one native binary, w",
       "hot": "⭐ 1.6k",
       "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
@@ -537,20 +529,12 @@
       "url": "https://github.com/RitOnchain/opentick"
     },
     {
-      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop: LokoSpace AI Desktop | Forward Deployed",
-      "hot": "⭐ 1.3k",
-      "desc": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins wi",
+      "title": "vunokfertoas/codex-jailbreak: Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 ",
+      "hot": "⭐ 1.6k",
+      "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
       "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"
-    },
-    {
-      "title": "farmerjiang/Cyber-Museum-Zihan-Meng: 赛博博物馆展品——孟子涵",
-      "hot": "⭐ 1.3k",
-      "desc": "赛博博物馆展品——孟子涵",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng"
+      "tag": "Python",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak"
     },
     {
       "title": "whstudio123/ChipCell: A single-chip LTE base station on ESP32-S31. One microcont",
@@ -561,12 +545,28 @@
       "url": "https://github.com/whstudio123/ChipCell"
     },
     {
+      "title": "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ",
+      "hot": "⭐ 1.2k",
+      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/adaptyteam/paywall-expert"
+    },
+    {
       "title": "khang99kl/ai-pentest: AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、S",
       "hot": "⭐ 1.2k",
       "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/khang99kl/ai-pentest"
+    },
+    {
+      "title": "qybaihe/skyphone: Talk to your Android phone: a single-binary Rust CLI that stre",
+      "hot": "⭐ 1.1k",
+      "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and ",
+      "source": "github",
+      "tag": "Rust",
+      "url": "https://github.com/qybaihe/skyphone"
     }
   ]
 }
