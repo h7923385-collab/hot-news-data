@@ -2,11 +2,75 @@
   "data": [
     {
       "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 26 💬 22",
+      "hot": "❤️ 31 💬 25",
       "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
       "source": "dev",
       "tag": "codenewbie,  career",
       "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
+    },
+    {
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "hot": "❤️ 23 💬 14",
+      "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "source": "dev",
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5"
+    },
+    {
+      "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
+      "hot": "❤️ 11 💬 2",
+      "desc": "nvdriver is an MIT-licensed Rust kernel driver for NVIDIA GPUs. In early alpha it serves Gemma 4 E2B on a 4 GB laptop GP",
+      "source": "dev",
+      "tag": "gemma,  nvidia",
+      "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74"
+    },
+    {
+      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
+      "hot": "❤️ 9 💬 0",
+      "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
+      "source": "dev",
+      "tag": "typescript,  mlflow",
+      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
+    },
+    {
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "hot": "❤️ 47 💬 9",
+      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "source": "dev",
+      "tag": "top7,  discuss",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2h45"
+    },
+    {
+      "title": "From AWS to Google Cloud: How MCP and Agentic AI Can Transform Cloud Migration",
+      "hot": "❤️ 15 💬 1",
+      "desc": "Cloud migration is no longer just about moving virtual machines, databases, storage, and...",
+      "source": "dev",
+      "tag": "cloud,  googlecloud",
+      "url": "https://dev.to/gde/from-aws-to-google-cloud-how-mcp-and-agentic-ai-can-transform-cloud-migration-4mjc"
+    },
+    {
+      "title": "Ditch cAdvisor & node_exporter: OpenTelemetry, Container Network Analysis & Resident SSH TUI in Dockeretior v1.6",
+      "hot": "❤️ 13 💬 1",
+      "desc": "Replace cAdvisor and node_exporter with one static Go binary: headless OpenTelemetry/Prometheus metrics on :8080, pure-G",
+      "source": "dev",
+      "tag": "docker,  opentelemetry",
+      "url": "https://dev.to/gde/ditch-cadvisor-nodeexporter-opentelemetry-container-network-analysis-resident-ssh-tui-in-3h38"
+    },
+    {
+      "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
+      "hot": "❤️ 11 💬 0",
+      "desc": "Note What you'll learn: How to build Hands-Free Voice Commands and Live In-Character NPC Chat using...",
+      "source": "dev",
+      "tag": "gemma,  webgpu",
+      "url": "https://dev.to/gde/hands-free-voice-commands-live-npc-chat-in-a-3d-browser-rpg-with-local-webai-gemma-4-webgpu-4eij"
+    },
+    {
+      "title": "Coloquei prompts para evoluir no Google Cloud, e uma única reflexão deu o mesmo resultado",
+      "hot": "❤️ 15 💬 0",
+      "desc": "Gastei cerca de US$ 60 testando algoritmos evolutivos em prompts do Gemini (em inglês e em...",
+      "source": "dev",
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/gde/coloquei-prompts-para-evoluir-no-google-cloud-e-uma-unica-reflexao-deu-o-mesmo-resultado-41b1"
     },
     {
       "title": "AI made Internet more accessible",
@@ -18,7 +82,7 @@
     },
     {
       "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
-      "hot": "❤️ 19 💬 8",
+      "hot": "❤️ 21 💬 8",
       "desc": "A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, ",
       "source": "dev",
       "tag": "googlecloud,  firebase",
@@ -50,19 +114,11 @@
     },
     {
       "title": "We're Using StoreString on the Wire Here",
-      "hot": "❤️ 21 💬 42",
+      "hot": "❤️ 31 💬 42",
       "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
       "source": "dev",
       "tag": "smalltalk,  ai",
       "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051"
-    },
-    {
-      "title": "Your WebMCP Tool List Is Empty. Is It Too Early to Look?",
-      "hot": "❤️ 22 💬 14",
-      "desc": "Open a palette editor. Its sliders work. Ask for the page's tools a moment later and you find two:...",
-      "source": "dev",
-      "tag": "webdev,  javascript",
-      "url": "https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h"
     },
     {
       "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
@@ -74,7 +130,7 @@
     },
     {
       "title": "My Browser Tool Accepted 0%. The Preview Stayed at 75%.",
-      "hot": "❤️ 22 💬 22",
+      "hot": "❤️ 22 💬 23",
       "desc": "Set a swatch preview to 60% opacity and it changes. Set it to 1% and it changes. Set it to 0% and the...",
       "source": "dev",
       "tag": "javascript,  webdev",
@@ -103,63 +159,7 @@
       "source": "dev",
       "tag": "vibecoding,  ai",
       "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac"
-    },
-    {
-      "title": "Welcome Thread - v407",
-      "hot": "❤️ 97 💬 321",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/devteam/welcome-thread-v407-473i"
-    },
-    {
-      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
-      "hot": "❤️ 258 💬 129",
-      "desc": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...",
-      "source": "dev",
-      "tag": "discuss,  community",
-      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
-    },
-    {
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 104 💬 17",
-      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
-      "source": "dev",
-      "tag": "top7,  discuss",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91"
-    },
-    {
-      "title": "What Happens When 1,000 People Show Up?",
-      "hot": "❤️ 42 💬 16",
-      "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
-      "source": "dev",
-      "tag": "codenewbie,  webperf",
-      "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m"
-    },
-    {
-      "title": "Auditing encrypted VPC traffic with VPC Flow Logs encryption_details and jq",
-      "hot": "❤️ 10 💬 4",
-      "desc": "Control-plane checks - like auditing Private Google Access settings, firewall rules, or Cloud NAT...",
-      "source": "dev",
-      "tag": "googlecloud,  networking",
-      "url": "https://dev.to/googlecloud/auditing-encrypted-vpc-traffic-with-vpc-flow-logs-encryptiondetails-and-jq-5flm"
-    },
-    {
-      "title": "Before Blaming a Docker Sandbox Policy, Count the Requests That Arrived",
-      "hot": "❤️ 23 💬 19",
-      "desc": "The client reported that it could not reach the receipt service. The service's counter stayed at one....",
-      "source": "dev",
-      "tag": "containers,  docker",
-      "url": "https://dev.to/gde/before-blaming-a-docker-sandbox-policy-count-the-requests-that-arrived-1n62"
-    },
-    {
-      "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
-      "hot": "❤️ 25 💬 20",
-      "desc": "Most developers treat AI coding agents like stateless chat windows. Every Monday morning, they paste...",
-      "source": "dev",
-      "tag": "ai,  google",
-      "url": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa"
     }
   ],
-  "updatedAt": "2026-12-29T11:22:29.578Z"
+  "updatedAt": "2026-12-29T18:57:17.676Z"
 }
