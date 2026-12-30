@@ -2,7 +2,7 @@
   "data": [
     {
       "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 38 💬 29",
+      "hot": "❤️ 44 💬 35",
       "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
       "source": "dev",
       "tag": "codenewbie,  career",
@@ -10,59 +10,35 @@
     },
     {
       "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
-      "hot": "❤️ 14 💬 7",
+      "hot": "❤️ 16 💬 8",
       "desc": "nvdriver is an MIT-licensed Rust kernel driver for NVIDIA GPUs. In early alpha it serves Gemma 4 E2B on a 4 GB laptop GP",
       "source": "dev",
       "tag": "gemma,  nvidia",
       "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74"
     },
     {
-      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
-      "hot": "❤️ 13 💬 2",
-      "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
-      "source": "dev",
-      "tag": "typescript,  mlflow",
-      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
-    },
-    {
       "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "hot": "❤️ 27 💬 19",
+      "hot": "❤️ 30 💬 31",
       "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
       "source": "dev",
       "tag": "ai,  googlecloud",
       "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5"
     },
     {
+      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
+      "hot": "❤️ 15 💬 4",
+      "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
+      "source": "dev",
+      "tag": "typescript,  mlflow",
+      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
+    },
+    {
       "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 56 💬 11",
+      "hot": "❤️ 63 💬 12",
       "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
       "source": "dev",
       "tag": "top7,  discuss",
       "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2h45"
-    },
-    {
-      "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
-      "hot": "❤️ 12 💬 1",
-      "desc": "Note What you'll learn: How to build Hands-Free Voice Commands and Live In-Character NPC Chat using...",
-      "source": "dev",
-      "tag": "gemma,  webgpu",
-      "url": "https://dev.to/gde/hands-free-voice-commands-live-npc-chat-in-a-3d-browser-rpg-with-local-webai-gemma-4-webgpu-4eij"
-    },
-    {
-      "title": "From AWS to Google Cloud: How MCP and Agentic AI Can Transform Cloud Migration",
-      "hot": "❤️ 16 💬 1",
-      "desc": "Cloud migration is no longer just about moving virtual machines, databases, storage, and...",
-      "source": "dev",
-      "tag": "cloud,  googlecloud",
-      "url": "https://dev.to/gde/from-aws-to-google-cloud-how-mcp-and-agentic-ai-can-transform-cloud-migration-4mjc"
-    },
-    {
-      "title": "Ditch cAdvisor & node_exporter: OpenTelemetry, Container Network Analysis & Resident SSH TUI in Dockeretior v1.6",
-      "hot": "❤️ 15 💬 1",
-      "desc": "Replace cAdvisor and node_exporter with one static Go binary: headless OpenTelemetry/Prometheus metrics on :8080, pure-G",
-      "source": "dev",
-      "tag": "docker,  opentelemetry",
-      "url": "https://dev.to/gde/ditch-cadvisor-nodeexporter-opentelemetry-container-network-analysis-resident-ssh-tui-in-3h38"
     },
     {
       "title": "I'm going on parental leave",
@@ -71,6 +47,30 @@
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
+    },
+    {
+      "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
+      "hot": "❤️ 13 💬 1",
+      "desc": "Note What you'll learn: How to build Hands-Free Voice Commands and Live In-Character NPC Chat using...",
+      "source": "dev",
+      "tag": "gemma,  webgpu",
+      "url": "https://dev.to/gde/hands-free-voice-commands-live-npc-chat-in-a-3d-browser-rpg-with-local-webai-gemma-4-webgpu-4eij"
+    },
+    {
+      "title": "From AWS to Google Cloud: How MCP and Agentic AI Can Transform Cloud Migration",
+      "hot": "❤️ 18 💬 1",
+      "desc": "Cloud migration is no longer just about moving virtual machines, databases, storage, and...",
+      "source": "dev",
+      "tag": "cloud,  googlecloud",
+      "url": "https://dev.to/gde/from-aws-to-google-cloud-how-mcp-and-agentic-ai-can-transform-cloud-migration-4mjc"
+    },
+    {
+      "title": "Ditch cAdvisor & node_exporter: OpenTelemetry, Container Network Analysis & Resident SSH TUI in Dockeretior v1.6",
+      "hot": "❤️ 17 💬 1",
+      "desc": "Replace cAdvisor and node_exporter with one static Go binary: headless OpenTelemetry/Prometheus metrics on :8080, pure-G",
+      "source": "dev",
+      "tag": "docker,  opentelemetry",
+      "url": "https://dev.to/gde/ditch-cadvisor-nodeexporter-opentelemetry-container-network-analysis-resident-ssh-tui-in-3h38"
     },
     {
       "title": "AI made Internet more accessible",
@@ -82,7 +82,7 @@
     },
     {
       "title": "Coloquei prompts para evoluir no Google Cloud, e uma única reflexão deu o mesmo resultado",
-      "hot": "❤️ 16 💬 0",
+      "hot": "❤️ 18 💬 0",
       "desc": "Gastei cerca de US$ 60 testando algoritmos evolutivos em prompts do Gemini (em inglês e em...",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -90,23 +90,15 @@
     },
     {
       "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
-      "hot": "❤️ 22 💬 8",
+      "hot": "❤️ 24 💬 8",
       "desc": "A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, ",
       "source": "dev",
       "tag": "googlecloud,  firebase",
       "url": "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm"
     },
     {
-      "title": "Why You Still Need to Understand Angular SSR in the Age of AI Agents",
-      "hot": "❤️ 17 💬 2",
-      "desc": "Let’s be honest: AI agents have gotten really good at writing code. Give an agent a prompt, and it...",
-      "source": "dev",
-      "tag": "angular,  webdev",
-      "url": "https://dev.to/gde/why-you-still-need-to-understand-angular-ssr-in-the-age-of-ai-agents-479p"
-    },
-    {
       "title": "We're Using StoreString on the Wire Here",
-      "hot": "❤️ 32 💬 47",
+      "hot": "❤️ 33 💬 47",
       "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
       "source": "dev",
       "tag": "smalltalk,  ai",
@@ -146,20 +138,28 @@
     },
     {
       "title": "What was your win this week!?",
-      "hot": "❤️ 80 💬 46",
+      "hot": "❤️ 81 💬 48",
       "desc": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a regular work week....",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-550e"
     },
     {
+      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+      "hot": "❤️ 258 💬 129",
+      "desc": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...",
+      "source": "dev",
+      "tag": "discuss,  community",
+      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la"
+    },
+    {
       "title": "Welcome Thread - v407",
-      "hot": "❤️ 102 💬 383",
+      "hot": "❤️ 111 💬 409",
       "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
       "source": "dev",
       "tag": "welcome",
       "url": "https://dev.to/devteam/welcome-thread-v407-473i"
     }
   ],
-  "updatedAt": "2026-12-30T06:54:17.577Z"
+  "updatedAt": "2026-12-30T14:45:15.934Z"
 }
