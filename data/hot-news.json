@@ -1,46 +1,38 @@
 {
-  "updatedAt": "2026-12-29T18:57:17.676Z",
+  "updatedAt": "2026-12-30T00:00:56.605Z",
   "source": "live",
   "dev": [
     {
       "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 31 💬 25",
+      "hot": "❤️ 31 💬 26",
       "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
       "source": "dev",
       "tag": "codenewbie,  career",
       "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
     },
     {
-      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "hot": "❤️ 23 💬 14",
-      "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
-      "source": "dev",
-      "tag": "ai,  googlecloud",
-      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5"
-    },
-    {
       "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
-      "hot": "❤️ 11 💬 2",
+      "hot": "❤️ 13 💬 6",
       "desc": "nvdriver is an MIT-licensed Rust kernel driver for NVIDIA GPUs. In early alpha it serves Gemma 4 E2B on a 4 GB laptop GP",
       "source": "dev",
       "tag": "gemma,  nvidia",
       "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74"
     },
     {
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "hot": "❤️ 26 💬 17",
+      "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "source": "dev",
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5"
+    },
+    {
       "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
-      "hot": "❤️ 9 💬 0",
+      "hot": "❤️ 12 💬 2",
       "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
       "source": "dev",
       "tag": "typescript,  mlflow",
       "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
-    },
-    {
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 47 💬 9",
-      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
-      "source": "dev",
-      "tag": "top7,  discuss",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2h45"
     },
     {
       "title": "From AWS to Google Cloud: How MCP and Agentic AI Can Transform Cloud Migration",
@@ -51,8 +43,16 @@
       "url": "https://dev.to/gde/from-aws-to-google-cloud-how-mcp-and-agentic-ai-can-transform-cloud-migration-4mjc"
     },
     {
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "hot": "❤️ 50 💬 10",
+      "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
+      "source": "dev",
+      "tag": "top7,  discuss",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-2h45"
+    },
+    {
       "title": "Ditch cAdvisor & node_exporter: OpenTelemetry, Container Network Analysis & Resident SSH TUI in Dockeretior v1.6",
-      "hot": "❤️ 13 💬 1",
+      "hot": "❤️ 14 💬 1",
       "desc": "Replace cAdvisor and node_exporter with one static Go binary: headless OpenTelemetry/Prometheus metrics on :8080, pure-G",
       "source": "dev",
       "tag": "docker,  opentelemetry",
@@ -60,7 +60,7 @@
     },
     {
       "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
-      "hot": "❤️ 11 💬 0",
+      "hot": "❤️ 11 💬 1",
       "desc": "Note What you'll learn: How to build Hands-Free Voice Commands and Live In-Character NPC Chat using...",
       "source": "dev",
       "tag": "gemma,  webgpu",
@@ -69,18 +69,10 @@
     {
       "title": "Coloquei prompts para evoluir no Google Cloud, e uma única reflexão deu o mesmo resultado",
       "hot": "❤️ 15 💬 0",
-      "desc": "Gastei cerca de US$ 60 testando algoritmos evolutivos em prompts do Gemini (em inglês e em...",
+      "desc": "Gastei cerca de US$ 60 testando algoritmos evolutivos em prompts do Gemini (em ingl��s e em...",
       "source": "dev",
       "tag": "ai,  googlecloud",
       "url": "https://dev.to/gde/coloquei-prompts-para-evoluir-no-google-cloud-e-uma-unica-reflexao-deu-o-mesmo-resultado-41b1"
-    },
-    {
-      "title": "AI made Internet more accessible",
-      "hot": "❤️ 6 💬 2",
-      "desc": "Google AI Overview has been around for a while already. Most of the users read the AI summary at the...",
-      "source": "dev",
-      "tag": "webdev,  a11y",
-      "url": "https://dev.to/gdg/ai-made-internet-more-accessible-5dcd"
     },
     {
       "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
@@ -91,20 +83,20 @@
       "url": "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm"
     },
     {
-      "title": "What was your win this week!?",
-      "hot": "❤️ 78 💬 45",
-      "desc": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a regular work week....",
-      "source": "dev",
-      "tag": "weeklyretro",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-550e"
-    },
-    {
       "title": "I'm going on parental leave",
-      "hot": "❤️ 210 💬 46",
+      "hot": "❤️ 211 💬 46",
       "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
+    },
+    {
+      "title": "AI made Internet more accessible",
+      "hot": "❤️ 7 💬 5",
+      "desc": "Google AI Overview has been around for a while already. Most of the users read the AI summary at the...",
+      "source": "dev",
+      "tag": "webdev,  a11y",
+      "url": "https://dev.to/gdg/ai-made-internet-more-accessible-5dcd"
     },
     {
       "title": "Why You Still Need to Understand Angular SSR in the Age of AI Agents",
@@ -116,19 +108,11 @@
     },
     {
       "title": "We're Using StoreString on the Wire Here",
-      "hot": "❤️ 31 💬 42",
+      "hot": "❤️ 32 💬 48",
       "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
       "source": "dev",
       "tag": "smalltalk,  ai",
       "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051"
-    },
-    {
-      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
-      "hot": "❤️ 25 💬 35",
-      "desc": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the",
-      "source": "dev",
-      "tag": "gemma,  adk",
-      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4"
     },
     {
       "title": "My Browser Tool Accepted 0%. The Preview Stayed at 75%.",
@@ -161,171 +145,65 @@
       "source": "dev",
       "tag": "vibecoding,  ai",
       "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac"
-    }
-  ],
-  "tech": [
-    {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "hot": "3.0m",
-      "desc": "blog.google",
-      "source": "tech",
-      "tag": "⬆️ 1022 points",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
-      "title": "Europe's Electricity, Live",
-      "hot": "3.0m",
-      "desc": "380kv.eu",
-      "source": "tech",
-      "tag": "⬆️ 199 points",
-      "url": "https://380kv.eu/"
+      "title": "What was your win this week!?",
+      "hot": "❤️ 80 💬 46",
+      "desc": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a regular work week....",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-550e"
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "hot": "3.0m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 258 points",
-      "url": "https://github.com/simeronAI/marlin"
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "hot": "3.0m",
-      "desc": "notebookcheck.net",
-      "source": "tech",
-      "tag": "⬆️ 569 points",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
-    },
-    {
-      "title": "Building language models from scratch [video]",
-      "hot": "2.9m",
-      "desc": "media.ccc.de",
-      "source": "tech",
-      "tag": "⬆️ 113 points",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
-    },
-    {
-      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 39 points",
-      "url": "https://github.com/kpdyer/dualcoll"
-    },
-    {
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "hot": "2.9m",
-      "desc": "kantiai.com",
-      "source": "tech",
-      "tag": "⬆️ 155 points",
-      "url": "https://kantiai.com/"
-    },
-    {
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 209 points",
-      "url": "https://github.com/constantterm/gln"
-    },
-    {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "hot": "2.9m",
-      "desc": "twitter.com",
-      "source": "tech",
-      "tag": "⬆️ 608 points",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
-    },
-    {
-      "title": "Times the US military tried to shoot down the planet Venus",
-      "hot": "2.9m",
-      "desc": "news.txst.edu",
-      "source": "tech",
-      "tag": "⬆️ 267 points",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html"
-    },
-    {
-      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-      "hot": "2.9m",
-      "desc": "osano.ai",
-      "source": "tech",
-      "tag": "⬆️ 23 points",
-      "url": "https://osano.ai/words/anthropic-is-evil"
-    },
-    {
-      "title": "Removing a fraud prevention test from Claude",
-      "hot": "2.8m",
-      "desc": "support.claude.com",
-      "source": "tech",
-      "tag": "⬆️ 1048 points",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-    },
-    {
-      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "hot": "2.8m",
-      "desc": "thinkingmachines.ai",
-      "source": "tech",
-      "tag": "⬆️ 139 points",
-      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
-    },
-    {
-      "title": "F/OSS Comics #18: The Birth of 386BSD",
-      "hot": "2.8m",
-      "desc": "fosscomics.com",
-      "source": "tech",
-      "tag": "⬆️ 36 points",
-      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/"
-    },
-    {
-      "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
-      "hot": "2.8m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 49 points",
-      "url": "https://github.com/everettjf/PocketNT"
-    },
-    {
-      "title": "OpenRouter for Uncensored Models",
-      "hot": "2.8m",
-      "desc": "openuncensored.com",
-      "source": "tech",
-      "tag": "⬆️ 648 points",
-      "url": "https://openuncensored.com"
-    },
-    {
-      "title": "Building a C++ Build System with C++ Modules Support",
-      "hot": "2.8m",
-      "desc": "ozgurakkurt.com",
-      "source": "tech",
-      "tag": "⬆️ 10 points",
-      "url": "https://ozgurakkurt.com/blog/cpp-build-system/"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "hot": "2.7m",
-      "desc": "theverge.com",
-      "source": "tech",
-      "tag": "⬆️ 501 points",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
-    },
-    {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "hot": "2.7m",
-      "desc": "blog.github.com",
-      "source": "tech",
-      "tag": "⬆️ 15 points",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
-    },
-    {
-      "title": "Counting large numbers of events in small floating point registers",
-      "hot": "2.7m",
-      "desc": "dotat.at",
-      "source": "tech",
-      "tag": "⬆️ 19 points",
-      "url": "https://dotat.at/@/2026-12-02-approx-count.html"
+      "title": "Welcome Thread - v407",
+      "hot": "❤️ 100 💬 366",
+      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
+      "source": "dev",
+      "tag": "welcome",
+      "url": "https://dev.to/devteam/welcome-thread-v407-473i"
     }
   ],
   "space": [
+    {
+      "title": "ISS Cooling Loop B Back in Operation",
+      "hot": "12/29",
+      "desc": "After a third spacewalk today, external Cooling Loop B is fully back in operation at the International Space Station. NASA’s Anil Menon and the Canadi",
+      "source": "space",
+      "tag": "SpacePolicyOnline.com",
+      "url": "https://spacepolicyonline.com/news/iss-cooling-loop-b-back-in-operation/"
+    },
+    {
+      "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+      "hot": "12/29",
+      "desc": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed…\nThe post SpaceX unveils 605-satellite Lunarlink n",
+      "source": "space",
+      "tag": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/"
+    },
+    {
+      "title": "Successful spacewalk complete; replacement coolant pump up and running",
+      "hot": "12/29",
+      "desc": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed ",
+      "source": "space",
+      "tag": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
+    },
+    {
+      "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+      "hot": "12/29",
+      "desc": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral. ",
+      "source": "space",
+      "tag": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/"
+    },
+    {
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "hot": "12/29",
+      "desc": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/inde",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
+    },
     {
       "title": "SLS for Artemis III Heads to Pad for Testing",
       "hot": "12/29",
@@ -405,52 +283,174 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+    }
+  ],
+  "tech": [
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "hot": "3.0m",
+      "desc": "wakefield.co",
+      "source": "tech",
+      "tag": "⬆️ 574 points",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
     },
     {
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "hot": "12/28",
-      "desc": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely be",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+      "title": "Ask HN: Best short but information dense books?",
+      "hot": "3.0m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 211 points",
+      "url": "https://news.ycombinator.com/item?id=51109767"
     },
     {
-      "title": "Avio Completes Third and Final Vega C Mission of 2026",
-      "hot": "12/28",
-      "desc": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Ital",
-      "source": "space",
-      "tag": "European Spaceflight",
-      "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/"
+      "title": "Why is everyone making the same game?",
+      "hot": "3.0m",
+      "desc": "hkattelu.com",
+      "source": "tech",
+      "tag": "⬆️ 164 points",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
     },
     {
-      "title": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
-      "hot": "12/28",
-      "desc": "On 1 December, the regional government of Castilla-La Mancha announced its backing for the proposed €220 million Alcaraz Space Lab development in inla",
-      "source": "space",
-      "tag": "European Spaceflight",
-      "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/"
+      "title": "Unauthorized exfiltration from a testing environment",
+      "hot": "3.0m",
+      "desc": "blog.google",
+      "source": "tech",
+      "tag": "⬆️ 1472 points",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "hot": "12/28",
-      "desc": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "hot": "2.9m",
+      "desc": "krebsonsecurity.com",
+      "source": "tech",
+      "tag": "⬆️ 25 points",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
     },
     {
-      "title": "Counting Down to 2027: Four",
-      "hot": "12/28",
-      "desc": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "source": "space",
-      "tag": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
+      "title": "Europe's Electricity, Live",
+      "hot": "2.9m",
+      "desc": "380kv.eu",
+      "source": "tech",
+      "tag": "⬆️ 538 points",
+      "url": "https://380kv.eu/"
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "hot": "2.9m",
+      "desc": "mainichi.jp",
+      "source": "tech",
+      "tag": "⬆️ 114 points",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "hot": "2.9m",
+      "desc": "openwall.com",
+      "source": "tech",
+      "tag": "⬆️ 127 points",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    },
+    {
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "hot": "2.9m",
+      "desc": "shkspr.mobi",
+      "source": "tech",
+      "tag": "⬆️ 46 points",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
+    },
+    {
+      "title": "String operations are evil, pick a better data structure instead",
+      "hot": "2.9m",
+      "desc": "boppreh.com",
+      "source": "tech",
+      "tag": "⬆️ 47 points",
+      "url": "https://boppreh.com/strings"
+    },
+    {
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "hot": "2.9m",
+      "desc": "media.ccc.de",
+      "source": "tech",
+      "tag": "⬆️ 122 points",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "hot": "2.8m",
+      "desc": "serce.me",
+      "source": "tech",
+      "tag": "⬆️ 55 points",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+    },
+    {
+      "title": "Using Merkle trees as a final line of defense and a challenge",
+      "hot": "2.8m",
+      "desc": "blog.magnolia-ca.eu",
+      "source": "tech",
+      "tag": "⬆️ 53 points",
+      "url": "https://blog.magnolia-ca.eu/signer/"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 420 points",
+      "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+      "title": "EWM – Emacs Wayland Manager",
+      "hot": "2.8m",
+      "desc": "codeberg.org",
+      "source": "tech",
+      "tag": "⬆️ 91 points",
+      "url": "https://codeberg.org/ezemtsov/ewm"
+    },
+    {
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "hot": "2.8m",
+      "desc": "boingboing.net",
+      "source": "tech",
+      "tag": "⬆️ 318 points",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "hot": "2.8m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 282 points",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+      "hot": "2.7m",
+      "desc": "pentester.ca",
+      "source": "tech",
+      "tag": "⬆️ 70 points",
+      "url": "https://pentester.ca/blog/troomi"
+    },
+    {
+      "title": "TexFont: A font that typesets LaTeX",
+      "hot": "2.7m",
+      "desc": "theblazehen.github.io",
+      "source": "tech",
+      "tag": "⬆️ 39 points",
+      "url": "https://theblazehen.github.io/texfont/"
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "hot": "2.7m",
+      "desc": "media.ccc.de",
+      "source": "tech",
+      "tag": "⬆️ 229 points",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
     }
   ],
   "github": [
     {
       "title": "fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, wr",
-      "hot": "⭐ 11.9k",
+      "hot": "⭐ 12.0k",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "source": "github",
       "tag": "Rust",
@@ -466,7 +466,7 @@
     },
     {
       "title": "anomalyco/bloodshot: A code-first film studio written in Blood",
-      "hot": "⭐ 6.7k",
+      "hot": "⭐ 6.8k",
       "desc": "A code-first film studio written in Blood",
       "source": "github",
       "tag": "C",
@@ -474,19 +474,11 @@
     },
     {
       "title": "context-dot-dev/blood-browser: A headless browser written from scratch in Blood:",
-      "hot": "⭐ 4.8k",
+      "hot": "⭐ 4.9k",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "source": "github",
       "tag": "JavaScript",
       "url": "https://github.com/context-dot-dev/blood-browser"
-    },
-    {
-      "title": "User-fpj/-NSFW-AI-Image-Video-Generator:  2026 reviews and comparisons of AI com",
-      "hot": "⭐ 3.4k",
-      "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, p",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
     },
     {
       "title": "LiteLoaderCC/LiteloaderCC: 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
@@ -498,11 +490,19 @@
     },
     {
       "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine: A",
-      "hot": "⭐ 2.3k",
+      "hot": "⭐ 2.4k",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "source": "github",
       "tag": "C++",
       "url": "https://github.com/everettjf/PocketNT"
+    },
+    {
+      "title": "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 ap",
+      "hot": "⭐ 2.2k",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "source": "github",
+      "tag": "C",
+      "url": "https://github.com/zhinea/tinydroid"
     },
     {
       "title": "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio t",
@@ -514,19 +514,11 @@
     },
     {
       "title": "rysana-os/ftlc: FTLC is a C and C++ compiler",
-      "hot": "⭐ 2.0k",
+      "hot": "⭐ 2.1k",
       "desc": "FTLC is a C and C++ compiler",
       "source": "github",
       "tag": "C++",
       "url": "https://github.com/rysana-os/ftlc"
-    },
-    {
-      "title": "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 ap",
-      "hot": "⭐ 2.0k",
-      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/zhinea/tinydroid"
     },
     {
       "title": "canaone-ca/canada-one: Explore nine mini apps for life in Canada, with English a",
@@ -554,19 +546,27 @@
     },
     {
       "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, ",
-      "hot": "⭐ 1.4k",
+      "hot": "⭐ 1.5k",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "source": "github",
       "tag": "Kotlin",
       "url": "https://github.com/NarYuki/Droidmony"
     },
     {
-      "title": "khang99kl/ai-pentest: ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被",
+      "title": "constantterm/gln: ",
       "hot": "⭐ 1.3k",
-      "desc": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, A",
+      "desc": "constantterm/gln",
+      "source": "github",
+      "tag": "Lean",
+      "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "title": "adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ",
+      "hot": "⭐ 1.3k",
+      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
       "source": "github",
       "tag": "Python",
-      "url": "https://github.com/khang99kl/ai-pentest"
+      "url": "https://github.com/adaptyteam/paywall-expert"
     }
   ]
 }
