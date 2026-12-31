@@ -1,24 +1,48 @@
 {
   "data": [
     {
-      "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
-      "hot": "❤️ 16 💬 1",
-      "desc": "nvdriver, a clean-room Rust kernel driver, served Gemma 4 E2B at the same speed as NVIDIA's own driver on an RTX 3050, w",
-      "source": "dev",
-      "tag": "gemma,  nvidia",
-      "url": "https://dev.to/gde/a-rust-gpu-driver-against-nvidias-own-gemma-4-on-an-rtx-3050-side-by-side-57lj"
-    },
-    {
       "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 46 💬 41",
+      "hot": "❤️ 50 💬 69",
       "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
       "source": "dev",
       "tag": "codenewbie,  career",
       "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
     },
     {
+      "title": "When Should a Local Agent Test Write MLflow Feedback?",
+      "hot": "❤️ 9 💬 0",
+      "desc": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
+      "source": "dev",
+      "tag": "typescript,  testing",
+      "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc"
+    },
+    {
+      "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
+      "hot": "❤️ 18 💬 3",
+      "desc": "nvdriver, a clean-room Rust kernel driver, served Gemma 4 E2B at the same speed as NVIDIA's own driver on an RTX 3050, w",
+      "source": "dev",
+      "tag": "gemma,  nvidia",
+      "url": "https://dev.to/gde/a-rust-gpu-driver-against-nvidias-own-gemma-4-on-an-rtx-3050-side-by-side-57lj"
+    },
+    {
+      "title": "Prompt Pad: How AI Actually Writes a Response",
+      "hot": "❤️ 8 💬 0",
+      "desc": "When you send a prompt, AI doesn't write its answer all at once. It builds it piece by piece.  In...",
+      "source": "dev",
+      "tag": "ai,  llm",
+      "url": "https://blog.mlh.com/prompt-pad-how-ai-actually-writes-a-response-50da"
+    },
+    {
+      "title": "A Local Decision Model on the Intel Xe GPU You Already Have",
+      "hot": "❤️ 11 💬 0",
+      "desc": "Gemma 4 E2B answers three fixed-choice questions about a support ticket in half a second on a laptop's Intel Iris Xe GPU",
+      "source": "dev",
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/a-local-decision-model-on-the-intel-xe-gpu-you-already-have-ml1"
+    },
+    {
       "title": "A Clean MLflow Preview Can Still Hide the Original Input",
-      "hot": "❤️ 13 💬 4",
+      "hot": "❤️ 14 💬 4",
       "desc": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
       "source": "dev",
       "tag": "typescript,  mlflow",
@@ -26,7 +50,7 @@
     },
     {
       "title": "Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉",
-      "hot": "❤️ 77 💬 14",
+      "hot": "❤️ 95 💬 20",
       "desc": "As 2026 comes to a close, we want to celebrate the year with the people who made it what it was: you!...",
       "source": "dev",
       "tag": "devchallenge,  newyearchallenge",
@@ -34,7 +58,7 @@
     },
     {
       "title": "Welcome Thread - v408",
-      "hot": "❤️ 20 💬 50",
+      "hot": "❤️ 30 💬 80",
       "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
       "source": "dev",
       "tag": "welcome",
@@ -49,16 +73,8 @@
       "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74"
     },
     {
-      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
-      "hot": "❤️ 17 💬 10",
-      "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
-      "source": "dev",
-      "tag": "typescript,  mlflow",
-      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
-    },
-    {
       "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "hot": "❤️ 32 💬 35",
+      "hot": "❤️ 32 💬 36",
       "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -74,7 +90,7 @@
     },
     {
       "title": "Top 7 Featured DEV Posts of the Week",
-      "hot": "❤️ 65 💬 12",
+      "hot": "❤️ 66 💬 12",
       "desc": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favorite posts from the...",
       "source": "dev",
       "tag": "top7,  discuss",
@@ -130,36 +146,20 @@
     },
     {
       "title": "We're Using StoreString on the Wire Here",
-      "hot": "❤️ 34 💬 47",
+      "hot": "❤️ 34 💬 48",
       "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
       "source": "dev",
       "tag": "smalltalk,  ai",
       "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051"
     },
     {
-      "title": "What was your win this week?!",
-      "hot": "❤️ 112 💬 68",
-      "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
+      "hot": "❤️ 17 💬 10",
+      "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
       "source": "dev",
-      "tag": "weeklyretro",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1"
-    },
-    {
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "hot": "❤️ 67 💬 115",
-      "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sour",
-      "source": "dev",
-      "tag": "ai,  programming",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
-    },
-    {
-      "title": "You don't have to want to be a developer to build something anymore 🛠️",
-      "hot": "❤️ 68 💬 47",
-      "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
-      "source": "dev",
-      "tag": "vibecoding,  ai",
-      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac"
+      "tag": "typescript,  mlflow",
+      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
     }
   ],
-  "updatedAt": "2026-12-31T08:04:48.758Z"
+  "updatedAt": "2026-12-31T16:33:35.470Z"
 }
