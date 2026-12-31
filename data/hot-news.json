@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:25:36.737Z",
+  "updatedAt": "2026-12-31T08:04:48.758Z",
   "source": "live",
   "dev": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 46 💬 39",
+      "hot": "❤️ 46 💬 41",
       "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
       "source": "dev",
       "tag": "codenewbie,  career",
@@ -20,35 +20,27 @@
     },
     {
       "title": "A Clean MLflow Preview Can Still Hide the Original Input",
-      "hot": "❤️ 13 💬 3",
+      "hot": "❤️ 13 💬 4",
       "desc": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
       "source": "dev",
       "tag": "typescript,  mlflow",
       "url": "https://dev.to/gde/a-clean-mlflow-preview-can-still-hide-the-original-input-921"
     },
     {
-      "title": "Welcome Thread - v408",
-      "hot": "❤️ 16 💬 34",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/devteam/welcome-thread-v408-4bk1"
-    },
-    {
       "title": "Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉",
-      "hot": "❤️ 64 💬 9",
+      "hot": "❤️ 77 💬 14",
       "desc": "As 2026 comes to a close, we want to celebrate the year with the people who made it what it was: you!...",
       "source": "dev",
       "tag": "devchallenge,  newyearchallenge",
       "url": "https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3"
     },
     {
-      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "hot": "❤️ 31 💬 34",
-      "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "title": "Welcome Thread - v408",
+      "hot": "❤️ 20 💬 50",
+      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
       "source": "dev",
-      "tag": "ai,  googlecloud",
-      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5"
+      "tag": "welcome",
+      "url": "https://dev.to/devteam/welcome-thread-v408-4bk1"
     },
     {
       "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
@@ -60,11 +52,19 @@
     },
     {
       "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
-      "hot": "❤️ 17 💬 9",
+      "hot": "❤️ 17 💬 10",
       "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
       "source": "dev",
       "tag": "typescript,  mlflow",
       "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
+    },
+    {
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "hot": "❤️ 32 💬 35",
+      "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "source": "dev",
+      "tag": "ai,  googlecloud",
+      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5"
     },
     {
       "title": "I'm going on parental leave",
@@ -132,7 +132,7 @@
     },
     {
       "title": "We're Using StoreString on the Wire Here",
-      "hot": "❤️ 33 💬 47",
+      "hot": "❤️ 34 💬 47",
       "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
       "source": "dev",
       "tag": "smalltalk,  ai",
@@ -164,6 +164,30 @@
     }
   ],
   "space": [
+    {
+      "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+      "hot": "12/31",
+      "desc": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a ",
+      "source": "space",
+      "tag": "European Spaceflight",
+      "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/"
+    },
+    {
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "hot": "12/31",
+      "desc": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Pictu",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "title": "Counting Down to 2027: One",
+      "hot": "12/31",
+      "desc": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "source": "space",
+      "tag": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+    },
     {
       "title": "2026 NASA Engineering & Safety Center Honor Awards",
       "hot": "12/30",
@@ -259,39 +283,15 @@
       "source": "space",
       "tag": "NASA",
       "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
-    },
-    {
-      "title": "SLS for Artemis III Heads to Pad for Testing",
-      "hot": "12/29",
-      "desc": "The familiar orange rocket left the Vehicle Assembly Building early Monday morning, and is now preparing for fueling tests in early January.",
-      "source": "space",
-      "tag": "Space Scout",
-      "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/"
-    },
-    {
-      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
-      "hot": "12/29",
-      "desc": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at V",
-      "source": "space",
-      "tag": "Spaceflight Now",
-      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/"
-    },
-    {
-      "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-      "hot": "12/29",
-      "desc": "The final days of 2026 will see a quiet launch manifest, with only three launches…\nThe post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2",
-      "source": "space",
-      "tag": "NASASpaceflight",
-      "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/"
     }
   ],
   "tech": [
     {
-      "title": "NIST – Cryptographic Algorithm Transitions",
+      "title": "Cryptographic Algorithm Transitions",
       "hot": "3.0m",
       "desc": "csrc.nist.gov",
       "source": "tech",
-      "tag": "⬆️ 253 points",
+      "tag": "⬆️ 533 points",
       "url": "https://csrc.nist.gov/projects/crypto-transitions"
     },
     {
@@ -299,158 +299,158 @@
       "hot": "3.0m",
       "desc": "ladybird.org",
       "source": "tech",
-      "tag": "⬆️ 899 points",
+      "tag": "⬆️ 1100 points",
       "url": "https://ladybird.org/posts/windows-alpha/"
+    },
+    {
+      "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+      "hot": "3.0m",
+      "desc": "symbolic.software",
+      "source": "tech",
+      "tag": "⬆️ 8 points",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
       "hot": "3.0m",
       "desc": "jonathanlhuang.com",
       "source": "tech",
-      "tag": "⬆️ 725 points",
+      "tag": "⬆️ 964 points",
       "url": "https://www.jonathanlhuang.com/llms/"
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "hot": "3.0m",
-      "desc": "metzdowd.com",
+      "title": "Computer, Please",
+      "hot": "2.9m",
+      "desc": "computerplease.dev",
       "source": "tech",
-      "tag": "⬆️ 130 points",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+      "tag": "⬆️ 166 points",
+      "url": "https://computerplease.dev/"
     },
     {
-      "title": "BBB(3, 3)  10 ↑↑↑ 3",
+      "title": "Shrooms.md – recreational drugs for your agent",
       "hot": "2.9m",
-      "desc": "nickdrozd.github.io",
+      "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 93 points",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
-    },
-    {
-      "title": "How to install Anubis on SteamOS",
-      "hot": "2.9m",
-      "desc": "xeiaso.net",
-      "source": "tech",
-      "tag": "⬆️ 52 points",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/"
+      "tag": "⬆️ 522 points",
+      "url": "https://github.com/xraymemory/shrooms.md"
     },
     {
       "title": "Down the USB-C rabbit hole",
       "hot": "2.9m",
       "desc": "chuck.is",
       "source": "tech",
-      "tag": "⬆️ 307 points",
+      "tag": "⬆️ 406 points",
       "url": "https://chuck.is/usb-c/"
     },
     {
-      "title": "The Most Important Question of the Post-AI Era",
-      "hot": "2.9m",
-      "desc": "fredgao.com",
-      "source": "tech",
-      "tag": "⬆️ 34 points",
-      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote"
-    },
-    {
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "hot": "2.9m",
-      "desc": "independent.co.uk",
-      "source": "tech",
-      "tag": "⬆️ 101 points",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
-    },
-    {
-      "title": "Running Windows NT on a PlayStation 2",
-      "hot": "2.9m",
-      "desc": "rgsilva.com",
-      "source": "tech",
-      "tag": "⬆️ 34 points",
-      "url": "https://rgsilva.com/blog/ps2-nt/"
-    },
-    {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "hot": "2.9m",
-      "desc": "chrs.wales",
-      "source": "tech",
-      "tag": "⬆️ 312 points",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
-    },
-    {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "hot": "2.8m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 390 points",
-      "url": "https://github.com/xraymemory/shrooms.md"
-    },
-    {
       "title": "Why I love Julia",
-      "hot": "2.8m",
+      "hot": "2.9m",
       "desc": "blog.ofdisorder.de",
       "source": "tech",
-      "tag": "⬆️ 35 points",
+      "tag": "⬆️ 145 points",
       "url": "https://blog.ofdisorder.de/blogs/006.html"
     },
     {
-      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-      "hot": "2.8m",
-      "desc": "core77.com",
-      "source": "tech",
-      "tag": "⬆️ 9 points",
-      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering"
-    },
-    {
-      "title": "Terminal Graphics Kit",
-      "hot": "2.8m",
-      "desc": "tgk.dev",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "hot": "2.9m",
+      "desc": "twitter.com",
       "source": "tech",
       "tag": "⬆️ 107 points",
-      "url": "https://www.tgk.dev/"
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
+    },
+    {
+      "title": "BBB(3, 3)  10 ↑↑↑ 3",
+      "hot": "2.9m",
+      "desc": "nickdrozd.github.io",
+      "source": "tech",
+      "tag": "⬆️ 159 points",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "hot": "2.9m",
+      "desc": "independent.co.uk",
+      "source": "tech",
+      "tag": "⬆️ 347 points",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
+      "hot": "2.8m",
+      "desc": "chrs.wales",
+      "source": "tech",
+      "tag": "⬆️ 393 points",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
     },
     {
       "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
       "hot": "2.8m",
       "desc": "media.ccc.de",
       "source": "tech",
-      "tag": "⬆️ 49 points",
+      "tag": "⬆️ 96 points",
       "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3"
     },
     {
-      "title": "Computer, Please",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
       "hot": "2.8m",
-      "desc": "computerplease.dev",
+      "desc": "fractalfir.github.io",
       "source": "tech",
-      "tag": "⬆️ 5 points",
-      "url": "https://computerplease.dev/"
+      "tag": "⬆️ 187 points",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html"
     },
     {
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "hot": "2.7m",
-      "desc": "twitter.com",
+      "title": "Terminal Graphics Kit",
+      "hot": "2.8m",
+      "desc": "tgk.dev",
       "source": "tech",
-      "tag": "⬆️ 29 points",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641"
+      "tag": "⬆️ 168 points",
+      "url": "https://www.tgk.dev/"
     },
     {
-      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
-      "hot": "2.7m",
-      "desc": "arxiv.org",
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "hot": "2.8m",
+      "desc": "core77.com",
       "source": "tech",
-      "tag": "⬆️ 93 points",
-      "url": "https://arxiv.org/abs/2612.40127"
+      "tag": "⬆️ 65 points",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering"
     },
     {
-      "title": "The stubborn genius of Theodore Major",
-      "hot": "2.7m",
-      "desc": "theguardian.com",
+      "title": "Running Windows NT on a PlayStation 2",
+      "hot": "2.8m",
+      "desc": "rgsilva.com",
       "source": "tech",
-      "tag": "⬆️ 74 points",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master"
+      "tag": "⬆️ 84 points",
+      "url": "https://rgsilva.com/blog/ps2-nt/"
+    },
+    {
+      "title": "We live in a poorly written sci-fi movie",
+      "hot": "2.7m",
+      "desc": "galshaya.com",
+      "source": "tech",
+      "tag": "⬆️ 123 points",
+      "url": "https://galshaya.com/sci-fi"
+    },
+    {
+      "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+      "hot": "2.7m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 26 points",
+      "url": "https://github.com/dndx/phantun"
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "hot": "2.7m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 1124 points",
+      "url": "https://news.ycombinator.com/item?id=51090202"
     }
   ],
   "github": [
     {
       "title": "fursonek/smooth: A bar, home panel, Start and window switcher for Windows 11, wr",
-      "hot": "⭐ 13.2k",
+      "hot": "⭐ 13.6k",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "source": "github",
       "tag": "Rust",
@@ -458,7 +458,7 @@
     },
     {
       "title": "yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Li",
-      "hot": "⭐ 8.3k",
+      "hot": "⭐ 8.4k",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "source": "github",
       "tag": "Go",
@@ -466,7 +466,7 @@
     },
     {
       "title": "anomalyco/bloodshot: A code-first film studio written in Blood",
-      "hot": "⭐ 7.7k",
+      "hot": "⭐ 8.0k",
       "desc": "A code-first film studio written in Blood",
       "source": "github",
       "tag": "C",
@@ -474,7 +474,7 @@
     },
     {
       "title": "context-dot-dev/blood-browser: A headless browser written from scratch in Blood:",
-      "hot": "⭐ 5.5k",
+      "hot": "⭐ 5.7k",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "source": "github",
       "tag": "JavaScript",
@@ -482,7 +482,7 @@
     },
     {
       "title": "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 ap",
-      "hot": "⭐ 3.7k",
+      "hot": "⭐ 4.0k",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "source": "github",
       "tag": "Rust",
@@ -490,7 +490,7 @@
     },
     {
       "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine: A",
-      "hot": "⭐ 3.4k",
+      "hot": "⭐ 3.7k",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "source": "github",
       "tag": "C++",
@@ -498,15 +498,23 @@
     },
     {
       "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, ",
-      "hot": "⭐ 2.7k",
+      "hot": "⭐ 2.9k",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "source": "github",
       "tag": "Kotlin",
       "url": "https://github.com/NarYuki/Droidmony"
     },
     {
+      "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI ",
+      "hot": "⭐ 2.8k",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
       "title": "constantterm/gln: ",
-      "hot": "⭐ 2.5k",
+      "hot": "⭐ 2.7k",
       "desc": "constantterm/gln",
       "source": "github",
       "tag": "Lean",
@@ -529,14 +537,6 @@
       "url": "https://github.com/andrew-babo/gflow4ai"
     },
     {
-      "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI ",
-      "hot": "⭐ 2.0k",
-      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-      "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/DeadInternetStudios/wet-pixels"
-    },
-    {
       "title": "canaone-ca/canada-one: Explore nine mini apps for life in Canada, with English a",
       "hot": "⭐ 2.0k",
       "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
@@ -546,7 +546,7 @@
     },
     {
       "title": "brocketdesign/cat-cursor: Your Mac's pointer, replaced by an animated cat (or fo",
-      "hot": "⭐ 1.7k",
+      "hot": "⭐ 1.8k",
       "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "source": "github",
       "tag": "Swift",
@@ -554,7 +554,7 @@
     },
     {
       "title": "AgentlyLabs/OpenFactory: The open standard for AI factories, running on the AI p",
-      "hot": "⭐ 1.3k",
+      "hot": "⭐ 1.4k",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI bui",
       "source": "github",
       "tag": "JavaScript",
