@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2027-01-01T18:21:19.741Z",
+  "updatedAt": "2027-01-01T23:53:56.020Z",
   "source": "live",
   "dev": [
     {
       "title": "Our 10th Year, and a New Home: DEV's 2026 in Review 🎉",
-      "hot": "❤️ 155 💬 27",
+      "hot": "❤️ 157 💬 27",
       "desc": "2026 marked DEV's 10th anniversary. The first posts went up on this site in January 2016, and over a...",
       "source": "dev",
       "tag": "devto,  community",
       "url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb"
     },
     {
-      "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
-      "hot": "❤️ 11 💬 1",
-      "desc": "nvdriver, a clean-room Rust kernel driver, runs on a Tesla T4 in a Compute Engine VM and serves Gemma 4 E2B within 0.4% ",
-      "source": "dev",
-      "tag": "gemma,  googlecloud",
-      "url": "https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50"
-    },
-    {
       "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
-      "hot": "❤️ 9 💬 0",
+      "hot": "❤️ 15 💬 3",
       "desc": "A Python test writes false as the expected answer. A second line writes true as feedback. Both rows...",
       "source": "dev",
       "tag": "typescript,  python",
       "url": "https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn"
     },
     {
+      "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
+      "hot": "❤️ 13 💬 2",
+      "desc": "nvdriver, a clean-room Rust kernel driver, runs on a Tesla T4 in a Compute Engine VM and serves Gemma 4 E2B within 0.4% ",
+      "source": "dev",
+      "tag": "gemma,  googlecloud",
+      "url": "https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50"
+    },
+    {
       "title": "Congrats to December's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 13 💬 0",
+      "hot": "❤️ 29 💬 0",
       "desc": "December's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
       "tag": "devchallenge,  mlhacks",
@@ -36,19 +36,11 @@
     },
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 44 💬 27",
+      "hot": "❤️ 59 💬 33",
       "desc": "👋👋👋👋 Today is a holiday for some of you and a regular Friday for plenty of others, and not everyone's...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-27e"
-    },
-    {
-      "title": "When Should a Local Agent Test Write MLflow Feedback?",
-      "hot": "❤️ 13 💬 8",
-      "desc": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
-      "source": "dev",
-      "tag": "typescript,  testing",
-      "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc"
     },
     {
       "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
@@ -67,32 +59,24 @@
       "url": "https://blog.mlh.com/prompt-pad-how-ai-actually-writes-a-response-50da"
     },
     {
-      "title": "A Local Decision Model on the Intel Xe GPU You Already Have",
-      "hot": "❤️ 13 💬 0",
-      "desc": "Gemma 4 E2B answers three fixed-choice questions about a support ticket in half a second on a laptop's Intel Iris Xe GPU",
+      "title": "When Should a Local Agent Test Write MLflow Feedback?",
+      "hot": "❤️ 13 💬 8",
+      "desc": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
       "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/a-local-decision-model-on-the-intel-xe-gpu-you-already-have-ml1"
+      "tag": "typescript,  testing",
+      "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc"
     },
     {
       "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 56 💬 83",
+      "hot": "❤️ 57 💬 84",
       "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
       "source": "dev",
       "tag": "codenewbie,  career",
       "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
     },
     {
-      "title": "A Clean MLflow Preview Can Still Hide the Original Input",
-      "hot": "❤️ 14 💬 9",
-      "desc": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
-      "source": "dev",
-      "tag": "typescript,  mlflow",
-      "url": "https://dev.to/gde/a-clean-mlflow-preview-can-still-hide-the-original-input-921"
-    },
-    {
       "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "hot": "❤️ 32 💬 36",
+      "hot": "❤️ 32 💬 47",
       "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -107,20 +91,20 @@
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
     },
     {
+      "title": "A Local Decision Model on the Intel Xe GPU You Already Have",
+      "hot": "❤️ 14 💬 0",
+      "desc": "Gemma 4 E2B answers three fixed-choice questions about a support ticket in half a second on a laptop's Intel Iris Xe GPU",
+      "source": "dev",
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/a-local-decision-model-on-the-intel-xe-gpu-you-already-have-ml1"
+    },
+    {
       "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
       "hot": "❤️ 15 💬 1",
       "desc": "Note What you'll learn: How to build Hands-Free Voice Commands and Live In-Character NPC Chat using...",
       "source": "dev",
       "tag": "gemma,  webgpu",
       "url": "https://dev.to/gde/hands-free-voice-commands-live-npc-chat-in-a-3d-browser-rpg-with-local-webai-gemma-4-webgpu-4eij"
-    },
-    {
-      "title": "From AWS to Google Cloud: How MCP and Agentic AI Can Transform Cloud Migration",
-      "hot": "❤️ 19 💬 1",
-      "desc": "Cloud migration is no longer just about moving virtual machines, databases, storage, and...",
-      "source": "dev",
-      "tag": "cloud,  googlecloud",
-      "url": "https://dev.to/gde/from-aws-to-google-cloud-how-mcp-and-agentic-ai-can-transform-cloud-migration-4mjc"
     },
     {
       "title": "Ditch cAdvisor & node_exporter: OpenTelemetry, Container Network Analysis & Resident SSH TUI in Dockeretior v1.6",
@@ -161,6 +145,22 @@
       "source": "dev",
       "tag": "gemma,  nvidia",
       "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74"
+    },
+    {
+      "title": "We're Using StoreString on the Wire Here",
+      "hot": "❤️ 34 💬 52",
+      "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
+      "source": "dev",
+      "tag": "smalltalk,  ai",
+      "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051"
+    },
+    {
+      "title": "A Clean MLflow Preview Can Still Hide the Original Input",
+      "hot": "❤️ 14 💬 10",
+      "desc": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
+      "source": "dev",
+      "tag": "typescript,  mlflow",
+      "url": "https://dev.to/gde/a-clean-mlflow-preview-can-still-hide-the-original-input-921"
     }
   ],
   "space": [
@@ -287,170 +287,170 @@
   ],
   "tech": [
     {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "hot": "3.0m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 107 points",
+      "url": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
       "title": "TRELLIS.3",
       "hot": "3.0m",
       "desc": "microsoft.github.io",
       "source": "tech",
-      "tag": "⬆️ 129 points",
+      "tag": "⬆️ 626 points",
       "url": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
-      "title": "localhost has automatic subdomains",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "hot": "3.0m",
-      "desc": "charemza.name",
+      "desc": "ooopsie.dev",
       "source": "tech",
-      "tag": "⬆️ 597 points",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+      "tag": "⬆️ 133 points",
+      "url": "https://ooopsie.dev/"
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "hot": "3.0m",
+      "desc": "blog.archive.org",
+      "source": "tech",
+      "tag": "⬆️ 121 points",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "hot": "2.9m",
+      "desc": "arxiv.org",
+      "source": "tech",
+      "tag": "⬆️ 97 points",
+      "url": "https://arxiv.org/abs/2612.49265"
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
-      "hot": "3.0m",
+      "hot": "2.9m",
       "desc": "codemanship.wordpress.com",
       "source": "tech",
-      "tag": "⬆️ 105 points",
+      "tag": "⬆️ 428 points",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
     },
     {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "hot": "3.0m",
-      "desc": "shellzine.net",
-      "source": "tech",
-      "tag": "⬆️ 74 points",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
-    },
-    {
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "hot": "2.9m",
-      "desc": "lesswrong.com",
-      "source": "tech",
-      "tag": "⬆️ 48 points",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
-    },
-    {
-      "title": "Public Domain Day 2027 in Literature",
-      "hot": "2.9m",
-      "desc": "standardebooks.org",
-      "source": "tech",
-      "tag": "⬆️ 96 points",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027"
-    },
-    {
-      "title": "Functor, Applicative, Monad",
-      "hot": "2.9m",
-      "desc": "vitez.me",
-      "source": "tech",
-      "tag": "⬆️ 54 points",
-      "url": "https://vitez.me/functor-applicative-monad"
-    },
-    {
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "hot": "2.9m",
-      "desc": "thereader.mitpress.mit.edu",
-      "source": "tech",
-      "tag": "⬆️ 308 points",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
-    },
-    {
-      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
-      "hot": "2.9m",
-      "desc": "workatastartup.com",
-      "source": "tech",
-      "tag": "⬆️ 1 points",
-      "url": "https://www.workatastartup.com/jobs/130666"
-    },
-    {
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "hot": "2.9m",
-      "desc": "thelastshelf.org",
-      "source": "tech",
-      "tag": "⬆️ 945 points",
-      "url": "https://thelastshelf.org/"
-    },
-    {
-      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
       "hot": "2.9m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 19 points",
-      "url": "https://github.com/idlehandsdev/the-bell"
+      "tag": "⬆️ 51 points",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
     },
     {
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "hot": "2.8m",
-      "desc": "floodlightnews.org",
+      "title": "localhost has automatic subdomains",
+      "hot": "2.9m",
+      "desc": "charemza.name",
       "source": "tech",
-      "tag": "⬆️ 508 points",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+      "tag": "⬆️ 837 points",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
     },
     {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "hot": "2.9m",
+      "desc": "quantamagazine.org",
+      "source": "tech",
+      "tag": "⬆️ 34 points",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/"
+    },
+    {
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "hot": "2.9m",
+      "desc": "media.ccc.de",
+      "source": "tech",
+      "tag": "⬆️ 33 points",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 285 points",
+      "url": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "hot": "2.8m",
+      "desc": "heliosinc.ai",
+      "source": "tech",
+      "tag": "⬆️ 1 points",
+      "url": "https://www.heliosinc.ai/engineer"
+    },
+    {
+      "title": "We got a copy of a scammer's computer drive",
+      "hot": "2.8m",
+      "desc": "techxplore.com",
+      "source": "tech",
+      "tag": "⬆️ 34 points",
+      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html"
+    },
+    {
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
       "hot": "2.8m",
       "desc": "news.ycombinator.com",
       "source": "tech",
-      "tag": "⬆️ 81 points",
-      "url": "https://news.ycombinator.com/item?id=51146328"
+      "tag": "⬆️ 44 points",
+      "url": "https://news.ycombinator.com/item?id=51144935"
     },
     {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "title": "Weirdstuff Warehouse Reopens",
       "hot": "2.8m",
-      "desc": "river.ai",
+      "desc": "weirdstuff.com",
       "source": "tech",
-      "tag": "⬆️ 1021 points",
-      "url": "https://river.ai/river-1-base"
+      "tag": "⬆️ 25 points",
+      "url": "https://weirdstuff.com/"
     },
     {
-      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "title": "The frustrations of Show HN in the AI age",
       "hot": "2.8m",
-      "desc": "aaddrick.com",
+      "desc": "timjansen.id",
       "source": "tech",
-      "tag": "⬆️ 266 points",
-      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+      "tag": "⬆️ 264 points",
+      "url": "https://timjansen.id/p/feed/post/21"
     },
     {
-      "title": "Show HN: Big Wide – A social network built on RSS",
+      "title": "Newer Claude seems more willing to implement user tracking",
       "hot": "2.8m",
-      "desc": "bigwide.net",
+      "desc": "lesswrong.com",
       "source": "tech",
-      "tag": "⬆️ 23 points",
-      "url": "https://bigwide.net/"
+      "tag": "⬆️ 240 points",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
     },
     {
-      "title": "Crusader Kings III and AI Use",
-      "hot": "2.8m",
-      "desc": "forum.paradoxplaza.com",
-      "source": "tech",
-      "tag": "⬆️ 60 points",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
-    },
-    {
-      "title": "How not to release historic source code (2024)",
+      "title": "Italian Radio 1983: A technical discussion",
       "hot": "2.7m",
-      "desc": "os2museum.com",
+      "desc": "nihilarity.com",
       "source": "tech",
-      "tag": "⬆️ 93 points",
-      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
+      "tag": "⬆️ 27 points",
+      "url": "https://nihilarity.com/reconstructing-rock-time/"
     },
     {
-      "title": "Welp, my thesis problem is probably solved now",
+      "title": "How to squeeze a ballet into 64KiB",
       "hot": "2.7m",
-      "desc": "juliptic.github.io",
+      "desc": "arnaud-carre.github.io",
       "source": "tech",
-      "tag": "⬆️ 88 points",
-      "url": "https://juliptic.github.io/posts/2026/12/welp/"
+      "tag": "⬆️ 34 points",
+      "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/"
     },
     {
-      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "title": "2026 Letter",
       "hot": "2.7m",
-      "desc": "github.com",
+      "desc": "danwang.co",
       "source": "tech",
-      "tag": "⬆️ 26 points",
-      "url": "https://github.com/dimentary/dino-mp4"
+      "tag": "⬆️ 38 points",
+      "url": "https://danwang.co/2026-letter/"
     }
   ],
   "github": [
     {
       "title": "anomalyco/bloodshot: A code-first film studio written in Blood",
-      "hot": "⭐ 8.9k",
+      "hot": "⭐ 9.1k",
       "desc": "A code-first film studio written in Blood",
       "source": "github",
       "tag": "C",
@@ -458,7 +458,7 @@
     },
     {
       "title": "context-dot-dev/blood-browser: A headless browser written from scratch in Blood:",
-      "hot": "⭐ 6.2k",
+      "hot": "⭐ 6.4k",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "source": "github",
       "tag": "JavaScript",
@@ -466,27 +466,27 @@
     },
     {
       "title": "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 ap",
-      "hot": "⭐ 5.2k",
+      "hot": "⭐ 5.3k",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "source": "github",
       "tag": "Rust",
       "url": "https://github.com/zhinea/tinydroid"
     },
     {
-      "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine: A",
-      "hot": "⭐ 5.1k",
-      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "source": "github",
-      "tag": "C++",
-      "url": "https://github.com/everettjf/PocketNT"
-    },
-    {
       "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI ",
-      "hot": "⭐ 5.0k",
+      "hot": "⭐ 5.2k",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    },
+    {
+      "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine: A",
+      "hot": "⭐ 5.2k",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "source": "github",
+      "tag": "C++",
+      "url": "https://github.com/everettjf/PocketNT"
     },
     {
       "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, ",
@@ -506,11 +506,19 @@
     },
     {
       "title": "mino-minomushi/NatuPy: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "hot": "⭐ 2.4k",
+      "hot": "⭐ 2.5k",
       "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
       "source": "github",
       "tag": "Python",
       "url": "https://github.com/mino-minomushi/NatuPy"
+    },
+    {
+      "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
+      "hot": "⭐ 2.4k",
+      "desc": "Endless honeypot maze for AI attack agents",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/colombo-77/Trapman"
     },
     {
       "title": "rysana-os/ftlc: FTLC is a C and C++ compiler",
@@ -529,16 +537,8 @@
       "url": "https://github.com/andrew-babo/gflow4ai"
     },
     {
-      "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
-      "hot": "⭐ 2.0k",
-      "desc": "Endless honeypot maze for AI attack agents",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/colombo-77/Trapman"
-    },
-    {
       "title": "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shad",
-      "hot": "⭐ 1.9k",
+      "hot": "⭐ 2.1k",
       "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "source": "github",
       "tag": "GitHub",
@@ -554,7 +554,7 @@
     },
     {
       "title": "AliSharjeell/BUADive: an Ultra Fast Computer Use Agent Built in Rust. Speak whil",
-      "hot": "⭐ 1.6k",
+      "hot": "⭐ 1.7k",
       "desc": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "source": "github",
       "tag": "Rust",
@@ -562,7 +562,7 @@
     },
     {
       "title": "WindySha/WinDroid: Run unmodified Windows 10 Mobile (ARM64) natively on Android,",
-      "hot": "⭐ 1.4k",
+      "hot": "⭐ 1.5k",
       "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
       "source": "github",
       "tag": "C++",

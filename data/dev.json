@@ -2,31 +2,31 @@
   "data": [
     {
       "title": "Our 10th Year, and a New Home: DEV's 2026 in Review 🎉",
-      "hot": "❤️ 155 💬 27",
+      "hot": "❤️ 157 💬 27",
       "desc": "2026 marked DEV's 10th anniversary. The first posts went up on this site in January 2016, and over a...",
       "source": "dev",
       "tag": "devto,  community",
       "url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb"
     },
     {
-      "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
-      "hot": "❤️ 11 💬 1",
-      "desc": "nvdriver, a clean-room Rust kernel driver, runs on a Tesla T4 in a Compute Engine VM and serves Gemma 4 E2B within 0.4% ",
-      "source": "dev",
-      "tag": "gemma,  googlecloud",
-      "url": "https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50"
-    },
-    {
       "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
-      "hot": "❤️ 9 💬 0",
+      "hot": "❤️ 15 💬 3",
       "desc": "A Python test writes false as the expected answer. A second line writes true as feedback. Both rows...",
       "source": "dev",
       "tag": "typescript,  python",
       "url": "https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn"
     },
     {
+      "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
+      "hot": "❤️ 13 💬 2",
+      "desc": "nvdriver, a clean-room Rust kernel driver, runs on a Tesla T4 in a Compute Engine VM and serves Gemma 4 E2B within 0.4% ",
+      "source": "dev",
+      "tag": "gemma,  googlecloud",
+      "url": "https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50"
+    },
+    {
       "title": "Congrats to December's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 13 💬 0",
+      "hot": "❤️ 29 💬 0",
       "desc": "December's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
       "source": "dev",
       "tag": "devchallenge,  mlhacks",
@@ -34,19 +34,11 @@
     },
     {
       "title": "What was your win this week?",
-      "hot": "❤️ 44 💬 27",
+      "hot": "❤️ 59 💬 33",
       "desc": "👋👋👋👋 Today is a holiday for some of you and a regular Friday for plenty of others, and not everyone's...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-27e"
-    },
-    {
-      "title": "When Should a Local Agent Test Write MLflow Feedback?",
-      "hot": "❤️ 13 💬 8",
-      "desc": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
-      "source": "dev",
-      "tag": "typescript,  testing",
-      "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc"
     },
     {
       "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
@@ -65,32 +57,24 @@
       "url": "https://blog.mlh.com/prompt-pad-how-ai-actually-writes-a-response-50da"
     },
     {
-      "title": "A Local Decision Model on the Intel Xe GPU You Already Have",
-      "hot": "❤️ 13 💬 0",
-      "desc": "Gemma 4 E2B answers three fixed-choice questions about a support ticket in half a second on a laptop's Intel Iris Xe GPU",
+      "title": "When Should a Local Agent Test Write MLflow Feedback?",
+      "hot": "❤️ 13 💬 8",
+      "desc": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
       "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/a-local-decision-model-on-the-intel-xe-gpu-you-already-have-ml1"
+      "tag": "typescript,  testing",
+      "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc"
     },
     {
       "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 56 💬 83",
+      "hot": "❤️ 57 💬 84",
       "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
       "source": "dev",
       "tag": "codenewbie,  career",
       "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
     },
     {
-      "title": "A Clean MLflow Preview Can Still Hide the Original Input",
-      "hot": "❤️ 14 💬 9",
-      "desc": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
-      "source": "dev",
-      "tag": "typescript,  mlflow",
-      "url": "https://dev.to/gde/a-clean-mlflow-preview-can-still-hide-the-original-input-921"
-    },
-    {
       "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
-      "hot": "❤️ 32 💬 36",
+      "hot": "❤️ 32 💬 47",
       "desc": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
       "source": "dev",
       "tag": "ai,  googlecloud",
@@ -105,20 +89,20 @@
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
     },
     {
+      "title": "A Local Decision Model on the Intel Xe GPU You Already Have",
+      "hot": "❤️ 14 💬 0",
+      "desc": "Gemma 4 E2B answers three fixed-choice questions about a support ticket in half a second on a laptop's Intel Iris Xe GPU",
+      "source": "dev",
+      "tag": "gemma,  llm",
+      "url": "https://dev.to/gde/a-local-decision-model-on-the-intel-xe-gpu-you-already-have-ml1"
+    },
+    {
       "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
       "hot": "❤️ 15 💬 1",
       "desc": "Note What you'll learn: How to build Hands-Free Voice Commands and Live In-Character NPC Chat using...",
       "source": "dev",
       "tag": "gemma,  webgpu",
       "url": "https://dev.to/gde/hands-free-voice-commands-live-npc-chat-in-a-3d-browser-rpg-with-local-webai-gemma-4-webgpu-4eij"
-    },
-    {
-      "title": "From AWS to Google Cloud: How MCP and Agentic AI Can Transform Cloud Migration",
-      "hot": "❤️ 19 💬 1",
-      "desc": "Cloud migration is no longer just about moving virtual machines, databases, storage, and...",
-      "source": "dev",
-      "tag": "cloud,  googlecloud",
-      "url": "https://dev.to/gde/from-aws-to-google-cloud-how-mcp-and-agentic-ai-can-transform-cloud-migration-4mjc"
     },
     {
       "title": "Ditch cAdvisor & node_exporter: OpenTelemetry, Container Network Analysis & Resident SSH TUI in Dockeretior v1.6",
@@ -159,7 +143,23 @@
       "source": "dev",
       "tag": "gemma,  nvidia",
       "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74"
+    },
+    {
+      "title": "We're Using StoreString on the Wire Here",
+      "hot": "❤️ 34 💬 52",
+      "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
+      "source": "dev",
+      "tag": "smalltalk,  ai",
+      "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051"
+    },
+    {
+      "title": "A Clean MLflow Preview Can Still Hide the Original Input",
+      "hot": "❤️ 14 💬 10",
+      "desc": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
+      "source": "dev",
+      "tag": "typescript,  mlflow",
+      "url": "https://dev.to/gde/a-clean-mlflow-preview-can-still-hide-the-original-input-921"
     }
   ],
-  "updatedAt": "2027-01-01T18:21:19.741Z"
+  "updatedAt": "2027-01-01T23:53:56.020Z"
 }
