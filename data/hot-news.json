@@ -1,26 +1,50 @@
 {
-  "updatedAt": "2027-01-01T10:25:45.638Z",
+  "updatedAt": "2027-01-01T18:21:19.741Z",
   "source": "live",
   "dev": [
     {
       "title": "Our 10th Year, and a New Home: DEV's 2026 in Review 🎉",
-      "hot": "❤️ 117 💬 22",
+      "hot": "❤️ 155 💬 27",
       "desc": "2026 marked DEV's 10th anniversary. The first posts went up on this site in January 2016, and over a...",
       "source": "dev",
       "tag": "devto,  community",
       "url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb"
     },
     {
-      "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 53 💬 75",
-      "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
+      "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
+      "hot": "❤️ 11 💬 1",
+      "desc": "nvdriver, a clean-room Rust kernel driver, runs on a Tesla T4 in a Compute Engine VM and serves Gemma 4 E2B within 0.4% ",
       "source": "dev",
-      "tag": "codenewbie,  career",
-      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
+      "tag": "gemma,  googlecloud",
+      "url": "https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50"
+    },
+    {
+      "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
+      "hot": "❤️ 9 💬 0",
+      "desc": "A Python test writes false as the expected answer. A second line writes true as feedback. Both rows...",
+      "source": "dev",
+      "tag": "typescript,  python",
+      "url": "https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn"
+    },
+    {
+      "title": "Congrats to December's MLH x DEV Writing Challenge Winner!",
+      "hot": "❤️ 13 💬 0",
+      "desc": "December's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
+      "source": "dev",
+      "tag": "devchallenge,  mlhacks",
+      "url": "https://dev.to/devteam/congrats-to-decembers-mlh-x-dev-writing-challenge-winner-43in"
+    },
+    {
+      "title": "What was your win this week?",
+      "hot": "❤️ 44 💬 27",
+      "desc": "👋👋👋👋 Today is a holiday for some of you and a regular Friday for plenty of others, and not everyone's...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-27e"
     },
     {
       "title": "When Should a Local Agent Test Write MLflow Feedback?",
-      "hot": "❤️ 12 💬 8",
+      "hot": "❤️ 13 💬 8",
       "desc": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
       "source": "dev",
       "tag": "typescript,  testing",
@@ -51,8 +75,16 @@
       "url": "https://dev.to/gde/a-local-decision-model-on-the-intel-xe-gpu-you-already-have-ml1"
     },
     {
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "hot": "❤️ 56 💬 83",
+      "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
+      "source": "dev",
+      "tag": "codenewbie,  career",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
+    },
+    {
       "title": "A Clean MLflow Preview Can Still Hide the Original Input",
-      "hot": "❤️ 14 💬 8",
+      "hot": "❤️ 14 💬 9",
       "desc": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
       "source": "dev",
       "tag": "typescript,  mlflow",
@@ -73,22 +105,6 @@
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
-    },
-    {
-      "title": "Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉",
-      "hot": "❤️ 110 💬 23",
-      "desc": "As 2026 comes to a close, we want to celebrate the year with the people who made it what it was: you!...",
-      "source": "dev",
-      "tag": "devchallenge,  newyearchallenge",
-      "url": "https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3"
-    },
-    {
-      "title": "Welcome Thread - v408",
-      "hot": "❤️ 36 💬 110",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/devteam/welcome-thread-v408-4bk1"
     },
     {
       "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
@@ -145,22 +161,6 @@
       "source": "dev",
       "tag": "gemma,  nvidia",
       "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74"
-    },
-    {
-      "title": "We're Using StoreString on the Wire Here",
-      "hot": "❤️ 34 💬 50",
-      "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
-      "source": "dev",
-      "tag": "smalltalk,  ai",
-      "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051"
-    },
-    {
-      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
-      "hot": "❤️ 17 💬 12",
-      "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
-      "source": "dev",
-      "tag": "typescript,  mlflow",
-      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
     }
   ],
   "space": [
@@ -199,7 +199,7 @@
     {
       "title": "Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December",
       "hot": "12/31",
-      "desc": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,…\nThe post Experiments, Dragon relocation, and ",
+      "desc": "December aboard the International Space Station was expected to wind down with routine cargo unpacking,…\r\nThe post Experiments, Dragon relocation, and",
       "source": "space",
       "tag": "NASASpaceflight",
       "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/"
@@ -287,170 +287,170 @@
   ],
   "tech": [
     {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "title": "TRELLIS.3",
       "hot": "3.0m",
-      "desc": "github.com",
+      "desc": "microsoft.github.io",
       "source": "tech",
-      "tag": "⬆️ 298 points",
-      "url": "https://github.com/openai/codex/issues/71902"
+      "tag": "⬆️ 129 points",
+      "url": "https://microsoft.github.io/TRELLIS.3/"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "hot": "3.0m",
+      "desc": "charemza.name",
+      "source": "tech",
+      "tag": "⬆️ 597 points",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "hot": "3.0m",
+      "desc": "codemanship.wordpress.com",
+      "source": "tech",
+      "tag": "⬆️ 105 points",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "hot": "3.0m",
+      "desc": "shellzine.net",
+      "source": "tech",
+      "tag": "⬆️ 74 points",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "hot": "2.9m",
+      "desc": "lesswrong.com",
+      "source": "tech",
+      "tag": "⬆️ 48 points",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "title": "Public Domain Day 2027 in Literature",
+      "hot": "2.9m",
+      "desc": "standardebooks.org",
+      "source": "tech",
+      "tag": "⬆️ 96 points",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027"
+    },
+    {
+      "title": "Functor, Applicative, Monad",
+      "hot": "2.9m",
+      "desc": "vitez.me",
+      "source": "tech",
+      "tag": "⬆️ 54 points",
+      "url": "https://vitez.me/functor-applicative-monad"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "hot": "2.9m",
+      "desc": "thereader.mitpress.mit.edu",
+      "source": "tech",
+      "tag": "⬆️ 308 points",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+    },
+    {
+      "title": "Statular (YC S23) Is Hiring a Founding Legal Engineer",
+      "hot": "2.9m",
+      "desc": "workatastartup.com",
+      "source": "tech",
+      "tag": "⬆️ 1 points",
+      "url": "https://www.workatastartup.com/jobs/130666"
     },
     {
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "hot": "3.0m",
+      "hot": "2.9m",
       "desc": "thelastshelf.org",
       "source": "tech",
-      "tag": "⬆️ 526 points",
+      "tag": "⬆️ 945 points",
       "url": "https://thelastshelf.org/"
     },
     {
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "hot": "2.9m",
+      "desc": "github.com",
+      "source": "tech",
+      "tag": "⬆️ 19 points",
+      "url": "https://github.com/idlehandsdev/the-bell"
+    },
+    {
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "hot": "3.0m",
+      "hot": "2.8m",
       "desc": "floodlightnews.org",
       "source": "tech",
-      "tag": "⬆️ 168 points",
+      "tag": "⬆️ 508 points",
       "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
     },
     {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "hot": "2.8m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 81 points",
+      "url": "https://news.ycombinator.com/item?id=51146328"
+    },
+    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "hot": "3.0m",
+      "hot": "2.8m",
       "desc": "river.ai",
       "source": "tech",
-      "tag": "⬆️ 867 points",
+      "tag": "⬆️ 1021 points",
       "url": "https://river.ai/river-1-base"
     },
     {
       "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
-      "hot": "2.9m",
+      "hot": "2.8m",
       "desc": "aaddrick.com",
       "source": "tech",
-      "tag": "⬆️ 49 points",
+      "tag": "⬆️ 266 points",
       "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
     },
     {
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "hot": "2.9m",
-      "desc": "news.ycombinator.com",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "hot": "2.8m",
+      "desc": "bigwide.net",
       "source": "tech",
-      "tag": "⬆️ 617 points",
-      "url": "https://news.ycombinator.com/item?id=51139671"
+      "tag": "⬆️ 23 points",
+      "url": "https://bigwide.net/"
     },
     {
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "hot": "2.9m",
-      "desc": "apnews.com",
+      "title": "Crusader Kings III and AI Use",
+      "hot": "2.8m",
+      "desc": "forum.paradoxplaza.com",
       "source": "tech",
-      "tag": "⬆️ 72 points",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91"
+      "tag": "⬆️ 60 points",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"
     },
     {
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "hot": "2.9m",
-      "desc": "scitechdaily.com",
+      "title": "How not to release historic source code (2024)",
+      "hot": "2.7m",
+      "desc": "os2museum.com",
       "source": "tech",
-      "tag": "⬆️ 103 points",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
+      "tag": "⬆️ 93 points",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/"
     },
     {
       "title": "Welp, my thesis problem is probably solved now",
-      "hot": "2.9m",
+      "hot": "2.7m",
       "desc": "juliptic.github.io",
       "source": "tech",
-      "tag": "⬆️ 11 points",
+      "tag": "⬆️ 88 points",
       "url": "https://juliptic.github.io/posts/2026/12/welp/"
     },
     {
-      "title": "Bliss lies on the other side of boredom",
-      "hot": "2.9m",
-      "desc": "henrikkarlsson.xyz",
-      "source": "tech",
-      "tag": "⬆️ 128 points",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom"
-    },
-    {
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "hot": "2.9m",
-      "desc": "youtube.com",
-      "source": "tech",
-      "tag": "⬆️ 138 points",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
-    },
-    {
-      "title": "First year of Paseo, and what's next",
-      "hot": "2.8m",
-      "desc": "paseo.sh",
-      "source": "tech",
-      "tag": "⬆️ 21 points",
-      "url": "https://paseo.sh/blog/first-year-of-paseo"
-    },
-    {
-      "title": "\"Read Kierkegaard. and Flush.\"",
-      "hot": "2.8m",
-      "desc": "oldster.substack.com",
-      "source": "tech",
-      "tag": "⬆️ 31 points",
-      "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush"
-    },
-    {
-      "title": "The Joy of Kintsugi",
-      "hot": "2.8m",
-      "desc": "autodidacts.io",
-      "source": "tech",
-      "tag": "⬆️ 67 points",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/"
-    },
-    {
-      "title": "Open Problems in History",
-      "hot": "2.8m",
-      "desc": "historyproblems.com",
-      "source": "tech",
-      "tag": "⬆️ 172 points",
-      "url": "https://historyproblems.com/about"
-    },
-    {
-      "title": "Espix: A small Unix-like operating system for the ESP32",
-      "hot": "2.8m",
+      "title": "DINO.mp4: A tiny vision model compiled to H.264",
+      "hot": "2.7m",
       "desc": "github.com",
       "source": "tech",
-      "tag": "⬆️ 66 points",
-      "url": "https://github.com/RoanBrand/espix"
-    },
-    {
-      "title": "Keeping SSH keys off my laptop",
-      "hot": "2.8m",
-      "desc": "gavin.carothers.name",
-      "source": "tech",
-      "tag": "⬆️ 123 points",
-      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/"
-    },
-    {
-      "title": "Grok 5",
-      "hot": "2.7m",
-      "desc": "spacexsi.com",
-      "source": "tech",
-      "tag": "⬆️ 999 points",
-      "url": "https://spacexsi.com/news/grok-5"
-    },
-    {
-      "title": "TinyGo on a Macintosh Plus",
-      "hot": "2.7m",
-      "desc": "dave.cheney.net",
-      "source": "tech",
-      "tag": "⬆️ 42 points",
-      "url": "https://dave.cheney.net/tinygo-m68k/"
-    },
-    {
-      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
-      "hot": "2.7m",
-      "desc": "faroutmagazine.co.uk",
-      "source": "tech",
-      "tag": "⬆️ 52 points",
-      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/"
+      "tag": "⬆️ 26 points",
+      "url": "https://github.com/dimentary/dino-mp4"
     }
   ],
   "github": [
     {
       "title": "anomalyco/bloodshot: A code-first film studio written in Blood",
-      "hot": "⭐ 8.7k",
+      "hot": "⭐ 8.9k",
       "desc": "A code-first film studio written in Blood",
       "source": "github",
       "tag": "C",
@@ -458,7 +458,7 @@
     },
     {
       "title": "context-dot-dev/blood-browser: A headless browser written from scratch in Blood:",
-      "hot": "⭐ 6.1k",
+      "hot": "⭐ 6.2k",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "source": "github",
       "tag": "JavaScript",
@@ -466,7 +466,7 @@
     },
     {
       "title": "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 ap",
-      "hot": "⭐ 4.8k",
+      "hot": "⭐ 5.2k",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "source": "github",
       "tag": "Rust",
@@ -474,7 +474,7 @@
     },
     {
       "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine: A",
-      "hot": "⭐ 4.7k",
+      "hot": "⭐ 5.1k",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "source": "github",
       "tag": "C++",
@@ -482,7 +482,7 @@
     },
     {
       "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI ",
-      "hot": "⭐ 4.5k",
+      "hot": "⭐ 5.0k",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "source": "github",
       "tag": "Python",
@@ -490,7 +490,7 @@
     },
     {
       "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, ",
-      "hot": "⭐ 3.5k",
+      "hot": "⭐ 3.6k",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "source": "github",
       "tag": "Kotlin",
@@ -503,6 +503,14 @@
       "source": "github",
       "tag": "Lean",
       "url": "https://github.com/constantterm/gln"
+    },
+    {
+      "title": "mino-minomushi/NatuPy: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "hot": "⭐ 2.4k",
+      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/mino-minomushi/NatuPy"
     },
     {
       "title": "rysana-os/ftlc: FTLC is a C and C++ compiler",
@@ -521,12 +529,20 @@
       "url": "https://github.com/andrew-babo/gflow4ai"
     },
     {
-      "title": "mino-minomushi/NatuPy: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
       "hot": "⭐ 2.0k",
-      "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "desc": "Endless honeypot maze for AI attack agents",
       "source": "github",
-      "tag": "Python",
-      "url": "https://github.com/mino-minomushi/NatuPy"
+      "tag": "JavaScript",
+      "url": "https://github.com/colombo-77/Trapman"
+    },
+    {
+      "title": "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shad",
+      "hot": "⭐ 1.9k",
+      "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "source": "github",
+      "tag": "GitHub",
+      "url": "https://github.com/anomalyco/bleed"
     },
     {
       "title": "brocketdesign/cat-cursor: Your Mac's pointer, replaced by an animated cat (or fo",
@@ -537,36 +553,20 @@
       "url": "https://github.com/brocketdesign/cat-cursor"
     },
     {
-      "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
-      "hot": "⭐ 1.6k",
-      "desc": "Endless honeypot maze for AI attack agents",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/colombo-77/Trapman"
-    },
-    {
       "title": "AliSharjeell/BUADive: an Ultra Fast Computer Use Agent Built in Rust. Speak whil",
-      "hot": "⭐ 1.5k",
+      "hot": "⭐ 1.6k",
       "desc": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "source": "github",
       "tag": "Rust",
       "url": "https://github.com/AliSharjeell/BUADive"
     },
     {
-      "title": "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shad",
+      "title": "WindySha/WinDroid: Run unmodified Windows 10 Mobile (ARM64) natively on Android,",
       "hot": "⭐ 1.4k",
-      "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
       "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/anomalyco/bleed"
-    },
-    {
-      "title": "andrewtdiz/anime-pilot: An anime character built from code in Clay Engine",
-      "hot": "⭐ 1.4k",
-      "desc": "An anime character built from code in Clay Engine",
-      "source": "github",
-      "tag": "TypeScript",
-      "url": "https://github.com/andrewtdiz/anime-pilot"
+      "tag": "C++",
+      "url": "https://github.com/WindySha/WinDroid"
     }
   ]
 }

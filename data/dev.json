@@ -2,23 +2,47 @@
   "data": [
     {
       "title": "Our 10th Year, and a New Home: DEV's 2026 in Review 🎉",
-      "hot": "❤️ 117 💬 22",
+      "hot": "❤️ 155 💬 27",
       "desc": "2026 marked DEV's 10th anniversary. The first posts went up on this site in January 2016, and over a...",
       "source": "dev",
       "tag": "devto,  community",
       "url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb"
     },
     {
-      "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 53 💬 75",
-      "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
+      "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
+      "hot": "❤️ 11 💬 1",
+      "desc": "nvdriver, a clean-room Rust kernel driver, runs on a Tesla T4 in a Compute Engine VM and serves Gemma 4 E2B within 0.4% ",
       "source": "dev",
-      "tag": "codenewbie,  career",
-      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
+      "tag": "gemma,  googlecloud",
+      "url": "https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50"
+    },
+    {
+      "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
+      "hot": "❤️ 9 💬 0",
+      "desc": "A Python test writes false as the expected answer. A second line writes true as feedback. Both rows...",
+      "source": "dev",
+      "tag": "typescript,  python",
+      "url": "https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn"
+    },
+    {
+      "title": "Congrats to December's MLH x DEV Writing Challenge Winner!",
+      "hot": "❤️ 13 💬 0",
+      "desc": "December's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
+      "source": "dev",
+      "tag": "devchallenge,  mlhacks",
+      "url": "https://dev.to/devteam/congrats-to-decembers-mlh-x-dev-writing-challenge-winner-43in"
+    },
+    {
+      "title": "What was your win this week?",
+      "hot": "❤️ 44 💬 27",
+      "desc": "👋👋👋👋 Today is a holiday for some of you and a regular Friday for plenty of others, and not everyone's...",
+      "source": "dev",
+      "tag": "weeklyretro",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-27e"
     },
     {
       "title": "When Should a Local Agent Test Write MLflow Feedback?",
-      "hot": "❤️ 12 💬 8",
+      "hot": "❤️ 13 💬 8",
       "desc": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
       "source": "dev",
       "tag": "typescript,  testing",
@@ -49,8 +73,16 @@
       "url": "https://dev.to/gde/a-local-decision-model-on-the-intel-xe-gpu-you-already-have-ml1"
     },
     {
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "hot": "❤️ 56 💬 83",
+      "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
+      "source": "dev",
+      "tag": "codenewbie,  career",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7"
+    },
+    {
       "title": "A Clean MLflow Preview Can Still Hide the Original Input",
-      "hot": "❤️ 14 💬 8",
+      "hot": "❤️ 14 💬 9",
       "desc": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
       "source": "dev",
       "tag": "typescript,  mlflow",
@@ -71,22 +103,6 @@
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
-    },
-    {
-      "title": "Join the DEV New Year Challenge! $1,000 in Prizes Across TEN Winners. Submissions Due January 17. 🎉",
-      "hot": "❤️ 110 💬 23",
-      "desc": "As 2026 comes to a close, we want to celebrate the year with the people who made it what it was: you!...",
-      "source": "dev",
-      "tag": "devchallenge,  newyearchallenge",
-      "url": "https://dev.to/devteam/join-the-dev-new-year-challenge-look-back-at-2026-and-ahead-to-2027-3jo3"
-    },
-    {
-      "title": "Welcome Thread - v408",
-      "hot": "❤️ 36 💬 110",
-      "desc": "Leave a comment below to introduce yourself! You can talk about what brought you here, what you're...",
-      "source": "dev",
-      "tag": "welcome",
-      "url": "https://dev.to/devteam/welcome-thread-v408-4bk1"
     },
     {
       "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
@@ -143,23 +159,7 @@
       "source": "dev",
       "tag": "gemma,  nvidia",
       "url": "https://dev.to/gde/an-open-source-rust-gpu-driver-in-early-alpha-runs-gemma-4-within-5-of-nvidias-2e74"
-    },
-    {
-      "title": "We're Using StoreString on the Wire Here",
-      "hot": "❤️ 34 💬 50",
-      "desc": "Why a sandbox-safe Smalltalk-80 #storeString subset with !-delimited chunk framing beats JSON for human-readable, crash-",
-      "source": "dev",
-      "tag": "smalltalk,  ai",
-      "url": "https://dev.to/gde/were-using-storestring-on-the-wire-here-1051"
-    },
-    {
-      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
-      "hot": "❤️ 17 💬 12",
-      "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
-      "source": "dev",
-      "tag": "typescript,  mlflow",
-      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
     }
   ],
-  "updatedAt": "2027-01-01T10:25:45.638Z"
+  "updatedAt": "2027-01-01T18:21:19.741Z"
 }
