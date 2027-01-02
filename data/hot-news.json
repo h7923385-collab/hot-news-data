@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T10:55:19.545Z",
+  "updatedAt": "2027-01-02T17:10:21.117Z",
   "source": "live",
   "dev": [
     {
       "title": "Our 10th Year, and a New Home: DEV's 2026 in Review 🎉",
-      "hot": "❤️ 165 💬 30",
+      "hot": "❤️ 166 💬 31",
       "desc": "2026 marked DEV's 10th anniversary. The first posts went up on this site in January 2016, and over a...",
       "source": "dev",
       "tag": "devto,  community",
@@ -12,7 +12,7 @@
     },
     {
       "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
-      "hot": "❤️ 17 💬 5",
+      "hot": "❤️ 17 💬 9",
       "desc": "A Python test writes false as the expected answer. A second line writes true as feedback. Both rows...",
       "source": "dev",
       "tag": "typescript,  python",
@@ -27,20 +27,20 @@
       "url": "https://dev.to/gde/a-rust-gpu-driver-on-a-google-cloud-t4-gemma-4-at-the-speed-of-nvidias-own-2k50"
     },
     {
+      "title": "Congrats to December's MLH x DEV Writing Challenge Winner!",
+      "hot": "❤️ 46 💬 13",
+      "desc": "December's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
+      "source": "dev",
+      "tag": "devchallenge,  mlhacks",
+      "url": "https://dev.to/devteam/congrats-to-decembers-mlh-x-dev-writing-challenge-winner-43in"
+    },
+    {
       "title": "What was your win this week?",
       "hot": "❤️ 61 💬 35",
       "desc": "👋👋👋👋 Today is a holiday for some of you and a regular Friday for plenty of others, and not everyone's...",
       "source": "dev",
       "tag": "weeklyretro",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-27e"
-    },
-    {
-      "title": "Congrats to December's MLH x DEV Writing Challenge Winner!",
-      "hot": "❤️ 39 💬 5",
-      "desc": "December's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
-      "source": "dev",
-      "tag": "devchallenge,  mlhacks",
-      "url": "https://dev.to/devteam/congrats-to-decembers-mlh-x-dev-writing-challenge-winner-43in"
     },
     {
       "title": "Prompt Pad: How AI Actually Writes a Response",
@@ -60,7 +60,7 @@
     },
     {
       "title": "Trying to Get Hired While AI Writes the Code?",
-      "hot": "❤️ 59 💬 87",
+      "hot": "❤️ 59 💬 88",
       "desc": "Hi friends! 👋  If you're trying to land your first developer job right now, or you're wondering if...",
       "source": "dev",
       "tag": "codenewbie,  career",
@@ -73,14 +73,6 @@
       "source": "dev",
       "tag": "devjournal,  news",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg"
-    },
-    {
-      "title": "A Local Decision Model on the Intel Xe GPU You Already Have",
-      "hot": "❤️ 15 💬 0",
-      "desc": "Gemma 4 E2B answers three fixed-choice questions about a support ticket in half a second on a laptop's Intel Iris Xe GPU",
-      "source": "dev",
-      "tag": "gemma,  llm",
-      "url": "https://dev.to/gde/a-local-decision-model-on-the-intel-xe-gpu-you-already-have-ml1"
     },
     {
       "title": "Hands-Free Voice Commands & Live NPC Chat in a 3D Browser RPG with Local WebAI (Gemma 4 WebGPU)",
@@ -124,7 +116,7 @@
     },
     {
       "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
-      "hot": "❤️ 18 💬 5",
+      "hot": "❤️ 18 💬 6",
       "desc": "nvdriver, a clean-room Rust kernel driver, served Gemma 4 E2B at the same speed as NVIDIA's own driver on an RTX 3050, w",
       "source": "dev",
       "tag": "gemma,  nvidia",
@@ -161,6 +153,176 @@
       "source": "dev",
       "tag": "ai,  googlecloud",
       "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5"
+    },
+    {
+      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
+      "hot": "❤️ 17 💬 13",
+      "desc": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
+      "source": "dev",
+      "tag": "typescript,  mlflow",
+      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj"
+    }
+  ],
+  "tech": [
+    {
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "hot": "3.0m",
+      "desc": "comaps.app",
+      "source": "tech",
+      "tag": "⬆️ 228 points",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/"
+    },
+    {
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "hot": "3.0m",
+      "desc": "42-decks.vercel.app",
+      "source": "tech",
+      "tag": "⬆️ 306 points",
+      "url": "https://42-decks.vercel.app/"
+    },
+    {
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "hot": "3.0m",
+      "desc": "blog.georgovassilis.com",
+      "source": "tech",
+      "tag": "⬆️ 68 points",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/"
+    },
+    {
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "hot": "3.0m",
+      "desc": "reclaimthenet.org",
+      "source": "tech",
+      "tag": "⬆️ 165 points",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks"
+    },
+    {
+      "title": "Stewart Brand has died",
+      "hot": "2.9m",
+      "desc": "nytimes.com",
+      "source": "tech",
+      "tag": "⬆️ 806 points",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    },
+    {
+      "title": "Amazon loads its lorries onto trains to cross the Alps",
+      "hot": "2.9m",
+      "desc": "railwaypro.com",
+      "source": "tech",
+      "tag": "⬆️ 38 points",
+      "url": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/"
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "hot": "2.9m",
+      "desc": "gist.github.com",
+      "source": "tech",
+      "tag": "⬆️ 647 points",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+    },
+    {
+      "title": "Secret Messages in the New York Times",
+      "hot": "2.9m",
+      "desc": "glthr.com",
+      "source": "tech",
+      "tag": "⬆️ 8 points",
+      "url": "https://glthr.com/secret-messages-in-the-new-york-times"
+    },
+    {
+      "title": "AI doesn't seem to have lifted productivity",
+      "hot": "2.9m",
+      "desc": "economist.com",
+      "source": "tech",
+      "tag": "⬆️ 86 points",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity"
+    },
+    {
+      "title": "Toronto Subway (Typeface)",
+      "hot": "2.9m",
+      "desc": "en.wikipedia.org",
+      "source": "tech",
+      "tag": "⬆️ 56 points",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "hot": "2.9m",
+      "desc": "news.ycombinator.com",
+      "source": "tech",
+      "tag": "⬆️ 697 points",
+      "url": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "hot": "2.8m",
+      "desc": "font.subf.dev",
+      "source": "tech",
+      "tag": "⬆️ 213 points",
+      "url": "https://font.subf.dev/?v=8"
+    },
+    {
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "hot": "2.8m",
+      "desc": "char.lt",
+      "source": "tech",
+      "tag": "⬆️ 66 points",
+      "url": "https://char.lt/blog/2027/01/on-weight-space-programming/"
+    },
+    {
+      "title": "CP/M 2.2 on Physical Hardware",
+      "hot": "2.8m",
+      "desc": "tinycomputers.io",
+      "source": "tech",
+      "tag": "⬆️ 21 points",
+      "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html"
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "hot": "2.8m",
+      "desc": "ghost.hack.build",
+      "source": "tech",
+      "tag": "⬆️ 295 points",
+      "url": "https://ghost.hack.build"
+    },
+    {
+      "title": "My 250-kilowatt home radar system",
+      "hot": "2.8m",
+      "desc": "beala.substack.com",
+      "source": "tech",
+      "tag": "⬆️ 271 points",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system"
+    },
+    {
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "hot": "2.8m",
+      "desc": "hellojomp.com",
+      "source": "tech",
+      "tag": "⬆️ 49 points",
+      "url": "https://hellojomp.com/sdf/"
+    },
+    {
+      "title": "3D printing: How we print our own server parts",
+      "hot": "2.7m",
+      "desc": "hetzner.com",
+      "source": "tech",
+      "tag": "⬆️ 251 points",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
+    },
+    {
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "hot": "2.7m",
+      "desc": "bloomberg.com",
+      "source": "tech",
+      "tag": "⬆️ 48 points",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data"
+    },
+    {
+      "title": "Fonts Can Do What?",
+      "hot": "2.7m",
+      "desc": "techiavellian.com",
+      "source": "tech",
+      "tag": "⬆️ 89 points",
+      "url": "https://techiavellian.com/fonts-can-do-what"
     }
   ],
   "space": [
@@ -175,7 +337,7 @@
     {
       "title": "APOD: 2027 January 2 – Galaxies in Space",
       "hot": "1/2",
-      "desc": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture o",
+      "desc": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss �� APOD Astronomy Picture ",
       "source": "space",
       "tag": "NASA",
       "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
@@ -277,7 +439,7 @@
       "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
     },
     {
-      "title": "NASA���s Artemis III Short Stack Tanking Test Countdown Explained",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
       "hot": "12/30",
       "desc": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitan",
       "source": "space",
@@ -285,172 +447,10 @@
       "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
     }
   ],
-  "tech": [
-    {
-      "title": "Stewart Brand has died",
-      "hot": "3.0m",
-      "desc": "nytimes.com",
-      "source": "tech",
-      "tag": "⬆️ 548 points",
-      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
-    },
-    {
-      "title": "Blood language: More sweat and tears than proper benchmarking",
-      "hot": "3.0m",
-      "desc": "gist.github.com",
-      "source": "tech",
-      "tag": "⬆️ 255 points",
-      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
-    },
-    {
-      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-      "hot": "3.0m",
-      "desc": "font.subf.dev",
-      "source": "tech",
-      "tag": "⬆️ 72 points",
-      "url": "https://font.subf.dev/?v=8"
-    },
-    {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "hot": "3.0m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 568 points",
-      "url": "https://news.ycombinator.com/item?id=51147014"
-    },
-    {
-      "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "hot": "2.9m",
-      "desc": "ghost.hack.build",
-      "source": "tech",
-      "tag": "⬆️ 185 points",
-      "url": "https://ghost.hack.build"
-    },
-    {
-      "title": "3D printing: How we print our own server parts",
-      "hot": "2.9m",
-      "desc": "hetzner.com",
-      "source": "tech",
-      "tag": "⬆️ 141 points",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/"
-    },
-    {
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "hot": "2.9m",
-      "desc": "simonwillison.net",
-      "source": "tech",
-      "tag": "⬆️ 277 points",
-      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
-    },
-    {
-      "title": "How many hours does it take to make a friend?",
-      "hot": "2.9m",
-      "desc": "journals.sagepub.com",
-      "source": "tech",
-      "tag": "⬆️ 63 points",
-      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225"
-    },
-    {
-      "title": "TRELLIS.3",
-      "hot": "2.9m",
-      "desc": "microsoft.github.io",
-      "source": "tech",
-      "tag": "⬆️ 805 points",
-      "url": "https://microsoft.github.io/TRELLIS.3/"
-    },
-    {
-      "title": "My 250-kilowatt home radar system",
-      "hot": "2.9m",
-      "desc": "beala.substack.com",
-      "source": "tech",
-      "tag": "⬆️ 57 points",
-      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system"
-    },
-    {
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "hot": "2.9m",
-      "desc": "github.com",
-      "source": "tech",
-      "tag": "⬆️ 271 points",
-      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
-    },
-    {
-      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-      "hot": "2.8m",
-      "desc": "ooopsie.dev",
-      "source": "tech",
-      "tag": "⬆️ 245 points",
-      "url": "https://ooopsie.dev/"
-    },
-    {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "hot": "2.8m",
-      "desc": "codemanship.wordpress.com",
-      "source": "tech",
-      "tag": "⬆️ 616 points",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
-    },
-    {
-      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-      "hot": "2.8m",
-      "desc": "blog.archive.org",
-      "source": "tech",
-      "tag": "⬆️ 230 points",
-      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/"
-    },
-    {
-      "title": "Turn your Mermaid architecture into claymotion",
-      "hot": "2.8m",
-      "desc": "suvirbhargav.github.io",
-      "source": "tech",
-      "tag": "⬆️ 141 points",
-      "url": "https://suvirbhargav.github.io/claymaid/"
-    },
-    {
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "hot": "2.8m",
-      "desc": "arxiv.org",
-      "source": "tech",
-      "tag": "⬆️ 240 points",
-      "url": "https://arxiv.org/abs/2612.49265"
-    },
-    {
-      "title": "Ask HN: What hidden gems did you ship in 2026?",
-      "hot": "2.8m",
-      "desc": "news.ycombinator.com",
-      "source": "tech",
-      "tag": "⬆️ 194 points",
-      "url": "https://news.ycombinator.com/item?id=51144935"
-    },
-    {
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "hot": "2.7m",
-      "desc": "river.ai",
-      "source": "tech",
-      "tag": "⬆️ 1116 points",
-      "url": "https://river.ai/river-1-base"
-    },
-    {
-      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "hot": "2.7m",
-      "desc": "spacexsi.com",
-      "source": "tech",
-      "tag": "⬆️ 153 points",
-      "url": "https://spacexsi.com/legal/terms-of-service"
-    },
-    {
-      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-      "hot": "2.7m",
-      "desc": "csb.gov",
-      "source": "tech",
-      "tag": "⬆️ 50 points",
-      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf"
-    }
-  ],
   "github": [
     {
       "title": "zhinea/tinydroid: An entire Android emulator in 50 MB of RAM. Runs Android 11 ap",
-      "hot": "⭐ 5.8k",
+      "hot": "⭐ 6.1k",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "source": "github",
       "tag": "Rust",
@@ -458,7 +458,7 @@
     },
     {
       "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI ",
-      "hot": "⭐ 5.8k",
+      "hot": "⭐ 6.0k",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "source": "github",
       "tag": "Python",
@@ -466,7 +466,7 @@
     },
     {
       "title": "everettjf/PocketNT: Run Windows programs on Android without a virtual machine: A",
-      "hot": "⭐ 5.7k",
+      "hot": "⭐ 6.0k",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "source": "github",
       "tag": "C++",
@@ -474,11 +474,19 @@
     },
     {
       "title": "NarYuki/Droidmony: HarmonyOS as an ordinary app on arm64 Android phones: no VM, ",
-      "hot": "⭐ 3.8k",
+      "hot": "⭐ 3.9k",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "source": "github",
       "tag": "Kotlin",
       "url": "https://github.com/NarYuki/Droidmony"
+    },
+    {
+      "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
+      "hot": "⭐ 3.2k",
+      "desc": "Endless honeypot maze for AI attack agents",
+      "source": "github",
+      "tag": "JavaScript",
+      "url": "https://github.com/colombo-77/Trapman"
     },
     {
       "title": "constantterm/gln: ",
@@ -489,16 +497,8 @@
       "url": "https://github.com/constantterm/gln"
     },
     {
-      "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
-      "hot": "⭐ 2.8k",
-      "desc": "Endless honeypot maze for AI attack agents",
-      "source": "github",
-      "tag": "JavaScript",
-      "url": "https://github.com/colombo-77/Trapman"
-    },
-    {
       "title": "mino-minomushi/NatuPy: 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
-      "hot": "⭐ 2.8k",
+      "hot": "⭐ 3.0k",
       "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
       "source": "github",
       "tag": "Python",
@@ -506,11 +506,19 @@
     },
     {
       "title": "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shad",
-      "hot": "⭐ 2.4k",
+      "hot": "⭐ 2.6k",
       "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "source": "github",
       "tag": "GitHub",
       "url": "https://github.com/anomalyco/bleed"
+    },
+    {
+      "title": "indahcajames65/wan-video-cost-comparison: Explore AI video tools and reviews at ",
+      "hot": "⭐ 2.3k",
+      "desc": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable secon",
+      "source": "github",
+      "tag": "HTML",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison"
     },
     {
       "title": "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio t",
@@ -521,52 +529,44 @@
       "url": "https://github.com/andrew-babo/gflow4ai"
     },
     {
+      "title": "chayanforyou/OpenScanner: A free, open source alternative to paid scanner apps. ",
+      "hot": "⭐ 2.2k",
+      "desc": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "source": "github",
+      "tag": "Kotlin",
+      "url": "https://github.com/chayanforyou/OpenScanner"
+    },
+    {
       "title": "yasirnoori/unslop-dashboard: A Claude skill that turns a vibecoded dashboard int",
-      "hot": "⭐ 1.6k",
+      "hot": "⭐ 1.8k",
       "desc": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
       "source": "github",
       "tag": "CSS",
       "url": "https://github.com/yasirnoori/unslop-dashboard"
     },
     {
-      "title": "WindySha/WinDroid: Run unmodified Windows 10 Mobile (ARM64) natively on Android,",
-      "hot": "⭐ 1.5k",
-      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-      "source": "github",
-      "tag": "C++",
-      "url": "https://github.com/WindySha/WinDroid"
-    },
-    {
-      "title": "destacalestari56/wan-motion-review: Best Free AI Image And Realistic Video Gener",
-      "hot": "⭐ 1.5k",
-      "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
-      "source": "github",
-      "tag": "GitHub",
-      "url": "https://github.com/destacalestari56/wan-motion-review"
-    },
-    {
-      "title": "anomalyco/switchblade: A native keyboard launcher for macOS, Windows, and Linux,",
-      "hot": "⭐ 1.5k",
-      "desc": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
-      "source": "github",
-      "tag": "C",
-      "url": "https://github.com/anomalyco/switchblade"
-    },
-    {
       "title": "iagoesteevezz/toysRust: A lightweight, drop-in replacement for Microsoft PowerTo",
-      "hot": "⭐ 1.5k",
+      "hot": "⭐ 1.8k",
       "desc": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
       "source": "github",
       "tag": "Rust",
       "url": "https://github.com/iagoesteevezz/toysRust"
     },
     {
-      "title": "34306/jinsb: a random injection tool for sb and apps",
-      "hot": "⭐ 1.5k",
-      "desc": "a random injection tool for sb and apps",
+      "title": "destacalestari56/wan-motion-review: Best Free AI Image And Realistic Video Gener",
+      "hot": "⭐ 1.6k",
+      "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
       "source": "github",
-      "tag": "Assembly",
-      "url": "https://github.com/34306/jinsb"
+      "tag": "GitHub",
+      "url": "https://github.com/destacalestari56/wan-motion-review"
+    },
+    {
+      "title": "Accio-org/SkyCUA: ⚡ SkyCUA | Real-time computer use — act fast, think when neede",
+      "hot": "⭐ 1.6k",
+      "desc": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "source": "github",
+      "tag": "Python",
+      "url": "https://github.com/Accio-org/SkyCUA"
     }
   ]
 }
